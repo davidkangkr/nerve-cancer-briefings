@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="ReDO 약물 375개와 Cancer neuroscience(암 신경과학)의 접점을 전수 분류하고, 3a 신호와 3b 물질 수송을 구분해 반증 코드·근거 등급·빈틈·다음 조사 우선순위를 정리한 전문가용 문서. 3b 직접 증거 0건, 사람 종양 종점 근거는 사실상 없음.">
+<meta name="keywords" content="ReDO, Cancer neuroscience, 암 신경과학, 용도변경 약물, 렌즈 3, 미주신경, 3a 신호, 3b 물질 수송, 아프레피탄트, 도네페질, 프로프라놀롤, NK1R, 콜린성">
+<link rel="icon" href="data:,">
+<title>ReDO 약물 × Cancer neuroscience — 전문가용</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --main:#6d4fc2; --band:#341a6b;
+  --bg:#f7f5fc; --card:#ffffff; --ink:#211a33; --mut:#5d5470; --line:#ddd3f2;
+  --soft:#efe9fb; --soft2:#f4f0fd; --red:#c81e2b; --redbg:#fdecec;
+  --rust:#b0512b; --green:#0f8a5e; --amber:#8a5a00; --amberbg:#fff4d6;
+  --link:#5b3bb5;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#120d22;--card:#1c1533;--ink:#ece7fa;--mut:#b7abd4;--line:#3a2c63;--soft:#2a1f4d;--soft2:#221845;--red:#ff8a94;--redbg:#3d1620;--amber:#ffd479;--amberbg:#3a2c10;--link:#c4aef7}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:auto}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",system-ui,sans-serif;font-size:16.5px;line-height:1.75;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:var(--link);overflow-wrap:anywhere;word-break:break-word}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header.band{background:var(--band);color:#fff;padding:44px 0 34px}
+.kicker{font-size:.82rem;letter-spacing:.14em;font-weight:700;color:#cdbcf5;margin:0 0 10px}
+h1{font-family:"Noto Serif KR",serif;font-size:clamp(1.7rem,5.4vw,2.6rem);line-height:1.3;margin:0 0 14px;font-weight:900}
+.lede{margin:0;color:#e6defc;max-width:44em}
+.meta{margin-top:18px;font-size:.88rem;color:#cdbcf5}
+.flow{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:16px 10px 8px;margin-top:24px}
+.flow svg{width:100%;height:auto;display:block}
+.flow figcaption{font-size:.85rem;color:#d9cdf7;text-align:center;padding:4px 8px 8px}
+nav.toc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:26px 0}
+nav.toc strong{display:block;margin-bottom:8px}
+nav.toc ol{margin:0;padding-left:1.3em}
+nav.toc a{display:inline-block;padding:4px 0;min-height:32px}
+section{margin:38px 0}
+h2{font-family:"Noto Serif KR",serif;font-size:1.45rem;line-height:1.4;margin:0 0 14px;padding-bottom:8px;border-bottom:3px solid var(--main)}
+h3{font-size:1.08rem;margin:24px 0 8px}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 14px;padding-left:1.35em}
+li{margin-bottom:7px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:16px 0}
+.core{counter-reset:core;list-style:none;padding:0}
+.core li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px 16px 58px;position:relative;margin-bottom:12px}
+.core li::before{counter-increment:core;content:counter(core);position:absolute;left:16px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--main);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center}
+.ai{color:var(--red);font-weight:900;white-space:nowrap}
+.tag{display:inline-block;background:var(--soft);color:var(--link);border-radius:999px;padding:1px 9px;font-size:.8rem;font-weight:700;white-space:nowrap}
+.warn{background:var(--amberbg);border:1px solid var(--amber);border-radius:14px;padding:16px 18px;margin:16px 0}
+.danger{background:var(--redbg);border:1px solid var(--red);border-radius:14px;padding:16px 18px;margin:16px 0}
+.numbers{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}
+.num{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center}
+.num b{display:block;font-size:1.9rem;line-height:1.15;color:var(--main)}
+.num span{font-size:.83rem;color:var(--mut)}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:14px 0 20px;font-size:.93rem}
+th{background:var(--band);color:#fff;text-align:left;padding:10px 12px;line-height:1.45}
+td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+tr:nth-child(even) td{background:var(--soft2)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.grade{font-weight:900;color:var(--main);white-space:nowrap}
+.small{font-size:.88rem;color:var(--mut)}
+.refs{font-size:.92rem}
+.refs li{margin-bottom:12px}
+.refs .en{color:var(--mut)}
+footer{background:var(--band);color:#e6defc;padding:34px 0 44px;margin-top:52px}
+footer a{color:#d6c8ff}
+.lensrow{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.lens{flex:1 1 200px;border-radius:12px;padding:12px 14px;color:#fff;font-size:.9rem}
+.l1{background:var(--rust)}.l2{background:var(--green)}.l3{background:var(--main)}
+@media(max-width:640px){
+  .numbers{grid-template-columns:repeat(2,1fr)}
+  table.resp,table.resp tbody,table.resp tr,table.resp td{display:block;width:100%}
+  table.resp thead{display:none}
+  table.resp tr{border-top:2px solid var(--line);padding:6px 0}
+  table.resp td{border-top:none;padding:5px 12px}
+  table.resp td::before{content:attr(data-l);display:block;font-size:.75rem;font-weight:900;color:var(--main);letter-spacing:.05em}
+  table.resp td.n{text-align:left}
+  .card{padding:16px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <p class="kicker">전문가용 · 렌즈 3 — 신경 전체 (보라)</p>
+    <h1>ReDO 약물 375개 × Cancer neuroscience</h1>
+    <p class="lede">용도변경 약물 목록(ReDO) 375개가 신경–암 관계와 어떻게 닿는지, 닿지 않는지, 아직 모르는지를 빠짐없이 세고, 반증 코드와 근거 등급을 붙여 다음 조사를 고를 수 있게 정리한 전문가용 문서입니다. 효능이 있다고 전제하지 않으며, A vs B 승자 판정을 하지 않습니다.</p>
+    <p class="meta">2026-12-30 조사 기준 · 이번 조사에서 새로 원문을 읽은 논문은 없음 — 근거는 [초록확인]/[제목만]/[파일 파싱]으로 표시</p>
+    <figure class="flow">
+      <svg viewBox="0 0 800 210" role="img" aria-label="스틱맨에서 신경을 거쳐 종양으로 이어지는 흐름: 3a 신호는 확립된 쪽, 3b 물질 수송은 직접 증거 0건">
+        <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#cdbcf5"/></marker></defs>
+        <!-- stickman -->
+        <g stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none">
+          <circle cx="90" cy="52" r="24" fill="none"/>
+          <path d="M90 76 L90 132"/><path d="M90 94 L52 118"/><path d="M90 94 L128 112"/>
+          <path d="M90 132 L62 182"/><path d="M90 132 L120 182"/>
+        </g>
+        <circle cx="82" cy="48" r="3" fill="#fff"/><circle cx="98" cy="48" r="3" fill="#fff"/>
+        <text x="90" y="205" fill="#d9cdf7" font-size="15" text-anchor="middle">사람</text>
+        <!-- nerve -->
+        <path d="M150 100 C 260 40, 340 160, 470 100" stroke="#b79df2" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <path d="M150 128 C 260 78, 350 188, 470 128" stroke="#7d5fd0" stroke-width="4" fill="none" stroke-dasharray="3 12" stroke-linecap="round"/>
+        <circle cx="245" cy="82" r="7" fill="#ffd479"/><circle cx="330" cy="118" r="7" fill="#ffd479"/><circle cx="410" cy="92" r="7" fill="#ffd479"/>
+        <text x="310" y="34" fill="#ffd479" font-size="16" font-weight="700" text-anchor="middle">3a 신호 — 전기·신경전달물질</text>
+        <text x="310" y="196" fill="#cdbcf5" font-size="16" font-weight="700" text-anchor="middle">3b 물질 수송 — 약·대사체·미생물 산물 ?</text>
+        <path d="M478 104 L540 104" stroke="#cdbcf5" stroke-width="4" marker-end="url(#ar)"/>
+        <!-- tumor -->
+        <g fill="#e05a7a">
+          <circle cx="620" cy="104" r="46"/><circle cx="578" cy="78" r="26"/><circle cx="662" cy="76" r="28"/><circle cx="584" cy="136" r="24"/><circle cx="660" cy="134" r="26"/>
+        </g>
+        <g fill="#8f2440"><circle cx="606" cy="92" r="9"/><circle cx="640" cy="118" r="11"/><circle cx="622" cy="136" r="7"/></g>
+        <text x="620" y="196" fill="#f3c3d0" font-size="15" text-anchor="middle">종양</text>
+        <text x="735" y="88" fill="#fff" font-size="17" font-weight="900" text-anchor="middle">3b 직접</text>
+        <text x="735" y="114" fill="#fff" font-size="17" font-weight="900" text-anchor="middle">증거 0건</text>
+      </svg>
+      <figcaption>신경이 종양에 닿는 두 길 — 신호(3a)는 확립된 쪽, 물질이 신경을 타고 가는 길(3b)은 용도변경 약·미생물 산물 기준 직접 추적 증거가 없습니다. 절단·차단 효과는 의존성(3a)이지 화물 수송 증거가 아닙니다.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main class="wrap">
+<nav class="toc" aria-label="목차">
+  <strong>목차</strong>
+  <ol>
+    <li><a href="#core">핵심 결론 5줄 — 합의·이견·정정</a></li>
+    <li><a href="#lens">렌즈 정의와 3a/3b, 신호 구분</a></li>
+    <li><a href="#db">redo_db 구조와 375개 분류표</a></li>
+    <li><a href="#drugs">약물별 근거 — 방향과 등급 A–D</a></li>
+    <li><a href="#spot">Europe PMC spot-check 24개 (건수만)</a></li>
+    <li><a href="#counter">반증 코드 S1–S9와 핵심 반례</a></li>
+    <li><a href="#status">상태 점검 — 철회·EoC·프리프린트·이해충돌</a></li>
+    <li><a href="#gaps">빈틈과 수정 우선순위</a></li>
+    <li><a href="#refs">핵심 참고문헌</a></li>
+  </ol>
+</nav>
+
+<section id="core">
+  <h2>핵심 결론 5줄</h2>
+  <ol class="core">
+    <li>redo_db.txt 약물은 <strong>375개</strong>입니다. 핵심 신경전달물질 수용체·수송체·대사 표적이 적힌 약(1a)은 <strong>85개</strong>, 히스타민·멜라토닌·카나비노이드·아데노신만 적힌 약(1b)은 <strong>19개</strong>, 신경 표적이 적혀 있지 않은 약(8)은 <strong>182개</strong>입니다 [파일 파싱]. 표적표에 적혀 있다는 것은 그 약이 신경을 통해 암에 작용한다는 뜻이 아닙니다.</li>
+    <li><strong>3b(물질 수송) 직접 증거는 0건</strong>입니다. 375개 중 약·대사체·미생물 산물이 미주신경 등 신경을 타고 종양에 도달함을 추적한 연구는 찾지 못했습니다. 절단·차단 효과는 의존성(3a)이지 화물 수송 증거가 아닙니다.</li>
+    <li><strong>사람 종양 종점 근거는 사실상 없습니다.</strong> β차단제 관찰 메타분석은 null 쪽이고(유방 HR 0.90, 폐 HR 1.02), 프로프라놀롤은 60명 바이오마커 RCT 1편, 아프레피탄트 사람은 기침 종점 RCT 20명뿐입니다 [초록확인].</li>
+    <li>방향이 또렷한 기록은 반대 방향도 포함합니다. <strong>도네페질</strong>은 교모세포종 모델에서 질병을 악화시켰고 [초록확인], <strong>아프레피탄트</strong>(NK1R 길항제)는 마우스 모델에서 성장·전이를 억제했습니다 [초록확인, 동물·세포]. “가장 강한”은 ReDO 목록 안 상대 비교이자 Nature 2024 초록 1편 기준이며, 독립 재현은 확인하지 못했습니다 [미확인].</li>
+    <li><span class="ai">「AI 뮤즈 판단」</span> 다음 조사는 <strong>콜린성(도네페질 악화 쪽부터) → NK1R 아프레피탄트 → β축(하향, 기전 확인용) → 국소마취</strong> 순서입니다.</li>
+  </ol>
+  <div class="numbers">
+    <div class="num"><b>375</b><span>ReDO 약물 전수</span></div>
+    <div class="num"><b>85</b><span>1a 핵심 신경 표적 기재</span></div>
+    <div class="num"><b>0건</b><span>3b 물질 수송 직접 증거</span></div>
+    <div class="num"><b>0편</b><span>이번 조사 원문 확인</span></div>
+  </div>
+
+  <h3>합의로 보이는 것</h3>
+  <ul>
+    <li>3b 화물 직접 증거 0, 3b 열은 전 약물 “증거 0”으로 두고 절단·차단 의존성은 3a 칸에만 쓴다.</li>
+    <li>「신경 접점」 최소 기준은 표적 열 매칭만으로는 부족하다. 수용체·작용제 실험 또는 신경-종양 공동배양이 있는 약만으로 좁혀야 합니다. 표적 매칭 수(12범주 합집합 131, 주분류 1a 85)는 후보 색인일 뿐 근거 등급이 아니다.</li>
+    <li>β축은 사람 근거가 null 쪽이라 우선순위를 내린다. 도네페질은 재창출 후보가 아니라 악화 방향 증거로 먼저 읽는다.</li>
+    <li>반증 코드 S1–S9는 분류표와 별도 CSV(약물 × 코드 × PMID)로 빼는 쪽이 낫다</li>
+  </ul>
+  <h3>정정된 것 (처음 기록과 다릅니다)</h3>
+  <ul>
+    <li>분류 정정: TACR1·SLC18A·DBH·SIGMAR1·NOS1 계열 누락을 고쳐 1a 78→<strong>85개</strong>, 1b 20→<strong>19개</strong>, 8 188→<strong>182개</strong>, 합계 375개 그대로입니다. 정정본 합계도 다시 세어 확인했습니다.</li>
+    <li>우선순위 정정: 처음 1순위였던 교감/β축을 반증 점검 뒤로 내리고, 콜린성 → NK1R → β → 국소마취로 고쳤습니다.</li>
+    <li>아프레피탄트 표현: “가장 강한 신경–암 전임상 근거”는 ReDO 안 상대 비교, 초록 1편 기준, 독립 재현 미확인으로 한정했습니다.</li>
+  </ul>
+  <h3>남은 이견·미결정</h3>
+  <ul>
+    <li>세는 방식이 다릅니다. 1a 85개(주분류 1개씩), 131/375(12범주 합집합), 범주별 동시출현 수(중복 포함)는 정의가 달라 더하거나 빼면 안 됩니다.</li>
+    <li>히스타민·아데노신만 있는 19개(1b)를 신경 쪽으로 셀지 말초 쪽으로 분리할지는 아직 정해지지 않았습니다.</li>
+    <li>같은 자료(redo_db.txt)를 여러 번 대조한 것이므로, 겹치는 부분은 독립 확인이 아닙니다.</li>
+  </ul>
+</section>
+
+<section id="lens">
+  <h2>렌즈 정의 — 왜 신경을 묻는가</h2>
+  <p>꿈많은사람2는 용도변경 약물을 세 렌즈로 봅니다. 렌즈는 확립된 사실이 아니라 질문 틀이고, 색은 우열이 아니라 구분 표시입니다. 큰 틀은 ‘암의 원인’보다 ‘암의 치료 방법’을 먼저 묻는 것, 그리고 질병을 병원체 혼자가 아니라 숙주–병원체 관계에서 보는 것입니다.</p>
+  <table class="resp">
+    <thead><tr><th>렌즈</th><th>색</th><th>질문</th><th>저장소</th></tr></thead>
+    <tbody>
+      <tr><td data-l="렌즈">렌즈 1 — 약 자체</td><td data-l="색">적갈색 <code>#b0512b</code></td><td data-l="질문">종양을 직접 치는가? 흡수·분해(PK)와 종양에서의 작용(PD)</td><td data-l="저장소"><a href="https://davidkangkr.github.io/Repurposing-Drugs-in-Oncology/">https://davidkangkr.github.io/Repurposing-Drugs-in-Oncology/</a></td></tr>
+      <tr><td data-l="렌즈">렌즈 2 — 이웃 끊기</td><td data-l="색">녹색 <code>#0f8a5e</code></td><td data-l="질문">종양을 돕는 이웃(미생물·미세환경)을 끊는가?</td><td data-l="저장소"><a href="https://davidkangkr.github.io/microbiome-cancer-briefings/">https://davidkangkr.github.io/microbiome-cancer-briefings/</a></td></tr>
+      <tr><td data-l="렌즈">렌즈 3 — 신경 전체</td><td data-l="색">보라색 <code>#6d4fc2</code></td><td data-l="질문">무엇이 어느 경로로 어떻게 언제 이동·작용하는가?</td><td data-l="저장소"><a href="https://davidkangkr.github.io/nerve-cancer-briefings/">https://davidkangkr.github.io/nerve-cancer-briefings/</a></td></tr>
+    </tbody>
+  </table>
+  <p>렌즈 3는 2026-12-28 타우 뇌→결장 미주신경 이동 보고를 계기로 추가됐고, 꿈많은사람2의 지적은 “왜 신호만 조사했는가, 미주신경에는 더 다양한 물질이 이동한다”였습니다. 그래서 렌즈 3 안에서는 반드시 구분합니다.</p>
+  <div class="card">
+    <p><span class="tag">3a 신호</span> 전기 신호 + 아세틸콜린·아드레날린 등 신경전달물질이 종양·면역세포 수용체에 작용. 확립된 쪽입니다.</p>
+    <p><span class="tag">3b 물질 수송</span> 약·대사체·미생물 산물·단백질·소포가 신경을 타고 종양에 도달. 검증 대기 가설입니다. 직접 추적된 화물은 병적 단백질·프리온·바이러스·독소·인공 접합체뿐이고, 용도변경 약·미생물 산물의 직접 증거는 없습니다.</p>
+    <p><strong>절단 효과 = 의존성이지 화물 수송 증거가 아닙니다.</strong></p>
+  </div>
+  <div class="warn"><strong>신호 구분 — 이번 조사의 핵심 함정.</strong> 세포 안 신호(AKT·ERK·NF-κB·Wnt)는 신경 신호가 아닙니다. ReDO 약물이 AKT/ERK를 건드린다는 기록을 “신경 신호와 관계있다”고 세면 오독입니다. 마찬가지로 수용체가 있어도 “신경”이 아닙니다 — 종양세포·면역세포·세균도 아세틸콜린을 스스로 만들고, 담즙산도 무스카린 수용체 작동을 바꿉니다 [초록확인].</div>
+  <p>Cancer neuroscience 분야 이름은 2019년 12월 전문가 모임에서 합의되고 2020년 로드맵으로 제시됐습니다. 이번 질문은 <a href="https://data.tp53.org.uk/redo_db.txt">https://data.tp53.org.uk/redo_db.txt</a> 의 ReDO 약물 375개가 신경-암 관계와 어떻게 닿는지, 닿지 않는지, 아직 모르는지를 빠짐없이 세는 것입니다.</p>
+</section>
+
+<section id="db">
+  <h2>redo_db 구조와 375개 분류표</h2>
+  <h3>redo_db.txt 구조 [파일 직접 파싱]</h3>
+  <ul>
+    <li>약물 <strong>375개</strong>(중복 0). 탭 구분 열 <strong>16개</strong>: Drug / Synonym / Main Indications / WHO / Off-Patent / Vitro / Vivo / Cases / Obs. / Trials / Human / Targets / Date Update / DrugBank / PubChem / PubMed. 파일 끝에 빈 열이 하나 더 붙어 탭으로는 17칸으로 보입니다.</li>
+    <li><strong>Targets가 비어 있는 약물 40개</strong>, 채워진 약물 335개. Targets는 세미콜론 구분 유전자 기호 목록이며, 주기전만이 아니라 부차 표적까지 섞여 있습니다. 예: Fostamatinib은 표적이 약 300개 적혀 있어 NTRK1/2/3도 그 안에 들어 있지만, 그것만으로 신경 약물이라고 말할 수 없습니다. 비어 있지 않은 335행의 표적 토큰은 중복 포함 911종, 행당 최소 1·중앙값 3·최대 300입니다.</li>
+    <li>Date Update 범위 2017-06-09 ~ 2026-10-15. 마지막 날짜는 파일에 적힌 그대로이며, 미래 날짜가 왜 있는지는 [미확인]입니다.</li>
+    <li>표시 개수: Vitro Yes 364, Vivo Yes 346, Cases Yes 113, Obs. Yes 58, Trials Yes 247, Human Yes 270. 이것은 암 효능 표시가 아니라 그 항목의 연구 유무 표시로 읽어야 합니다. 특히 <strong>Human=Yes 270개는 “사람 종양 종점 근거”가 아닙니다</strong> — 도네페질 Human=Yes에는 인지장애 시험이 들어 있고, 항구역 RCT가 많은 올란자핀은 Human=No입니다. 플래그 정의 문건이 없으므로 [미확인], 항암 측면 자료의 거친 표시로만 씁니다.</li>
+  </ul>
+  <h3>분류 방법과 합계 검증</h3>
+  <p>각 약물을 Targets와 Main Indications만으로 1차 분류했습니다. 한 약물은 주분류 1개에만 세고, 태그는 여러 개 붙일 수 있습니다. 이 분류는 “표적표에 신경 관련 유전자가 적혀 있다”는 뜻이지, 그 약이 신경을 통해 암에 작용한다는 뜻이 아닙니다. 방향(절단·차단 시 종양 ↓/↑)과 근거 등급 A–D는 약물별 문헌 확인 전에는 적지 않았습니다. 그래서 전체 표의 대부분은 방향 미확인, 등급 — 입니다. 그것이 정직한 상태입니다.</p>
+  <table>
+    <thead><tr><th>주분류</th><th class="n">약물 수</th></tr></thead>
+    <tbody>
+      <tr><td>1a. 핵심 신경전달물질 수용체·수송체·대사</td><td class="n">85</td></tr>
+      <tr><td>1b. 히스타민·멜라토닌·카나비노이드·아데노신만</td><td class="n">19</td></tr>
+      <tr><td>3. 신경 이온채널·흥분성</td><td class="n">11</td></tr>
+      <tr><td>4. 장-뇌 축 접점(GLP-1)</td><td class="n">2</td></tr>
+      <tr><td>5. 신경-면역·염증 접점(COX/TNF/사이토카인)</td><td class="n">29</td></tr>
+      <tr><td>6. 적응증은 신경·정신·통증, 표적표에 신경표적 없음</td><td class="n">9</td></tr>
+      <tr><td>7. 표적 미기재·신경 적응증 아님</td><td class="n">38</td></tr>
+      <tr><td>8. 신경표적 없음(세포신호·대사·기타)</td><td class="n">182</td></tr>
+      <tr><td><strong>합계 (85+19+11+2+29+9+38+182)</strong></td><td class="n"><strong>375</strong></td></tr>
+    </tbody>
+  </table>
+  <p class="small">375행 전체 표는 이 페이지에 옮기지 않았습니다. 전체 표는 별도 분류표 파일에 있습니다. 주분류 8의 뜻은 “신경 축 문헌 없음”이 아니라 “Targets 필드에 신경 표적 없음”입니다. 니모디핀은 CACNA1C/D만 있어 규칙대로 8에 두되, 뇌를 통과해 뉴런 L형 칼슘채널에 작용한다는 각주를 남깁니다.</p>
+  <h3>태그별 개수 — 중복 허용, 합계를 더하면 안 됩니다</h3>
+  <p>콜린성 무스카린 18, 콜린성 니코틴 7, 아세틸콜린 분해 3, 아드레날린 α 31, 아드레날린 β 14, 도파민 29, 세로토닌 수용체 31, 모노아민 수송체 15, GABA 8, 글루타메이트 9, 오피오이드 11, 히스타민 32, 멜라토닌 2, 카나비노이드 2, 아데노신 9, 모노아민 대사·합성 8, 신경펩타이드 NK1(TACR) 2, 소낭 모노아민 수송체(SLC18A) 3, 시그마(SIGMAR1) 4, NOS1 3, NGF/Trk 2, GLP-1 2, 신경 이온채널 21, COX 28, TNF/사이토카인 7, 세포 안 신호 11.</p>
+  <p>정규식 12범주 합집합 방식으로는 131/375(수용체 90, 효소·수송체 28, 둘 다 16, 그 밖 29)이고, 범주별 동시출현 수(무스카린 18, 아드레날린 36, DRD 29 등)도 중복을 포함합니다. <strong>정의가 달라 이 수들을 더하거나 빼면 안 됩니다.</strong> 131은 “다음에 읽을 약을 고르는 색인”이지 근거 등급이 아닙니다.</p>
+  <div class="card">
+    <h3 style="margin-top:0">정정 기록 (2026-12-30)</h3>
+    <p>누락 지적을 파일로 검증해 반영했습니다. 처음 분류에서 빠졌던 TACR1(아프레피탄트·케타민), SLC18A(레서핀 등), DBH(디설피람·아스코르빈산), SIGMAR1(노스카핀 등), NOS1(메틸렌블루 등) 계열을 태그에 추가했습니다. 그 결과 1a가 78개에서 85개로, 1b가 20개에서 19개로, 8이 188개에서 182개로 바뀌었습니다.</p>
+    <p style="margin-bottom:0">읽는 법: 375개 중 핵심 신경전달물질 표적이 적힌 약은 85개, 히스타민·멜라토닌·카나비노이드·아데노신만 적힌 약은 19개입니다. 나머지 271개는 이 파일의 표적표 기준으로는 신경과 직접 닿는 표적이 없거나(COX/TNF 접점 29개, 적응증만 신경·정신·통증 9개 포함), 표적이 비어 있습니다(38개).</p>
+  </div>
+</section>
+
+<section id="drugs">
+  <h2>약물별 근거 — 닿는 방식, 방향, 근거 등급</h2>
+  <p>방향은 “절단·차단 시 종양 ↓/↑ (암종·단계·모델)” 형식으로 적고, 약물 개입은 “작용제/길항제 (수용체), 모델”로 적습니다. 등급은 <strong>A</strong> 물질 추적 직접 / <strong>B</strong> 절단·차단 의존성 / <strong>C</strong> 신호만 / <strong>D</strong> 존재·효과만입니다. 아래 등급 배정은 <span class="ai">「AI 뮤즈 판단」</span>이며, 근거는 전부 [초록확인] 또는 [제목만]입니다. 원문 확인은 0편입니다.</p>
+  <table class="resp">
+    <thead><tr><th>약물</th><th>닿는 방식</th><th>방향·기록</th><th>등급</th><th>확인</th></tr></thead>
+    <tbody>
+      <tr><td data-l="약물"><strong>아프레피탄트</strong></td><td data-l="닿는 방식">NK1R(TACR1) 길항제, 감각신경 물질 P 축</td><td data-l="방향·기록">TACR1 차단 시 유방암 성장·전이 억제 (마우스 다수 모델·세포). 사람 종양 종점 0건, 사람은 기침 RCT 20명</td><td data-l="등급"><span class="grade">B</span> (동물 차단 의존성)</td><td data-l="확인">[초록확인] PMID <a href="https://pubmed.ncbi.nlm.nih.gov/39112700/">39112700</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/32966755/">32966755</a><br><a href="https://doi.org/10.1038/s41586-024-07767-5">https://doi.org/10.1038/s41586-024-07767-5</a></td></tr>
+      <tr><td data-l="약물"><strong>도네페질</strong></td><td data-l="닿는 방식">아세틸콜린분해효소 저해, 콜린성 입력 증가</td><td data-l="방향·기록">아세틸콜린 증가 시 교모세포종 진행 악화 (동물·세포, CHRM3). 사람 인지장애 메타 이득 없음</td><td data-l="등급"><span class="grade">B</span> (동물 개입, 악화 방향)</td><td data-l="확인">[초록확인] PMID <a href="https://pubmed.ncbi.nlm.nih.gov/40829591/">40829591</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/40495003/">40495003</a><br><a href="https://doi.org/10.1016/j.ccell.2025.07.024">https://doi.org/10.1016/j.ccell.2025.07.024</a></td></tr>
+      <tr><td data-l="약물"><strong>프로프라놀롤</strong></td><td data-l="닿는 방식">β차단제(ADRB1/2/3, HTR1A/1B도)</td><td data-l="방향·기록">사람 관찰 메타 null (유방 HR 0.90, 폐 HR 1.02). 60명 수술 전 바이오마커 RCT만</td><td data-l="등급"><span class="grade">D</span></td><td data-l="확인">[초록확인] PMID <a href="https://pubmed.ncbi.nlm.nih.gov/38837086/">38837086</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/33592015/">33592015</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/31754048/">31754048</a><br><a href="https://doi.org/10.1007/s10549-024-07263-4">https://doi.org/10.1007/s10549-024-07263-4</a></td></tr>
+      <tr><td data-l="약물"><strong>리도카인·부피바카인</strong></td><td data-l="닿는 방식">전압개폐 나트륨채널 차단, 국소마취</td><td data-l="방향·기록">수술 주위·신경주위 문헌 규모는 크나(제목·초록 검색 71·78건) 방향·등급 확정 안 함. 국소 주사 vs 정맥 구분 필요</td><td data-l="등급"><span class="grade">C/D</span> 미확정</td><td data-l="확인">[제목·초록 건수만] 대표 기록 PMID <a href="https://pubmed.ncbi.nlm.nih.gov/34426465/">34426465</a> [초록확인]</td></tr>
+      <tr><td data-l="약물"><strong>프라조신</strong>·독사조신</td><td data-l="닿는 방식">α1 차단</td><td data-l="방향·기록">α1 차단은 교감신경 말단이 아니라 혈관·평활근 수용체라는 주의 (S3·S1). 우선순위 하향</td><td data-l="등급"><span class="grade">D</span> 이하, 미확인</td><td data-l="확인">[초록확인] King 2026 PMID <a href="https://pubmed.ncbi.nlm.nih.gov/41833070/">41833070</a></td></tr>
+      <tr><td data-l="약물"><strong>시메티딘</strong></td><td data-l="닿는 방식">HRH2 차단</td><td data-l="방향·기록">대장암 RCT 2편, 기전은 E-selectin(면역·접착). 신경 칸에는 “접점 없음”으로 적는 것이 맞습니다</td><td data-l="등급"><span class="grade">D</span> (신경 아님)</td><td data-l="확인">[초록확인] PMID <a href="https://pubmed.ncbi.nlm.nih.gov/7736883/">7736883</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/11870500/">11870500</a><br><a href="https://doi.org/10.1038/sj.bjc.6600048">https://doi.org/10.1038/sj.bjc.6600048</a></td></tr>
+      <tr><td data-l="약물"><strong>레세르핀</strong>(레서핀)</td><td data-l="닿는 방식">VMAT(SLC18A) 차단</td><td data-l="방향·기록">사람 코호트 3편 모두 유방암 연관 없음으로 정리됨</td><td data-l="등급"><span class="grade">D</span> (null)</td><td data-l="확인">[초록확인] PMID <a href="https://pubmed.ncbi.nlm.nih.gov/7373797/">7373797</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/7040229/">7040229</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/630550/">630550</a></td></tr>
+      <tr><td data-l="약물"><strong>날트렉손</strong></td><td data-l="닿는 방식">아편 수용체 길항제, SIGMAR1</td><td data-l="방향·기록">사람 근거는 사례·소규모. 메틸날트렉손·로페라마이드(말초 제한)가 중추 vs 말초 대조군</td><td data-l="등급"><span class="grade">D</span></td><td data-l="확인">[초록확인] PMID <a href="https://pubmed.ncbi.nlm.nih.gov/33337537/">33337537</a><br><a href="https://doi.org/10.1007/s12325-020-01591-9">https://doi.org/10.1007/s12325-020-01591-9</a></td></tr>
+      <tr><td data-l="약물"><strong>항정신병약 15종</strong></td><td data-l="닿는 방식">DRD2 계열</td><td data-l="방향·기록">유방암 연관은 뇌하수체 프로락틴 축(aHR 1.35)이지 종양 신경 지배가 아님</td><td data-l="등급"><span class="grade">D</span> (내분비 축)</td><td data-l="확인">[초록확인] PMID <a href="https://pubmed.ncbi.nlm.nih.gov/34864772/">34864772</a><br><a href="https://doi.org/10.1097/JCP.0000000000001513">https://doi.org/10.1097/JCP.0000000000001513</a></td></tr>
+      <tr><td data-l="약물"><strong>이트라코나졸·메트포르민</strong></td><td data-l="닿는 방식">신경 표적 0</td><td data-l="방향·기록">렌즈 1·2의 약. 렌즈 3 표에서는 “접점 없음”이 정직한 답</td><td data-l="등급">—</td><td data-l="확인">[파일 파싱], [초록확인] PMID <a href="https://pubmed.ncbi.nlm.nih.gov/33559053/">33559053</a><br><a href="https://doi.org/10.1007/s12032-021-01475-0">https://doi.org/10.1007/s12032-021-01475-0</a></td></tr>
+      <tr><td data-l="약물"><strong>GLP-1 약물 2개</strong> (리라글루티드·세마글루티드)</td><td data-l="닿는 방식">장-뇌 축 접점</td><td data-l="방향·기록">신경내분비 종양세포 증식 촉진 제목 기록이 있어 반대 방향 가능. 한 단어로 적으면 안 됨</td><td data-l="등급">—</td><td data-l="확인">[제목만] <a href="https://doi.org/10.1016/j.surg.2024.09.052">https://doi.org/10.1016/j.surg.2024.09.052</a></td></tr>
+    </tbody>
+  </table>
+  <p class="small">함께 기록된 약: 카베딜롤·티몰롤·아테놀롤(β차단제, D 이하·미확인, 아테놀롤은 Vivo No라 대조군으로 유용합니다 [파일 파싱]), 아미트립틸린(다중표적, NTRK1/2 적중 포함, 친화력 [미확인], redo_db Trials/Human No), 칸나비디올(표적 39개 다중표적, 시험관 농도와 사람 혈중 농도 차이 S7 먼저 확인 필요 [미확인]).</p>
+</section>
+
+<section id="spot">
+  <h2>Europe PMC spot-check 24개 — 건수만, 등급 아님</h2>
+  <p>대표 24개 약물에 대해 Europe PMC에서 제목·초록에 약물명, cancer, 신경 관련어(nerve, neuronal, neuron, vagus, perineural, Schwann, adrenergic, cholinergic, cancer neuroscience, neuroimmune)가 함께 나오는 논문 수를 셌습니다(2026-12-30, 1초 이상 간격, 순차 호출, 429 없음). <strong>건수는 문헌 규모 지표일 뿐 근거 등급이 아닙니다.</strong> 통증·지지요법 논문이 섞여 있습니다.</p>
+  <table>
+    <thead><tr><th>약물</th><th class="n">제목·초록 동시검색 건수</th><th>약물</th><th class="n">건수</th></tr></thead>
+    <tbody>
+      <tr><td>Propranolol</td><td class="n">208</td><td>Lidocaine</td><td class="n">71</td></tr>
+      <tr><td>Bupivacaine</td><td class="n">78</td><td>Melatonin</td><td class="n">41</td></tr>
+      <tr><td>Ketamine</td><td class="n">34</td><td>Donepezil</td><td class="n">27</td></tr>
+      <tr><td>Atenolol</td><td class="n">26</td><td>Valproic Acid</td><td class="n">23</td></tr>
+      <tr><td>Amitriptyline</td><td class="n">22</td><td>Cannabidiol</td><td class="n">19</td></tr>
+      <tr><td>Celecoxib</td><td class="n">13</td><td>Suramin</td><td class="n">11</td></tr>
+      <tr><td>Fluoxetine</td><td class="n">9</td><td>Haloperidol</td><td class="n">6</td></tr>
+      <tr><td>Metoclopramide</td><td class="n">6</td><td>Acetylsalicylic Acid</td><td class="n">5</td></tr>
+      <tr><td>Naltrexone</td><td class="n">5</td><td>Reserpine</td><td class="n">4</td></tr>
+      <tr><td>Dimethyl Fumarate</td><td class="n">3</td><td>Thioridazine</td><td class="n">2</td></tr>
+      <tr><td>Fingolimod</td><td class="n">1</td><td>Semaglutide</td><td class="n">1</td></tr>
+      <tr><td>Benzatropine</td><td class="n">0</td><td>Ibudilast</td><td class="n">0</td></tr>
+    </tbody>
+  </table>
+  <p>교감신경·국소마취 축은 문헌이 쌓여 있는 반면, 표적은 신경 쪽인데 신경-암 제목·초록 문헌이 거의 없는 약이 있습니다. <span class="ai">「AI 뮤즈 판단」</span> 이 0건·한 자릿수 약물들이 빈틈 목록의 출발점입니다. 단, 검색어에 걸리지 않는 문헌이 있을 수 있어 “없다”가 아니라 “이 검색으로는 잡히지 않았다”로 읽어야 합니다.</p>
+  <h3>예로 든 논문 (전부 [제목만] — 방향·등급 확정 안 함)</h3>
+  <ul>
+    <li>교감신경-종양 상호작용을 끊는 나노소포 연구, 2026. <a href="https://doi.org/10.1038/s41467-026-72847-1">https://doi.org/10.1038/s41467-026-72847-1</a> [제목만]</li>
+    <li>부피바카인 나노입자가 종양미세환경의 노르아드레날린성 신경을 억제해 삼중음성 유방종양 성장을 억제한다는 연구, 2025. <a href="https://doi.org/10.2147/ijn.s515895">https://doi.org/10.2147/ijn.s515895</a> [제목만]</li>
+    <li>프로프라놀롤과 날트렉손 병용이 유방암 세포와 면역환경에 작용한다는 전임상 연구, 2021. <a href="https://doi.org/10.3390/cancers13194858">https://doi.org/10.3390/cancers13194858</a> [제목만]</li>
+    <li>GLP-1 수용체 작용제가 GLP-1 수용체를 발현하는 신경내분비 종양세포 증식을 촉진한다는 연구, 2025. <a href="https://doi.org/10.1016/j.surg.2024.09.052">https://doi.org/10.1016/j.surg.2024.09.052</a> [제목만]</li>
+  </ul>
+</section>
+
+<section id="counter">
+  <h2>반증 코드 S1–S9</h2>
+  <p>같은 자료를 대조한 것은 독립 확인이 아니므로, 이 구역은 “이 관계는 착시일 수 있다” 쪽의 점검표입니다. 근거는 PubMed 초록 약 60편이며 원문 확인은 0편입니다.</p>
+  <table class="resp">
+    <thead><tr><th>코드</th><th>주의</th></tr></thead>
+    <tbody>
+      <tr><td data-l="코드"><strong>S1</strong></td><td data-l="주의"><strong>수용체 ≠ 신경.</strong> 그 수용체는 종양세포·면역세포·세균에도 있다. 비신경 아세틸콜린·담즙산이 무스카린 수용체를 직접 조절한다 [초록확인] — PMID 34884958, 18262434, 21921156.</td></tr>
+      <tr><td data-l="코드"><strong>S2</strong></td><td data-l="주의"><strong>세포 안 신호 ≠ 신경 신호.</strong> AKT·ERK·NF-κB·Wnt·Hedgehog 적중을 “신경 신호”로 쓰면 오독. (예: 이트라코나졸의 표적 열은 ERG11 하나뿐 — 신경 표적 없음)</td></tr>
+      <tr><td data-l="코드"><strong>S3</strong></td><td data-l="주의"><strong>전신 아드레날린 ≠ 신경 말단.</strong> 부신에서 나와 혈액으로 도는 아드레날린과 교감신경 말단의 노르아드레날린은 다른 실험이다. β차단제는 심장·면역세포·종양세포의 β수용체를 모두 막는다.</td></tr>
+      <tr><td data-l="코드"><strong>S4</strong></td><td data-l="주의"><strong>절단·차단 의존성 ≠ 3b 수송.</strong> 절단·길항제 효과는 3a(의존성). 3b는 종양 안 화물 농도 추적이 있어야 한다 — 0건.</td></tr>
+      <tr><td data-l="코드"><strong>S5</strong></td><td data-l="주의"><strong>이름만 신경 표적.</strong> NTRK는 융합 암유전자(NTRK fusion)와 신경영양인자 수용체가 같은 유전자다 [PMID 30333516]; SIGMAR1은 내질망 단백질; 말초성 아편 수용체(로페라마이드·메틸날트렉손)는 뇌를 통과하지 않는 쪽.</td></tr>
+      <tr><td data-l="코드"><strong>S6</strong></td><td data-l="주의"><strong>표적 열 기계 매칭 함정.</strong> 비인간 유전자 토큰 68개가 34개 약에 섞여 있다(ERG11, unc-38, unc-63, lev-1, unc-29, gyrA, rpoB 등). 빈 칸 40개(리튬은 표적 칸이 비었지만 GSK3β 저해제로 알려져 있다 — 빈 칸 ≠ 표적 없음). 정규식 사각지대: 멜라토닌(MTNR1A/B), 레세르핀(SLC18A2/A1)이 131 밖으로 빠졌다.</td></tr>
+      <tr><td data-l="코드"><strong>S7</strong></td><td data-l="주의"><strong>농도.</strong> 시험관 농도가 사람 혈중에서 안 나오는 경우가 있다 [PMID 38064014]. “AUC가 IC50에 가장 가깝고, 그나마 제안(suggestion)”이라는 비판.</td></tr>
+      <tr><td data-l="코드"><strong>S8</strong></td><td data-l="주의"><strong>과장·상태.</strong> 제목 과장, 프리프린트, Expression of concern, 철회, 이해충돌 → 상태 점검 목록 참조.</td></tr>
+      <tr><td data-l="코드"><strong>S9</strong></td><td data-l="주의"><strong>대안 경로(혈액·림프).</strong> 약은 절단과 무관하게 혈액으로 종양에 간다. 절단이 위 배출·흡수를 바꿔 약동학(PK)을 바꿀 수도 있다 — 개 실험에서는 프로프라놀롤 PK의 임상적으로 유의한 변화가 없었다 [PMID 2352138].</td></tr>
+    </tbody>
+  </table>
+
+  <h3>핵심 반례</h3>
+  <ul>
+    <li><strong>도네페질 — 방향이 반대다.</strong> 기저전뇌 콜린성 입력의 아세틸콜린이 CHRM3를 통해 교모세포종 진행을 촉진하고, 도네페질은 질병을 악화시켰습니다 [초록확인, 동물·세포, PMID 40829591]. 모델에서 종양을 줄인 스코폴라민·아트로핀·다리페나신·텔렌제핀·피렌제핀은 redo_db에 없습니다. <span class="ai">「AI 뮤즈 판단」</span> ReDO 목록은 cancer neuroscience 실험에 쓰인 약의 목록이 아닙니다.</li>
+    <li><strong>β차단제 사람 관찰 메타는 null.</strong> 유방암 24편 메타 HR 0.90(0.78–1.04), 불멸시간 편향을 제거하면 null 쪽으로 더 약해지고 출판 편향이 있습니다 [PMID 38837086]. 폐암 10개 코호트 30,870명 OS HR 1.02(0.98–1.06) [PMID 33592015]. 프로프라놀롤 60명 RCT의 1차 종점은 유전자 발현 바이오마커입니다 [PMID 31754048].</li>
+    <li><strong>아프레피탄트 Nature 2024는 마우스다.</strong> 감각신경 물질 P → 종양 TACR1 축 차단이 여러 모델에서 유방암 성장·전이를 억제했습니다 [PMID 39112700]. 사람 시험은 폐암 기침 20명, 종점은 기침(증상)입니다 [PMID 32966755]. “기침이 줄었다”를 “전이가 줄었다”로 옮겨 쓰면 안 됩니다.</li>
+    <li><strong>시메티딘 RCT 2편의 기전은 E-selectin이다.</strong> 히스타민은 비만세포 매개물질 — 신경–암 렌즈가 아니라 면역·접착 렌즈(렌즈 2 쪽)입니다 [PMID 7736883, 11870500].</li>
+    <li><strong>항정신병약 × 유방암은 프로락틴 축이다.</strong> 540,737명 중 유방암 914례, 모든 항정신병약 aHR 1.35(1.14–1.61), 고프로락틴군 1.62 — 기전은 뇌하수체 D2 차단에 의한 프로락틴 상승이지 종양 신경 지배가 아닙니다 [PMID 34864772].</li>
+    <li><strong>기계 매칭 실례.</strong> 아미트립틸린의 NTRK1/NTRK2와 포스타마티닙 300개 키나제 중 NTRK는 “신경–암 관계”가 아니라 키나제 활성 스펙트럼입니다. 레바미솔의 cholinergic 적중 4개(unc-38, unc-63, lev-1, unc-29)는 예쁜꼬마선충 니코틴 수용체 유전자 — 구충제 기전입니다. 아세트아미노펜의 “serotonergic·adrenergic” 분류는 SLC6A4/SLC6A2 적중 때문으로, 진통 기전(COX·TRPV1)과 다른 층입니다.</li>
+    <li><strong>절단 비특이 효과.</strong> 위 배출·영양, 담즙, 균총, sham 자체의 효과를 분리한 pair-fed(쌍대급식) 통제는 어느 절단-암 논문 원문에서도 찾지 못했습니다. 사람 미주 보존 RCT(264명)는 기능 종점 개선, 전이 차이 없음, 추적 12개월입니다 [PMID 39535740]. <span class="ai">「AI 뮤즈 판단」</span> ReDO 약물 표에서는 “절단 실험과 약물 실험을 같은 축에 놓지 말 것”만 가져가면 됩니다.</li>
+  </ul>
+</section>
+
+<section id="status">
+  <h2>상태 점검 — 철회·EoC·프리프린트·이해충돌</h2>
+  <ul>
+    <li><strong>철회 — 근거에서 제외.</strong> PMID 30450012 (2018 Cancer Cell Int) “M3 muscarinic acetylcholine receptors regulate epithelial-mesenchymal transition, perineural invasion, and migration/metastasis in cholangiocarcinoma through the AKT pathway” — PubMed 논문유형 “Retracted Publication”. <a href="https://doi.org/10.1186/s12935-018-0667-z">https://doi.org/10.1186/s12935-018-0667-z</a>. 제목에 perineural invasion이 있어 신경–암 검색에 자주 걸리는 논문이라, 제외했다고 명시합니다.</li>
+    <li><strong>Expression of concern — 철회 아님.</strong> Renz 2018 PMID 30185628, 무스카린 수용체를 통한 콜린성 신호가 췌장 종양형성을 억제한다는 보고. 참조에 EoC 항목이 있습니다 (EoC DOI <a href="https://doi.org/10.1158/2159-8290.CD-26-1218">https://doi.org/10.1158/2159-8290.CD-26-1218</a>). 원문 DOI <a href="https://doi.org/10.1158/2159-8290.CD-18-0046">https://doi.org/10.1158/2159-8290.CD-18-0046</a> [초록확인].</li>
+    <li><strong>프리프린트.</strong> Bauer 2024 bioRxiv PMID 38328040 <a href="https://doi.org/10.1101/2024.01.23.576951">https://doi.org/10.1101/2024.01.23.576951</a> [프리프린트]; Kumar 2026 bioRxiv <a href="https://www.biorxiv.org/content/10.64898/2026.05.15.725489v1.full">https://www.biorxiv.org/content/10.64898/2026.05.15.725489v1.full</a> [프리프린트·제목만]. 동료심사 전입니다.</li>
+    <li><strong>이해충돌.</strong> PMID 32962202 (아프레피탄트 재창출 서술 리뷰 저자가 NK1R 길항제 항암 특허 출원 보유), PMID 40652143 (프로프라놀롤 체계적 문헌고찰 저자 중 1명이 Oncolodyne CEO).</li>
+    <li><strong>Comment.</strong> 논문유형에 Comment가 붙은 것은 PMID 31754048 하나(이번 조회 기준). 약 30편 esummary 조회에서 그 밖의 철회·EoC 논문유형은 없었습니다. 375개 약 전체에 대한 철회 스캔은 하지 않았습니다(초록 60편 범위) [미확인].</li>
+  </ul>
+</section>
+
+<section id="gaps">
+  <h2>빈틈과 수정 우선순위</h2>
+  <h3>빈틈 — 문헌이 없는 약물, 아무도 묻지 않은 질문</h3>
+  <ul>
+    <li><strong>3b 화물 증거:</strong> 분류표 어디에도 약·대사체·미생물 산물이 신경을 타고 종양에 도달했다는 직접 추적(A등급) 항목이 없습니다. 절단-암 논문에서 종양 내 화물 농도 측정 0건, ReDO 약물을 미주신경 안에서 추적한 연구 0건 — “찾지 못했다”이며 전수 검색은 아닙니다.</li>
+    <li><strong>ReDO 약물 × 미주 절단 교차 실험:</strong> 종양 종점 연구를 찾지 못했고, 개 PK 연구(PMID 2352138)만 나왔습니다.</li>
+    <li><strong>목록과 문헌의 불일치:</strong> 신경–암 실험에 쓰인 약(스코폴라민·아트로핀·다리페나신·텔렌제핀·피렌제핀·캡사이신·6-OHDA·보툴리눔독소·가바펜틴·프레가발린 등)은 redo_db에 없고, 악화 방향 약(도네페질)은 목록 안에 있습니다.</li>
+    <li><strong>표적표의 잡음:</strong> 부차 표적이 섞여 있어 표적표만으로 세면 신경 약물 수가 부풀려집니다. 예: Nicardipine에 CHRM1–5가, Verapamil에 SLC6A4가, Orlistat에 CNR1이 적혀 있습니다.</li>
+    <li><strong>표적 미기재 40개:</strong> 표적이 비었다는 것은 관계가 없다는 뜻이 아닙니다(예: 리튬). redo_db 플래그 정의 문건 없음, DrugBank 친화력 미확인.</li>
+    <li><strong>NGF/Trk 축이 사실상 비어 있음:</strong> 태그는 2개(Amitriptyline, Fostamatinib)뿐이고 둘 다 부차 표적 목록 안에 있습니다. 신경주위침범·슈반세포를 직접 표적으로 적은 약은 이 파일에서 찾지 못했습니다.</li>
+    <li><strong>아프레피탄트:</strong> 사람 종양 종점 0건, TACR1 축 절단 실험은 찾지 못했고, 독립 재현도 미확인입니다.</li>
+    <li><strong>무스카린 M1(억제 방향)과 M3(촉진 방향)</strong>를 나눈 ReDO 약물 임상시험은 찾지 못했습니다. 조직특이 CHRM3 KO로 비신경 아세틸콜린과 가른 실험도 ReDO 약물에서는 찾지 못했습니다.</li>
+    <li><strong>사람 종양 종점 RCT:</strong> 신경 표적 ReDO 약 기준 찾지 못했습니다. 제목·초록 검색 0건·한 자릿수 약물(벤즈아트로핀 0, 이부딜라스트 0, 핑골리모드 1, 세마글루티드 1, 티오리다진 2)이 빈틈 목록의 출발점입니다 <span class="ai">「AI 뮤즈 판단」</span>.</li>
+  </ul>
+  <h3>수정 우선순위</h3>
+  <div class="card">
+    <p style="font-size:1.05rem"><span class="ai">「AI 뮤즈 판단」</span> <strong>1) 콜린성</strong> — 도네페질(악화 쪽)·메만틴(α7 길항)·비페리덴 → <strong>2) NK1R</strong> — 아프레피탄트 → <strong>3) 교감/β</strong> — 프로프라놀롤·카베딜롤·티몰롤(아테놀롤 대조, 기전 확인용) → <strong>4) 국소마취</strong> — 리도카인·부피바카인 → 5) α1·항정신병약(프로락틴 축이라 하향).</p>
+    <p style="margin-bottom:0">처음 우선순위는 교감/β와 국소마취를 1순위에 뒀으나, 사람 근거 null과 아프레피탄트 누락이 확인돼 위 순서로 고쳤습니다. β축의 “854건” 같은 수는 규모 지표일 뿐 등급으로 읽으면 안 됩니다.</p>
+  </div>
+  <h3>연구자들이 왜 신경 쪽을 봤는가 (초록·제목 기준, 일부 <span class="ai">「AI 뮤즈 판단」</span>)</h3>
+  <ol>
+    <li>수술 코호트에서 설명되지 않는 방향 차이(위암 절단 시 ↓ vs 췌장암 절단 시 ↑)에서 기전을 신경에서 찾았습니다.</li>
+    <li>신경이 종양을 직접 만진다는 발견(Zhao 2014 M3R→Wnt, 신경-종양 시냅스)에서 종양세포 수용체를 약으로 두드리는 발상이 나왔습니다.</li>
+    <li>기존 약의 예상 밖 임상 관찰(β차단제 복용 환자의 생존차, 수술 주위 국소마취와 재발)이 재창출 동기가 됐습니다.</li>
+    <li>신경-면역 축(α7 nAChR 콜린성 항염증)을 이미 건드리는 약(도네페질·메만틴)이 후보가 됐습니다.</li>
+  </ol>
+  <p class="small">주의: 후속 인용이 그 저자가 알았다는 증거는 아닙니다. 저자 본인의 이전 논문 확인은 [미확인]입니다.</p>
+</section>
+
+
+<section id="refs">
+  <h2>핵심 참고문헌</h2>
+  <p class="small">한국어 제목은 번역이며, 영어 원제와 DOI 전체 주소를 함께 적었습니다. 확인 수준은 각 항목 끝 표시를 따릅니다.</p>
+  <h3>배경 — 분야와 렌즈 3</h3>
+  <ol class="refs">
+    <li>「암 신경과학의 떠오르는 분야를 위한 로드맵」 · <span class="en">Roadmap for the Emerging Field of Cancer Neuroscience</span> · Cell 2020 · <a href="https://doi.org/10.1016/j.cell.2020.03.034">https://doi.org/10.1016/j.cell.2020.03.034</a> [제목·서지 수준]</li>
+    <li>「암 신경과학: 분야의 상태와 떠오르는 방향」 · <span class="en">Cancer neuroscience: State of the field, emerging directions</span> · Cell 2023 · <a href="https://doi.org/10.1016/j.cell.2023.02.002">https://doi.org/10.1016/j.cell.2023.02.002</a> [제목·서지 수준]</li>
+    <li>「암의 신경과학」 · <span class="en">The neuroscience of cancer</span> · Nature 2023 · <a href="https://doi.org/10.1038/s41586-023-05968-y">https://doi.org/10.1038/s41586-023-05968-y</a> [제목·서지 수준]</li>
+    <li>「암의 특징은 종양미세환경에서 신경과학과 만난다」 · <span class="en">Cancer hallmarks intersect with neuroscience in the tumor microenvironment</span> · Cancer Cell 2023 · <a href="https://doi.org/10.1016/j.ccell.2023.02.012">https://doi.org/10.1016/j.ccell.2023.02.012</a> [제목·서지 수준]</li>
+    <li>ReDO 약물 목록 원본: <a href="https://data.tp53.org.uk/redo_db.txt">https://data.tp53.org.uk/redo_db.txt</a> [파일 직접 파싱, 2026-12-30]</li>
+  </ol>
+  <h3>신경–암 실험과 대표 약물</h3>
+  <ol class="refs" start="6">
+    <li>「신경세포의 물질 P가 세포 밖 RNA–TLR7 축을 통해 전이를 이끈다」 · <span class="en">Neuronal substance P drives metastasis through an extracellular RNA-TLR7 axis</span> · Nature 2024 · PMID 39112700 · <a href="https://doi.org/10.1038/s41586-024-07767-5">https://doi.org/10.1038/s41586-024-07767-5</a> [초록확인, 동물·세포]</li>
+    <li>「장거리 콜린성 입력이 교모세포종 진행을 촉진한다」 · <span class="en">Long-range cholinergic input promotes glioblastoma progression</span> · Cancer Cell 2025 · PMID 40829591 · <a href="https://doi.org/10.1016/j.ccell.2025.07.024">https://doi.org/10.1016/j.ccell.2025.07.024</a> [초록확인, 동물·세포]</li>
+    <li>「폐암 기침에 대한 아프레피탄트: 무작위 위약대조 시험과 기전」 · <span class="en">Aprepitant for Cough in Lung Cancer. A Randomized Placebo-controlled Trial and Mechanistic Insights</span> · Am J Respir Crit Care Med 2021 · PMID 32966755 · <a href="https://doi.org/10.1164/rccm.202006-2359OC">https://doi.org/10.1164/rccm.202006-2359OC</a> [초록확인, 사람·RCT·증상 종점]</li>
+    <li>「β차단제 사용과 유방암 결과: 메타분석」 · <span class="en">Beta-blocker use and breast cancer outcomes: a meta-analysis</span> · Breast Cancer Res Treat 2024 · PMID 38837086 · <a href="https://doi.org/10.1007/s10549-024-07263-4">https://doi.org/10.1007/s10549-024-07263-4</a> [초록확인, 사람·메타]</li>
+    <li>「폐암 환자의 β차단제와 생존: 메타분석」 · <span class="en">Beta-blocker and survival in patients with lung cancer: A meta-analysis</span> · PLoS One 2021 · PMID 33592015 · <a href="https://doi.org/10.1371/journal.pone.0245773">https://doi.org/10.1371/journal.pone.0245773</a> [초록확인, 사람·메타]</li>
+    <li>「수술 전 프로프라놀롤 β차단이 유방암의 전이 바이오마커를 감소시킨다: 2상 무작위 시험」 · <span class="en">Preoperative β-Blockade with Propranolol Reduces Biomarkers of Metastasis in Breast Cancer: A Phase II Randomized Trial</span> · Clin Cancer Res 2020 · PMID 31754048 · <a href="https://doi.org/10.1158/1078-0432.CCR-19-2641">https://doi.org/10.1158/1078-0432.CCR-19-2641</a> [초록확인, 사람·RCT·바이오마커 종점]</li>
+    <li>「아세틸콜린 합성 T세포가 미주신경 회로의 신경 신호를 중계한다」 · <span class="en">Acetylcholine-synthesizing T cells relay neural signals in a vagus nerve circuit</span> · Science 2011 · PMID 21921156 · <a href="https://doi.org/10.1126/science.1209985">https://doi.org/10.1126/science.1209985</a> [초록확인, 동물]</li>
+    <li>「암 관련 인지장애에 대한 도네페질: 체계적 문헌고찰 및 메타분석」 · <span class="en">Donepezil for cancer-related cognitive impairment: systematic review and meta-analysis</span> · Clin Exp Med 2025 · PMID 40495003 · <a href="https://doi.org/10.1007/s10238-025-01708-w">https://doi.org/10.1007/s10238-025-01708-w</a> [초록확인, 사람·메타]</li>
+    <li>「대장암 보조치료로서의 시메티딘: 이중맹검 무작위 파일럿 시험」 · <span class="en">Cimetidine as an adjuvant treatment in colorectal cancer. A double-blind, randomized pilot study</span> · Dis Colon Rectum 1995 · PMID 7736883 · <a href="https://doi.org/10.1007/BF02148852">https://doi.org/10.1007/BF02148852</a> [초록확인, 사람·RCT]</li>
+    <li>「프로락틴을 올리는 항정신병약과 유방암 위험: 미국 여성(18–64세) 관찰 연구」 · <span class="en">Risk of Breast Cancer With Prolactin Elevating Antipsychotic Drugs: An Observational Study of US Women (Ages 18-64 Years)</span> · J Clin Psychopharmacol 2022 · PMID 34864772 · <a href="https://doi.org/10.1097/JCP.0000000000001513">https://doi.org/10.1097/JCP.0000000000001513</a> [초록확인, 사람·관찰]</li>
+    <li>「날트렉손이 암 진행·사망에 미치는 영향: 사람·동물·세포 연구 체계적 문헌고찰」 · <span class="en">Naltrexone's Impact on Cancer Progression and Mortality: A Systematic Review of Studies in Humans, Animal Models, and Cell Cultures</span> · Adv Ther 2021 · PMID 33337537 · <a href="https://doi.org/10.1007/s12325-020-01591-9">https://doi.org/10.1007/s12325-020-01591-9</a> [초록확인, 리뷰]</li>
+    <li>「개에서 미주신경 절단과 부분 위절제가 프로프라놀롤 이성질체 약동학에 미치는 영향」 · <span class="en">Effects of truncal vagotomy and partial gastrectomy on the pharmacokinetics of propranolol enantiomers in dogs</span> · J Pharm Sci 1990 · PMID 2352138 · <a href="https://doi.org/10.1002/jps.2600790404">https://doi.org/10.1002/jps.2600790404</a> [초록확인, 동물·PK]</li>
+    <li>「암 재창출 후보 약물의 시험관 연구를 위한 임상적으로 타당한 농도 선택: 제안」 · <span class="en">Selection of clinically relevant drug concentrations for in vitro studies of candidates drugs for cancer repurposing: a proposal</span> · Clin Transl Oncol 2024 · PMID 38064014 · <a href="https://doi.org/10.1007/s12094-023-03352-w">https://doi.org/10.1007/s12094-023-03352-w</a> [초록확인, 리뷰]</li>
+    <li>「NTRK 융합 양성 암과 TRK 억제제 치료」 · <span class="en">NTRK fusion-positive cancers and TRK inhibitor therapy</span> · Nat Rev Clin Oncol 2018 · PMID 30333516 · <a href="https://doi.org/10.1038/s41571-018-0113-0">https://doi.org/10.1038/s41571-018-0113-0</a> [초록확인, 리뷰]</li>
+    <li>「조기 원위부 위암에서 미주신경 보존(모니터링·인도시아닌그린 표지): 무작위 임상시험」 · <span class="en">Vagus Nerve Preservation for Early Distal Gastric Cancer With Monitoring and Indocyanine Green Labeling: A Randomized Clinical Trial</span> · JAMA Surg 2025 · PMID 39535740 · <a href="https://doi.org/10.1001/jamasurg.2024.5077">https://doi.org/10.1001/jamasurg.2024.5077</a> [초록확인, 사람·RCT]</li>
+  </ol>
+  <div class="danger">치료 조언이 아닙니다. 동물 모델 결과를 사람 치료로 옮길 수 없습니다. 이 문서는 치료 결정을 대신하지 않습니다.</div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>렌즈 색 정의</strong> — 색은 우열이 아니라 구분 표시입니다.</p>
+    <div class="lensrow">
+      <div class="lens l1">렌즈 1 — 약 자체<br>적갈색 #b0512b</div>
+      <div class="lens l2">렌즈 2 — 이웃 끊기<br>녹색 #0f8a5e</div>
+      <div class="lens l3">렌즈 3 — 신경 전체<br>보라색 #6d4fc2 · 밴드 #341a6b</div>
+    </div>
+    <p>커뮤니티용 문서: <a href="https://davidkangkr.github.io/nerve-cancer-briefings/2026-12-30_redo-cancer-neuroscience_community.html">https://davidkangkr.github.io/nerve-cancer-briefings/2026-12-30_redo-cancer-neuroscience_community.html</a></p>
+    <p>375행 전체 분류표는 별도 분류표 파일에 있습니다. <span style="color:#ff9aa5;font-weight:900">「AI 뮤즈 판단」</span> 표시는 AI의 해석이며, 기록과 분리해 적었습니다.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="용도변경 약물 375개(ReDO)가 암과 신경의 관계(Cancer neuroscience)에 어떻게 닿는지 전수 분류한 회원용 쉬운 설명. 핵심 신경전달물질 표적 85개, 물질 수송(3b) 직접 증거 0건, 사람 종양 종점 근거는 사실상 없음을 기록 그대로 정리했습니다.">
+<meta name="keywords" content="ReDO, 용도변경 약물, Cancer neuroscience, 암 신경과학, 미주신경, 아프레피탄트, 도네페질, 프로프라놀롤, 베타차단제, NK1R, 렌즈 3">
+<link rel="icon" href="data:,">
+<title>용도변경 약 375개, 신경과 암 사이 어디쯤 있을까? — ReDO × Cancer neuroscience (회원용)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#ffffff,#120a26);
+  --ink:light-dark(#1c1430,#ece7f8);
+  --mute:light-dark(#574d73,#b3a9d1);
+  --band:#341a6b;
+  --band-ink:#f4f0ff;
+  --band-mute:#c9bdf0;
+  --panel:light-dark(#f4f1fb,#1d1238);
+  --panel2:light-dark(#ece5fa,#26184a);
+  --line:light-dark(#ddd3f2,#3a2a66);
+  --p:#6d4fc2;
+  --p-ink:light-dark(#54389e,#c4aef5);
+  --hot:light-dark(#c2183f,#ff7d9c);
+  --lens1:#b0512b;
+  --lens2:#0f8a5e;
+  --lens3:#6d4fc2;
+  --easy-bg:light-dark(#fdf6e3,#2a2110);
+  --easy-line:light-dark(#e8d48a,#6b5a26);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Noto Sans KR",-apple-system,"Malgun Gothic",sans-serif;
+  font-size:17px;line-height:1.72;word-break:keep-all;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+}
+.wrap{max-width:860px;margin-inline:auto;padding-inline:20px}
+a{color:var(--p-ink);overflow-wrap:anywhere}
+p{margin:0 0 14px}
+h1,h2,h3{line-height:1.32;margin:0}
+small{font-size:.85em;color:var(--mute)}
+
+/* ---------- header ---------- */
+header.band{background:var(--band);color:var(--band-ink);padding:44px 0 34px}
+header .kicker{font-size:14px;font-weight:700;letter-spacing:.04em;color:var(--band-mute);margin-bottom:12px}
+header h1{font-size:clamp(27px,5.4vw,40px);font-weight:900;letter-spacing:-.01em}
+header .lead{margin-top:16px;font-size:18px;color:var(--band-mute);max-width:44em}
+header .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+header .meta span{border:1px solid #5b439e;border-radius:999px;padding:5px 13px;font-size:14px;color:var(--band-ink)}
+.flow{margin-top:28px;background:rgba(255,255,255,.06);border:1px solid #4c3588;border-radius:16px;padding:18px 14px 8px}
+.flow svg{display:block;width:100%;height:auto}
+.flow figcaption{text-align:center;font-size:14px;color:var(--band-mute);padding:6px 4px 10px}
+
+/* ---------- toc ---------- */
+nav.toc{padding:22px 0 4px}
+nav.toc .chips{display:flex;flex-wrap:wrap;gap:8px}
+nav.toc a{
+  display:inline-flex;align-items:center;min-height:38px;padding:6px 14px;
+  border:1px solid var(--line);border-radius:999px;background:var(--panel);
+  color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;
+}
+nav.toc a:hover{border-color:var(--p)}
+
+/* ---------- sections ---------- */
+section{padding:30px 0 6px}
+.term{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.term .sn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:30px;height:30px;border-radius:9px;background:var(--p);color:#fff;
+  font-weight:900;font-size:16px;flex:none;
+}
+.term .tname{font-weight:700;color:var(--p-ink);font-size:15px}
+h2{font-size:clamp(22px,4.4vw,29px);font-weight:900;margin-bottom:14px}
+h3{font-size:19px;font-weight:700;margin:22px 0 8px}
+.key{
+  border-left:4px solid var(--p);background:var(--panel);
+  border-radius:0 12px 12px 0;padding:14px 18px;margin:16px 0;
+}
+.key p:last-child{margin-bottom:0}
+.easy{
+  background:var(--easy-bg);border:1px solid var(--easy-line);
+  border-radius:12px;padding:13px 17px;margin:14px 0;font-size:16px;
+}
+.easy .lab{font-weight:900;color:light-dark(#8a6d1a,#e8d48a);margin-right:6px}
+.easy p:last-child{margin-bottom:0}
+.ai{
+  display:inline-block;background:var(--hot);color:#fff;font-weight:700;
+  font-size:13px;border-radius:6px;padding:1px 8px;margin-right:6px;vertical-align:2px;
+}
+.tag{
+  display:inline-block;border:1px solid var(--line);background:var(--panel);
+  border-radius:999px;padding:1px 10px;font-size:13px;color:var(--mute);margin-right:5px;
+}
+ul{margin:0 0 14px;padding-left:22px}
+li{margin-bottom:7px}
+li::marker{color:var(--p)}
+
+/* 30초 요약 */
+.sum30{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 22px 8px}
+.bignums{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:6px 0 18px}
+.bignums .bn{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px 10px;text-align:center}
+.bignums .n{font-size:clamp(32px,7vw,46px);font-weight:900;color:var(--p-ink);line-height:1.1}
+.bignums .d{font-size:14px;color:var(--mute);margin-top:4px;line-height:1.45}
+@media (max-width:560px){.bignums{grid-template-columns:1fr 1fr 1fr;gap:8px}.bignums .d{font-size:12.5px}}
+
+/* 렌즈 카드 */
+.lenses{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.lens{border:1px solid var(--line);border-top:5px solid var(--lc);border-radius:14px;padding:16px;background:var(--panel)}
+.lens h3{margin:0 0 6px;font-size:17px}
+.lens .q{font-weight:700;margin-bottom:8px}
+.lens p{font-size:15px;color:var(--mute);margin-bottom:10px}
+.lens a{font-size:13.5px}
+@media (max-width:680px){.lenses{grid-template-columns:1fr}}
+
+/* 전화 vs 택배 */
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.vs .card{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--panel)}
+.vs .card h3{margin-top:0}
+.vs svg{display:block;width:100%;height:auto;margin:4px 0 10px}
+.vs p{font-size:15.5px;margin-bottom:8px}
+.vs .verdict{font-weight:700}
+@media (max-width:680px){.vs{grid-template-columns:1fr}}
+
+/* 막대 */
+.bars{margin:18px 0 8px}
+.bar-row{display:grid;grid-template-columns:1fr auto;gap:4px 12px;margin-bottom:14px;align-items:baseline}
+.bar-row .bl{font-size:15.5px;font-weight:500}
+.bar-row .bv{font-weight:900;color:var(--p-ink);font-size:18px}
+.bar-track{grid-column:1/-1;height:16px;background:var(--panel2);border-radius:8px;overflow:hidden}
+.bar-fill{height:100%;border-radius:8px;background:var(--p)}
+.bar-fill.faint{background:light-dark(#9a83d8,#7a5cc9)}
+.bar-fill.grey{background:light-dark(#8d84a8,#6e6390)}
+.caption{font-size:14px;color:var(--mute);margin-top:4px}
+
+/* 약물 카드 */
+.drugs{display:grid;grid-template-columns:1fr;gap:12px;margin:16px 0}
+.drug{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:var(--panel)}
+.drug h3{margin:0 0 4px;font-size:20px}
+.drug .sub{color:var(--mute);font-size:15px;margin-bottom:10px}
+.drug p{font-size:16px}
+.drug .src{font-size:13.5px;color:var(--mute);margin-bottom:0}
+.dir{display:inline-block;font-weight:900;font-size:14px;border-radius:6px;padding:2px 10px;margin-left:8px;vertical-align:3px}
+.dir.down{background:light-dark(#e2f2ea,#0e2e22);color:light-dark(#0b6b4a,#5fd3a8)}
+.dir.up{background:light-dark(#fbe3e9,#3a1220);color:var(--hot)}
+.dir.none{background:var(--panel2);color:var(--mute)}
+
+/* 함정 */
+.traps{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.trap{border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.trap h3{margin:0 0 8px;font-size:17px}
+.trap h3 .no{color:var(--hot);font-weight:900;margin-right:6px}
+.trap p{font-size:15.5px;margin-bottom:0}
+@media (max-width:680px){.traps{grid-template-columns:1fr}}
+
+/* 접기 */
+details{border:1px solid var(--line);border-radius:14px;background:var(--panel);margin:12px 0}
+details summary{
+  cursor:pointer;font-weight:700;padding:14px 18px;min-height:44px;
+  display:flex;align-items:center;list-style:none;
+}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"＋";margin-left:auto;color:var(--p-ink);font-weight:900}
+details[open] summary::after{content:"－"}
+details .in{padding:0 18px 14px}
+details .in p,details .in li{font-size:16px}
+
+/* 다음 질문 순서 */
+.steps{counter-reset:st;margin:16px 0;padding:0;list-style:none}
+.steps li{
+  counter-increment:st;position:relative;padding:12px 16px 12px 58px;
+  border:1px solid var(--line);border-radius:12px;margin-bottom:10px;background:var(--panel);
+}
+.steps li::before{
+  content:counter(st);position:absolute;left:14px;top:12px;
+  width:30px;height:30px;border-radius:50%;background:var(--p);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:900;
+}
+.steps b{display:block}
+.steps span{font-size:15px;color:var(--mute)}
+
+/* footer */
+footer.band{background:var(--band);color:var(--band-ink);margin-top:44px;padding:34px 0 40px}
+footer h2{color:#fff;font-size:21px}
+footer p,footer li{color:var(--band-mute);font-size:15.5px}
+footer a{color:#d9ccff}
+footer .swatches{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 22px}
+footer .sw{border:1px solid #4c3588;border-radius:12px;padding:13px 15px;font-size:14.5px;color:var(--band-mute)}
+footer .sw .dot{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:8px;vertical-align:-2px}
+footer .sw b{color:#fff}
+@media (max-width:680px){footer .swatches{grid-template-columns:1fr}}
+footer ul{padding-left:20px}
+footer li::marker{color:#8f76d6}
+</style>
+</head>
+<body>
+
+<header class="band">
+  <div class="wrap">
+    <p class="kicker">회원용 · 렌즈 3(신경) · 2026-12-30</p>
+    <h1>용도변경 약 375개,<br>신경과 암 사이 어디쯤 있을까?</h1>
+    <p class="lead">종양은 신경을 불러들이고, 신경 신호는 종양을 돕기도 막기도 합니다. 그렇다면 우리가 아는 용도변경 약물(ReDO) 375개는 이 신경–암 관계와 얼마나 닿아 있을까요? 하나도 빠뜨리지 않고 전부 세어 본 기록입니다.</p>
+    <div class="meta">
+      <span>약물 375개 전수 분류</span>
+      <span>효능을 전제하지 않음</span>
+      <span>판단은 독자가</span>
+    </div>
+
+    <figure class="flow" style="margin-inline:0">
+      <svg viewBox="0 0 800 150" role="img" aria-label="회원 질문에서 375개 전수 세기, 반증 점검을 거쳐 판단은 독자에게로 이어지는 흐름 그림">
+        <!-- stickman 1: 질문 -->
+        <g stroke="#e6ddff" stroke-width="4" stroke-linecap="round" fill="none">
+          <circle cx="90" cy="38" r="14" fill="none"/>
+          <path d="M90 52 V92 M90 64 L66 82 M90 64 L116 48 M90 92 L70 122 M90 92 L110 122"/>
+        </g>
+        <text x="132" y="34" font-size="26" font-weight="900" fill="#ffd166">?</text>
+        <text x="90" y="146" font-size="16" font-weight="700" fill="#f4f0ff" text-anchor="middle">회원 질문</text>
+        <!-- arrow -->
+        <path d="M168 72 H216 M206 60 L220 72 L206 84" stroke="#8f76d6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- stickman 2: 세기 -->
+        <g stroke="#e6ddff" stroke-width="4" stroke-linecap="round" fill="none">
+          <circle cx="300" cy="38" r="14" fill="none"/>
+          <path d="M300 52 V92 M300 64 L276 78 M300 64 L326 78 M300 92 L282 122 M300 92 L318 122"/>
+        </g>
+        <g fill="#c9bdf0">
+          <rect x="330" y="52" width="10" height="34" rx="3"/>
+          <rect x="346" y="42" width="10" height="44" rx="3"/>
+          <rect x="362" y="60" width="10" height="26" rx="3"/>
+        </g>
+        <text x="322" y="146" font-size="16" font-weight="700" fill="#f4f0ff" text-anchor="middle">375개 전수 세기</text>
+        <path d="M402 72 H450 M440 60 L454 72 L440 84" stroke="#8f76d6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- stickman 3: 반증 점검 -->
+        <g stroke="#e6ddff" stroke-width="4" stroke-linecap="round" fill="none">
+          <circle cx="534" cy="38" r="14" fill="none"/>
+          <path d="M534 52 V92 M534 64 L510 82 M534 64 L560 54 M534 92 L516 122 M534 92 L552 122"/>
+        </g>
+        <circle cx="584" cy="46" r="17" fill="none" stroke="#ffd166" stroke-width="4"/>
+        <path d="M596 59 L612 76" stroke="#ffd166" stroke-width="5" stroke-linecap="round"/>
+        <text x="556" y="146" font-size="16" font-weight="700" fill="#f4f0ff" text-anchor="middle">반증 점검</text>
+        <path d="M636 72 H684 M674 60 L688 72 L674 84" stroke="#8f76d6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- stickman 4: 판단은 독자 -->
+        <g stroke="#e6ddff" stroke-width="4" stroke-linecap="round" fill="none">
+          <circle cx="736" cy="38" r="14" fill="none"/>
+          <path d="M736 52 V92 M736 64 L712 52 M736 64 L760 52 M736 92 L718 122 M736 92 L754 122"/>
+        </g>
+        <text x="736" y="146" font-size="16" font-weight="700" fill="#f4f0ff" text-anchor="middle">판단은 독자</text>
+      </svg>
+      <figcaption>질문 → 전부 세기 → 착시인지 점검하기 → 판단은 독자가 합니다</figcaption>
+    </figure>
+  </div>
+</header>
+
+<nav class="toc wrap" aria-label="목차">
+  <div class="chips">
+    <a href="#sum30">30초 요약</a>
+    <a href="#why">왜 이 질문인가</a>
+    <a href="#easy3">전화 통화와 택배</a>
+    <a href="#count">375개 세어 보기</a>
+    <a href="#drugs">대표 약 3개</a>
+    <a href="#traps">착시 함정 6가지</a>
+    <a href="#gaps">빈틈</a>
+    <a href="#next">다음 질문</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<section id="sum30">
+  <div class="term"><span class="sn">1</span><span class="tname">30초 요약</span></div>
+  <h2>결론부터, 다섯 줄로</h2>
+  <div class="sum30">
+    <div class="bignums">
+      <div class="bn"><div class="n">375</div><div class="d">센 약물 전부<br>(ReDO 목록)</div></div>
+      <div class="bn"><div class="n">85</div><div class="d">핵심 신경전달물질<br>표적이 적힌 약</div></div>
+      <div class="bn"><div class="n">0</div><div class="d">신경을 타고 종양에<br>닿았다는 직접 증거</div></div>
+    </div>
+    <ul>
+      <li>375개 중 핵심 신경전달물질 수용체·수송체 표적이 적힌 약은 <b>85개</b>, 신경 표적이 적혀 있지 않은 약은 <b>182개</b>입니다. 표적표에 적혀 있다는 것은 그 약이 신경을 통해 암에 작용한다는 뜻이 아닙니다.</li>
+      <li>약이나 미생물 산물이 <b>신경을 타고 종양까지 이동</b>했다는 직접 추적 증거는 <b>0건</b>입니다. 신경을 끊었더니 종양이 변했다는 기록은 있어도, 그것은 “신경 신호에 기대고 있었다”는 뜻이지 “물질이 신경을 타고 갔다”는 증거가 아닙니다.</li>
+      <li><b>사람에서 종양이 줄었다는 근거는 사실상 없습니다.</b> 베타차단제 관찰 연구들을 모으면 효과 없음(null) 쪽이고, 프로프라놀롤은 60명짜리 바이오마커 시험 1편, 아프레피탄트는 사람에서는 기침 시험 20명뿐입니다.</li>
+      <li>방향이 또렷한 기록에는 <b>반대 방향</b>도 있습니다. 도네페질은 동물 모델에서 종양을 <b>악화</b>시켰고, 아프레피탄트는 마우스에서 성장·전이를 <b>억제</b>했습니다.</li>
+      <li>그래서 이 문서는 “어떤 약이 이긴다”를 정하지 않습니다. 기록을 그대로 놓고, 다음에 무엇을 더 읽을지 질문만 남깁니다.</li>
+    </ul>
+  </div>
+  <div class="easy">
+    <p><span class="lab">쉽게 풀어 쓴 설명</span>약 목록 375개를 전부 펼쳐 놓고 “이 약은 신경과 닿아 있나?”를 하나씩 표시해 본 것입니다. 닿아 보이는 약이 85개쯤 있지만, 사람에서 실제로 종양에 효과가 있었다는 기록은 아직 거의 없습니다. 기대와 기록 사이의 간격이 이 문서의 핵심입니다.</p>
+  </div>
+</section>
+
+<section id="why">
+  <div class="term"><span class="sn">2</span><span class="tname">왜 이 질문인가</span></div>
+  <h2>꿈많은사람2는 용도변경 약을 세 가지 눈으로 봅니다</h2>
+  <p>렌즈는 확립된 사실이 아니라 질문 틀입니다. 색은 우열이 아니라 구분 표시입니다.</p>
+  <div class="lenses">
+    <div class="lens" style="--lc:var(--lens1)">
+      <h3>렌즈 1 — 약 자체</h3>
+      <p class="q">종양을 직접 치는가?</p>
+      <p>약이 몸에 흡수·분해되는 과정(PK)과 종양에서의 작용(PD)을 봅니다.</p>
+      <a href="https://davidkangkr.github.io/Repurposing-Drugs-in-Oncology/">https://davidkangkr.github.io/Repurposing-Drugs-in-Oncology/</a>
+    </div>
+    <div class="lens" style="--lc:var(--lens2)">
+      <h3>렌즈 2 — 이웃 끊기</h3>
+      <p class="q">종양을 돕는 이웃을 끊는가?</p>
+      <p>장내미생물과 종양 주변 환경(미세환경)이 종양을 돕는 길을 봅니다.</p>
+      <a href="https://davidkangkr.github.io/microbiome-cancer-briefings/">https://davidkangkr.github.io/microbiome-cancer-briefings/</a>
+    </div>
+    <div class="lens" style="--lc:var(--lens3)">
+      <h3>렌즈 3 — 신경 전체</h3>
+      <p class="q">무엇이, 어느 경로로, 어떻게, 언제?</p>
+      <p>신경 신호와 물질 이동이 종양에 닿는 길을 봅니다. 이 문서가 여기 속합니다.</p>
+      <a href="https://davidkangkr.github.io/nerve-cancer-briefings/">https://davidkangkr.github.io/nerve-cancer-briefings/</a>
+    </div>
+  </div>
+  <p>배경은 이렇습니다. 종양은 신경성장인자 같은 “여기로 와” 신호를 내서 신경을 불러들이고, 들어온 신경의 신호는 종양 성장을 돕기도 막기도 합니다. 동물 실험에서 신경을 끊으면 종양이 줄기도 해서, “신경 신호를 건드리는 약이 종양에도 닿지 않을까?”라는 질문이 생깁니다. 베타차단제처럼 이미 용도변경 목록에 있는 약이 그 신호를 건드린다면 더 그렇습니다.</p>
+  <p>이 분야에 Cancer neuroscience(암 신경과학)라는 이름이 붙은 것은 2019년 12월 전문가 모임에서 합의되고 2020년 로드맵 논문으로 제시되면서부터입니다. 아직 젊은 분야이고, 병원 치료에의 응용은 초기 단계입니다.</p>
+</section>
+
+<section id="easy3">
+  <div class="term"><span class="sn">3</span><span class="tname">가장 중요한 구분</span></div>
+  <h2>전화 통화(3a)와 택배(3b)는 다릅니다</h2>
+  <p>렌즈 3 안에서는 두 가지를 반드시 갈라야 합니다. 이 구분을 놓치면 기록을 과대하게 읽게 됩니다.</p>
+  <div class="vs">
+    <div class="card">
+      <h3>3a — 신호 <span class="tag">전화 통화</span></h3>
+      <svg viewBox="0 0 340 130" role="img" aria-label="스틱맨이 전화로 신호를 보내는 그림">
+        <g stroke="var(--ink)" stroke-width="4" stroke-linecap="round" fill="none">
+          <circle cx="60" cy="34" r="14"/>
+          <path d="M60 48 V86 M60 60 L38 76 M60 60 L84 46 M60 86 L44 114 M60 86 L76 114"/>
+        </g>
+        <path d="M104 34 q10 12 0 26 M118 26 q16 20 0 42" stroke="var(--p)" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <path d="M150 48 H196 M186 37 L200 48 L186 59" stroke="var(--p)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <g fill="var(--panel2)" stroke="var(--p)" stroke-width="3">
+          <circle cx="252" cy="48" r="30"/>
+          <circle cx="230" cy="34" r="13"/>
+          <circle cx="276" cy="30" r="11"/>
+          <circle cx="280" cy="66" r="12"/>
+        </g>
+        <text x="252" y="112" font-size="15" font-weight="700" fill="var(--mute)" text-anchor="middle">종양</text>
+      </svg>
+      <p>전기 신호와 아세틸콜린·아드레날린 같은 신경전달물질이 종양·면역세포의 수용체에 닿아 “자라라 / 멈춰라” 같은 지시를 전합니다.</p>
+      <p class="verdict">이쪽은 비교적 확립된 쪽입니다.</p>
+    </div>
+    <div class="card">
+      <h3>3b — 물질 수송 <span class="tag">택배</span></h3>
+      <svg viewBox="0 0 340 130" role="img" aria-label="스틱맨이 택배 상자를 신경 길로 보내는 그림">
+        <g stroke="var(--ink)" stroke-width="4" stroke-linecap="round" fill="none">
+          <circle cx="60" cy="34" r="14"/>
+          <path d="M60 48 V86 M60 60 L40 74 M60 60 L86 68 M60 86 L44 114 M60 86 L76 114"/>
+        </g>
+        <rect x="92" y="56" width="34" height="28" rx="4" fill="none" stroke="var(--hot)" stroke-width="3.5"/>
+        <path d="M92 66 H126 M109 56 V84" stroke="var(--hot)" stroke-width="3"/>
+        <path d="M140 70 C 175 44, 195 96, 224 66" stroke="var(--mute)" stroke-width="3.5" fill="none" stroke-dasharray="7 6" stroke-linecap="round"/>
+        <text x="182" y="34" font-size="24" font-weight="900" fill="var(--hot)" text-anchor="middle">?</text>
+        <g fill="var(--panel2)" stroke="var(--p)" stroke-width="3">
+          <circle cx="272" cy="58" r="28"/>
+          <circle cx="252" cy="44" r="12"/>
+          <circle cx="294" cy="42" r="10"/>
+          <circle cx="296" cy="76" r="11"/>
+        </g>
+        <text x="272" y="112" font-size="15" font-weight="700" fill="var(--mute)" text-anchor="middle">종양</text>
+      </svg>
+      <p>약·대사체·미생물 산물·단백질·소포 같은 실제 물질이 신경을 타고 종양까지 배달된다는 가설입니다.</p>
+      <p class="verdict">용도변경 약·미생물 산물에 대해서는 직접 증거 0건, 검증 대기 중입니다.</p>
+    </div>
+  </div>
+  <div class="key">
+    <p><b>신경을 끊었더니 종양이 변했다 = 전화선이 끊겨 지시가 안 갔다(의존성)</b>는 뜻입니다. 택배가 그 길로 다녔다는 증거가 아닙니다. 이 문서에서는 절단·차단 효과를 전부 3a 칸에만 적었습니다.</p>
+  </div>
+  <div class="easy">
+    <p><span class="lab">쉽게 풀어 쓴 설명</span>전화선을 끊으면 통화가 멈춥니다. 하지만 그것만으로 “그 전화선으로 택배도 오갔다”고 말할 수는 없습니다. 택배를 증명하려면 상자에 표지를 붙여 실제로 도착하는지 추적해야 하는데, 용도변경 약으로는 그런 추적 연구를 찾지 못했습니다. 지금까지 신경을 타고 이동함이 직접 추적된 것은 병적 단백질·프리온·바이러스·독소·인공 접합체 같은 것들뿐입니다.</p>
+  </div>
+</section>
+
+<section id="count">
+  <div class="term"><span class="sn">4</span><span class="tname">375개 세어 보기</span></div>
+  <h2>표적표에 신경 이름이 적힌 약은 얼마나 될까?</h2>
+  <p>ReDO 목록 파일(redo_db.txt)의 약 375개를 표적(Targets) 칸과 적응증만으로 한 개씩 분류했습니다. 한 약은 주분류 한 곳에만 셌습니다.</p>
+  <div class="bars" role="img" aria-label="분류 개수 막대: 핵심 신경전달물질 표적 85개, 히스타민 등만 19개, 이온채널·GLP-1·염증 접점·적응증만 51개, 표적 미기재 38개, 신경표적 없음 182개, 합계 375개">
+    <div class="bar-row">
+      <span class="bl">핵심 신경전달물질 표적이 적힌 약 (1a)</span><span class="bv">85</span>
+      <div class="bar-track"><div class="bar-fill" style="width:46.7%"></div></div>
+    </div>
+    <div class="bar-row">
+      <span class="bl">히스타민·멜라토닌·카나비노이드·아데노신만 적힌 약 (1b)</span><span class="bv">19</span>
+      <div class="bar-track"><div class="bar-fill faint" style="width:10.4%"></div></div>
+    </div>
+    <div class="bar-row">
+      <span class="bl">신경 이온채널 11 · 장-뇌 축(GLP-1) 2 · 염증 접점(COX/TNF) 29 · 적응증만 신경·정신·통증 9</span><span class="bv">51</span>
+      <div class="bar-track"><div class="bar-fill faint" style="width:28%"></div></div>
+    </div>
+    <div class="bar-row">
+      <span class="bl">표적이 비어 있는 약 (미기재)</span><span class="bv">38</span>
+      <div class="bar-track"><div class="bar-fill grey" style="width:20.9%"></div></div>
+    </div>
+    <div class="bar-row">
+      <span class="bl">신경 표적이 적혀 있지 않은 약</span><span class="bv">182</span>
+      <div class="bar-track"><div class="bar-fill grey" style="width:100%"></div></div>
+    </div>
+  </div>
+  <p class="caption">합계 85 + 19 + 51 + 38 + 182 = 375개. 막대 길이는 약의 개수만 나타냅니다. 효과가 크다는 뜻이 아니며, 치료 성과 그래프가 아닙니다.</p>
+  <div class="easy">
+    <p><span class="lab">쉽게 풀어 쓴 설명</span>“표적표에 신경 관련 이름이 적혀 있다”는 것은 후보 명단에 올릴 이유일 뿐, 그 약이 신경을 통해 암에 작용한다는 증거가 아닙니다. 반대로 표적이 비어 있는 38개도 “관계없다”는 뜻이 아닙니다. 빈 칸은 모른다는 뜻입니다(예: 리튬은 표적 칸이 비었지만 작용이 알려져 있습니다).</p>
+  </div>
+  <p>세는 방식에 따라 숫자는 달라집니다. 다른 셈법(신경전달물질 표적에 하나라도 걸리면 세는 방식)으로는 131개가 나옵니다. 정의가 달라서 두 숫자를 더하거나 빼면 안 됩니다. 어느 쪽이든 이것은 <b>다음에 읽을 약을 고르는 색인</b>이지 근거 등급이 아닙니다.</p>
+</section>
+
+<section id="drugs">
+  <div class="term"><span class="sn">5</span><span class="tname">대표 약 3개</span></div>
+  <h2>방향이 또렷한 기록은 셋, 방향은 제각각</h2>
+  <p>아래 기록은 전부 논문 초록·제목 수준에서 확인한 것입니다. 이번 조사에서 원문을 읽은 논문은 0편입니다.</p>
+  <div class="drugs">
+    <article class="drug">
+      <h3>아프레피탄트<span class="dir down">동물에서 억제 ↓</span></h3>
+      <p class="sub">구역질 약 · NK1 수용체(TACR1) 길항제 — 감각신경이 내는 물질 P의 신호를 막습니다</p>
+      <p>마우스 여러 모델과 세포 실험에서, 물질 P → 종양 TACR1 축을 아프레피탄트로 막으면 유방암 성장과 전이가 억제됐다고 보고됐습니다(Nature 2024). 다만 <b>사람에서 종양을 본 시험은 0건</b>이고, 사람 기록은 폐암 기침 시험 20명(기침이 줄었다는 증상 종점)뿐입니다. “기침이 줄었다”를 “전이가 줄었다”로 옮겨 쓰면 안 됩니다.</p>
+      <p><span class="ai">AI 뮤즈 판단</span>“가장 강한 신경–암 전임상 근거”라는 표현은 ReDO 목록 안에서의 상대 비교이고 초록 1편 기준입니다. 독립 재현은 확인하지 못했습니다.</p>
+      <p class="src">[초록확인] 동물·세포 <a href="https://doi.org/10.1038/s41586-024-07767-5">https://doi.org/10.1038/s41586-024-07767-5</a> · 사람 기침 시험 <a href="https://doi.org/10.1164/rccm.202006-2359OC">https://doi.org/10.1164/rccm.202006-2359OC</a></p>
+    </article>
+    <article class="drug">
+      <h3>도네페질<span class="dir up">동물에서 악화 ↑</span></h3>
+      <p class="sub">알츠하이머 약 · 아세틸콜린 분해를 막아 콜린성 신호를 늘립니다</p>
+      <p>교모세포종(뇌종양) 모델에서, 뇌에서 종양으로 뻗는 콜린성 신경 입력이 종양 진행을 촉진했고, 아세틸콜린을 늘리는 도네페질은 질병을 <b>악화</b>시켰습니다. 반대로 그 신호를 막는 스코폴라민은 종양 성장을 약화시켰는데, 스코폴라민은 ReDO 목록에 없습니다. 사람에서는 암 관련 인지장애 시험들을 모은 분석에서 이득이 없었습니다.</p>
+      <p><span class="ai">AI 뮤즈 판단</span>도네페질은 재창출 후보로 읽기보다, “콜린성 축이 종양을 도울 수 있다”는 악화 방향 증거로 먼저 읽는 편이 맞습니다.</p>
+      <p class="src">[초록확인] 동물·세포 <a href="https://doi.org/10.1016/j.ccell.2025.07.024">https://doi.org/10.1016/j.ccell.2025.07.024</a> · 사람 메타분석 <a href="https://doi.org/10.1007/s10238-025-01708-w">https://doi.org/10.1007/s10238-025-01708-w</a></p>
+    </article>
+    <article class="drug">
+      <h3>프로프라놀롤<span class="dir none">사람 관찰은 null</span></h3>
+      <p class="sub">베타차단제 · 아드레날린 β수용체를 막습니다 (세로토닌 수용체도 건드립니다)</p>
+      <p>문헌은 가장 많이 쌓인 약입니다(제목·초록 동시검색 208건 — 규모 지표일 뿐 근거 등급이 아닙니다). 그러나 사람 관찰 연구를 모은 메타분석은 유방암 HR 0.90, 폐암 HR 1.02로 <b>효과 없음 쪽</b>입니다. 무작위 시험은 수술 전 60명에서 유전자 발현 같은 바이오마커를 본 1편뿐이라, 종양이 줄었는지는 알 수 없습니다.</p>
+      <p><span class="ai">AI 뮤즈 판단</span>“베타차단제 = 신경 차단이라 암에 좋다”로 요약하면 사람 근거를 과대포장하게 됩니다. 그래서 β축은 다음 조사 우선순위를 내렸습니다.</p>
+      <p class="src">[초록확인] 유방 메타 <a href="https://doi.org/10.1007/s10549-024-07263-4">https://doi.org/10.1007/s10549-024-07263-4</a> · 폐 메타 <a href="https://doi.org/10.1371/journal.pone.0245773">https://doi.org/10.1371/journal.pone.0245773</a> · 60명 시험 <a href="https://doi.org/10.1158/1078-0432.CCR-19-2641">https://doi.org/10.1158/1078-0432.CCR-19-2641</a></p>
+    </article>
+  </div>
+  <div class="easy">
+    <p><span class="lab">쉽게 풀어 쓴 설명</span>셋을 나란히 놓으면 그림이 보입니다. 동물에서 억제(아프레피탄트), 동물에서 악화(도네페질), 사람 관찰에서 효과 없음(프로프라놀롤). 신경 신호를 건드리는 약이라고 다 같은 방향이 아니고, 동물 기록이 사람 기록으로 이어진 사례는 아직 찾지 못했습니다.</p>
+  </div>
+</section>
+
+<section id="traps">
+  <div class="term"><span class="sn">6</span><span class="tname">착시 함정</span></div>
+  <h2>“신경과 닿았다”고 착각하기 쉬운 6가지</h2>
+  <p>반증 점검에서 나온 주의점입니다. 이 함정을 피하지 않으면 85개라는 숫자가 실제보다 크게 보입니다.</p>
+  <div class="traps">
+    <div class="trap">
+      <h3><span class="no">1</span>수용체 ≠ 신경</h3>
+      <p>아세틸콜린 수용체는 종양세포·면역세포·세균에도 있고, 그 세포들이 스스로 아세틸콜린을 만들기도 합니다. 수용체를 건드리는 약이 곧 신경을 건드리는 약은 아닙니다.</p>
+    </div>
+    <div class="trap">
+      <h3><span class="no">2</span>세포 안 신호 ≠ 신경 신호</h3>
+      <p>AKT·ERK·NF-κB·Wnt는 세포 안의 신호 전달입니다. 약이 이것을 건드린다는 기록을 “신경 신호와 관계있다”고 세면 오독입니다. 이트라코나졸처럼 신경 표적이 0인 약이 여기 걸립니다.</p>
+    </div>
+    <div class="trap">
+      <h3><span class="no">3</span>혈액 속 아드레날린 ≠ 신경 말단</h3>
+      <p>부신에서 나와 혈액으로 도는 아드레날린과, 교감신경 말단에서 나오는 노르아드레날린은 다른 실험입니다. 베타차단제는 심장·면역세포·종양세포의 수용체를 모두 막으므로, 효과가 있어도 신경 때문인지 가리기 어렵습니다.</p>
+    </div>
+    <div class="trap">
+      <h3><span class="no">4</span>이름만 신경 표적</h3>
+      <p>NTRK는 신경성장인자 수용체이면서 동시에 암 융합 유전자입니다. 표적표에 NTRK가 적혀 있다고 신경–암 관계가 되는 것은 아닙니다. SIGMAR1도 이름과 달리 세포 안 소기관의 단백질입니다.</p>
+    </div>
+    <div class="trap">
+      <h3><span class="no">5</span>표적 목록의 잡음</h3>
+      <p>표적 칸에는 주기전뿐 아니라 부차 표적까지 섞여 있습니다. 포스타마티닙은 표적이 300개 가까이 적혀 있어 그중 신경 유전자를 골라내면 “신경 약”이 만들어집니다. 세균·선충 유전자 이름이 섞인 약도 있습니다.</p>
+    </div>
+    <div class="trap">
+      <h3><span class="no">6</span>장내미생물을 거치는 간접 경로</h3>
+      <p>메트포르민처럼 장내미생물·대사를 바꾸는 약(렌즈 2)을 신경 약(렌즈 3)으로 세면 안 됩니다. 미생물 산물이 신경을 타고 종양에 닿았다는 직접 증거는 0건이라, 간접 경로는 아직 질문 단계입니다.</p>
+    </div>
+  </div>
+</section>
+
+<section id="gaps">
+  <div class="term"><span class="sn">7</span><span class="tname">빈틈</span></div>
+  <h2>아직 아무도 답하지 않은 것들</h2>
+  <details>
+    <summary>물질 수송(3b) — 추적 연구 자체가 없습니다</summary>
+    <div class="in">
+      <ul>
+        <li>375개 중 약·대사체·미생물 산물이 미주신경 등 신경을 타고 종양에 도달함을 추적한 연구는 찾지 못했습니다. “없다”가 아니라 “찾지 못했다”이며, 전수 검색은 아닙니다.</li>
+        <li>신경 절단 실험에서 종양 안 물질 농도를 측정한 기록도 0건입니다.</li>
+        <li>ReDO 약물과 미주신경 절단을 교차시킨 종양 종점 연구도 찾지 못했고, 개에서 약 흡수가 변하는지 본 연구 1편만 나왔습니다.</li>
+      </ul>
+    </div>
+  </details>
+  <details>
+    <summary>사람 종양 종점 — 시험이 사실상 없습니다</summary>
+    <div class="in">
+      <ul>
+        <li>신경 표적이 있는 ReDO 약으로 사람 종양 종점을 본 무작위 시험은 찾지 못했습니다.</li>
+        <li>아프레피탄트 사람 종양 종점 0건, 독립 재현 미확인. TACR1 축 절단 실험도 찾지 못했습니다.</li>
+        <li>목록의 “Human = Yes” 270개는 사람 종양 근거가 아닙니다. 도네페질의 Human 표시에는 인지장애 시험이 들어 있습니다.</li>
+      </ul>
+    </div>
+  </details>
+  <details>
+    <summary>목록 밖의 약, 비어 있는 칸</summary>
+    <div class="in">
+      <ul>
+        <li>신경–암 실험에서 종양을 줄인 스코폴라민·아트로핀 등은 ReDO 목록에 없고, 악화 방향인 도네페질은 목록 안에 있습니다. ReDO 목록은 cancer neuroscience 실험 약 목록이 아닙니다.</li>
+        <li>표적 칸이 빈 약 40개, 목록 표시(플래그)의 정의 문서 없음, 약-표적 결합 강도(친화력) 미확인.</li>
+        <li>제목·초록 검색에서 거의 잡히지 않는 약들 — 벤즈아트로핀 0건, 이부딜라스트 0건, 핑골리모드 1건, 세마글루티드 1건 — 이 빈틈 목록의 출발점입니다. <span class="ai">AI 뮤즈 판단</span></li>
+      </ul>
+    </div>
+  </details>
+  <p><small>근거 수준 안내: 이 문서의 약물 기록은 논문 초록·제목 수준 확인이 대부분이고, 이번 조사에서 원문을 읽은 논문은 0편입니다. 같은 자료를 대조한 부분은 독립 확인이 아닙니다.</small></p>
+</section>
+
+<section id="next">
+  <div class="term"><span class="sn">8</span><span class="tname">다음 질문</span></div>
+  <h2>다음에는 무엇을 더 읽을까?</h2>
+  <p><span class="ai">AI 뮤즈 판단</span>반증 점검을 거친 뒤의 제안 순서입니다. 처음에는 베타차단제가 1순위였지만, 사람 근거가 null 쪽이고 아프레피탄트가 빠져 있던 것이 확인돼 순서를 고쳤습니다.</p>
+  <ol class="steps">
+    <li><b>콜린성 — 도네페질(악화 쪽)부터</b><span>메만틴·비페리덴과 방향이 반대인 쌍으로 읽어, 콜린성 신호가 종양을 돕는 조건을 먼저 가립니다.</span></li>
+    <li><b>NK1R — 아프레피탄트</b><span>동물 억제 기록의 독립 재현과, 사람 종양 종점 시험이 정말 없는지 확인합니다.</span></li>
+    <li><b>교감/β — 프로프라놀롤 등 (하향)</b><span>사람 근거가 null 쪽이라, 기전 확인용으로만 남깁니다. 아테놀롤을 대조로 둡니다.</span></li>
+    <li><b>국소마취 — 리도카인·부피바카인</b><span>수술 주위 문헌은 많지만, 국소 주사와 정맥 투여를 갈라서 봐야 합니다.</span></li>
+  </ol>
+  <div class="key">
+    <p>이 문서의 답은 “아직 모른다”에 가깝습니다. 다만 모르는 지점이 어디인지는 375개를 전부 세어 본 덕분에 또렷해졌습니다. 판단은 독자의 몫입니다.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <h2>색상 테마와 원본 주소</h2>
+    <p>이 문서는 렌즈 3(신경) 보라색 테마입니다. 렌즈 색은 우열이 아니라 구분 표시입니다.</p>
+    <div class="swatches">
+      <div class="sw"><span class="dot" style="background:#b0512b"></span><b>렌즈 1 적갈색 #b0512b</b><br>약 자체 — 종양을 직접 치는가</div>
+      <div class="sw"><span class="dot" style="background:#0f8a5e"></span><b>렌즈 2 녹색 #0f8a5e</b><br>이웃 끊기 — 미생물·미세환경</div>
+      <div class="sw"><span class="dot" style="background:#6d4fc2"></span><b>렌즈 3 보라색 #6d4fc2</b><br>신경 전체 — 신호(3a)와 물질 수송(3b)</div>
+    </div>
+    <ul>
+      <li>전문가용 문서: <a href="https://davidkangkr.github.io/nerve-cancer-briefings/2026-12-30_redo-cancer-neuroscience_expert.html">https://davidkangkr.github.io/nerve-cancer-briefings/2026-12-30_redo-cancer-neuroscience_expert.html</a></li>
+      <li>원자료(ReDO 약물 목록): <a href="https://data.tp53.org.uk/redo_db.txt">https://data.tp53.org.uk/redo_db.txt</a></li>
+      <li>신경–암 브리핑 저장소: <a href="https://davidkangkr.github.io/nerve-cancer-briefings/">https://davidkangkr.github.io/nerve-cancer-briefings/</a></li>
+    </ul>
+    <p>2026-12-30 조사(ReDO 약물 × Cancer neuroscience)를 회원용으로 풀어 쓴 문서입니다. 기록은 그대로 두고, AI 판단에는 빨간 「AI 뮤즈 판단」 라벨을 붙였습니다.</p>
+  </div>
+</footer>
+
+</body>
+</html>
