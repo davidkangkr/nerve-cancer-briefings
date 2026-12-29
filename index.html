@@ -292,6 +292,25 @@
 .scope-note{margin:16px 0 0;color:#e9e2fb;border-top:1px dashed rgba(183,156,255,.55);padding-top:14px}
 .scope-note b{color:#ffe08a}
 
+
+/* 첫 섹션 접기/펼치기 */
+.scope-fold{border:1px solid rgba(183,156,255,.55);border-radius:12px;background:rgba(255,255,255,.07);margin:0 0 12px;overflow:hidden}
+.scope-fold>summary{cursor:pointer;list-style:none;padding:15px 18px;font-weight:800;color:#fff;font-size:1.05em;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.scope-fold>summary::-webkit-details-marker{display:none}
+.scope-fold>summary::after{content:"펼치기 ▾";flex:none;font-size:.82em;color:#341a6b;background:#ffe08a;border-radius:999px;padding:3px 11px}
+.scope-fold[open]>summary::after{content:"접기 ▴"}
+.scope-fold>summary:focus-visible{outline:3px solid #ffe08a;outline-offset:-3px}
+.scope-fold .fold-body{padding:2px 16px 16px}
+.scope-fold .vagus-box{margin:0}
+.rep-paper{border-top:1px dashed rgba(183,156,255,.6);padding:13px 2px}
+.rep-paper:first-of-type{border-top:none}
+.rep-paper h4{margin:.1em 0 .3em;color:#fff;font-size:1.02em;line-height:1.45}
+.rep-paper p{color:#f1ecfd;margin:.3em 0}
+.rep-paper b{color:#ffe08a}
+.rep-paper a{color:#ffe08a;font-weight:700;overflow-wrap:anywhere;word-break:break-all}
+.scope-short{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.scope-short span{border:1px solid rgba(205,188,247,.7);border-radius:999px;padding:4px 12px;color:#fff;background:rgba(52,26,107,.45);font-weight:700;font-size:.92em}
+
 /* 이번 주 outstanding */
 .nb-sec.this-week{background:linear-gradient(160deg,#341a6b 0%,#6d4fc2 130%);color:#fff;padding:44px 0 48px}
 .nb-sec.this-week .term{color:#ffe08a;font-size:1em}
@@ -336,15 +355,14 @@
 <div class="scope-box" aria-label="렌즈 3 정의 범위 의미">
 <h2>먼저, 렌즈 3의 정의 · 범위 · 의미</h2>
 <p class="scope-lead"><b>미주신경은 출발점이지, 경계가 아닙니다.</b> 핵심 5편에서 시작했지만, 그 논문들을 인용한 993편은 미주신경만이 아니라 신경 전체와 암의 관계를 다루고 있습니다. 그래서 이 저장소는 범위를 신경 전체로 넓혀 봅니다.</p>
-<div class="vagus-box" aria-label="미주신경이란 무엇인가">
-<h3>먼저, 미주신경이란? — 몸속을 길게 떠도는 양방향 신경</h3>
+<div class="scope-short"><span>미주신경 = 출발점</span><span>범위 = 신경 전체</span><span>3a 신호 ≠ 3b 물질 수송</span><span>아래 제목을 누르면 펼쳐집니다</span></div>
+<details class="scope-fold"><summary>먼저, 미주신경이란? — 몸속을 길게 떠도는 양방향 신경</summary><div class="fold-body"><div class="vagus-box" aria-label="미주신경이란 무엇인가">
 <p><b>미주신경(迷走神經, vagus nerve)</b>은 열두 쌍의 뇌신경 중 <b>제10뇌신경</b>입니다. ‘미주’는 이리저리 떠돈다는 뜻으로, 뇌줄기에서 나와 목과 가슴을 지나 배 속 장기까지 길게 뻗습니다. 부교감신경의 큰 줄기로, 몸을 쉬고 소화하는 쪽으로 조절합니다.</p>
 <div class="vagus-route" role="img" aria-label="미주신경 경로: 뇌줄기에서 목, 가슴의 심장과 폐, 배의 위 간 췌장 장으로 이어진다"><span>🧠 뇌줄기</span><i>→</i><span>목</span><i>→</i><span>가슴 · 심장·폐</span><i>→</i><span>배 · 위·간·췌장·장</span></div>
 <p><b>양방향 길입니다.</b> 몸의 상태(배부름·염증·장 움직임 같은 신호)를 뇌로 올려보내고, 뇌의 명령(심장 박동을 늦추고, 위·장의 움직임과 분비를 돕는 신호)을 몸으로 내려보냅니다. 주로 아세틸콜린이라는 신호물질을 씁니다.</p>
 <p><b>쉽게 풀면:</b> 미주신경은 뇌와 배 속 장기를 잇는 <b>긴 전화선이자 조절선</b>입니다. 그래서 위암·췌장암 논문에서 이 선을 끊는 실험을 하면, 종양이나 면역이 달라지는지를 볼 수 있습니다. 다만 끊으면 소화·담즙·장내 미생물도 함께 달라지므로, 결과만으로 ‘물질이 신경을 타고 갔다’고 말할 수는 없습니다.</p>
-</div>
-<div class="vagus-box signal-box" aria-label="신호의 구분과 정의">
-<h3>초보자를 위해 — ‘신호’라고 다 같은 신호가 아닙니다</h3>
+</div></div></details>
+<details class="scope-fold"><summary>초보자를 위해 — ‘신호’라고 다 같은 신호가 아닙니다</summary><div class="fold-body"><div class="vagus-box signal-box" aria-label="신호의 구분과 정의">
 <p>논문에서 <b>신호(signal)</b>는 “어떤 물질·전기 변화가 세포나 몸의 행동을 바꾸는 정보”라는 넓은 말입니다. 그런데 <b>어디에서, 누가 누구에게 보내는 신호인지</b>에 따라 뜻이 완전히 달라집니다. 이 저장소에서는 아래 셋을 구분해서 읽습니다.</p>
 <div class="scope-grid">
 <div class="scope-card"><h3>1. 세포 안 신호</h3><p><b>세포 안에서</b> 켜지고 꺼지는 스위치입니다. 예: AKT·ERK·NF-κB·Wnt 경로.</p><p>이트라코나졸 문서의 ‘신호’는 주로 이것입니다. 신경계 신호가 아닙니다.</p><p><b>배우는 교과목:</b> 세포생물학·분자생물학</p></div>
@@ -353,12 +371,22 @@
 </div>
 <p><b>쉽게 풀면:</b> 세포 안 신호는 <b>집 안 전등 스위치</b>, 미생물 신호는 <b>이웃집에서 건네는 쪽지</b>, 신경 신호는 <b>전화선 통화</b>입니다. 셋이 서로 영향을 줄 수는 있지만, 같은 말로 섞으면 논문을 잘못 읽게 됩니다.</p>
 <p><b>또 하나 구분:</b> 신호(3a, 전화 통화)와 물질 수송(3b, 택배 이동)도 다릅니다. 신경 신호가 종양에 닿았다는 것과, 약이나 미생물 물질이 신경을 타고 종양까지 이동했다는 것은 다른 주장입니다.</p>
-</div>
-<div class="scope-grid">
+</div></div></details>
+<details class="scope-fold"><summary>정의 · 범위 · 의미 — 무엇을, 어디까지, 왜 보나</summary><div class="fold-body"><div class="scope-grid">
 <div class="scope-card"><h3>정의 — 무엇을 보는 눈인가</h3><p>렌즈 3는 <b>신경이 종양과 주고받는 신호와, 신경을 따라 물질이 이동할 가능성</b>을 보는 관점입니다.</p><p>쉽게 말하면 신경은 종양 옆의 <b>전화선이자 도로</b>일 수 있습니다. 신호는 전화 통화(3a)이고, 물질 수송은 택배 이동(3b)입니다. 전화를 끊어 종양이 달라졌다고 해서, 택배가 그 길로 왔다는 뜻은 아닙니다.</p></div>
 <div class="scope-card scope-range"><h3>범위 — 어디까지 포함하나</h3><ul><li><b>신경 전체:</b> 미주신경, 교감·부교감신경, 감각신경, 신경세포와 슈반세포</li><li><b>신호와 수용체:</b> 아세틸콜린·M3R·CHRM1, NGF·Trk, 아드레날린 신호 등</li><li><b>실험과 현상:</b> 절단·자극·차단, 신경주위침범, 면역세포와의 상호작용</li><li><b>경계:</b> 신경과 직접 닿지 않은 일반 종양 생물학은 ‘기전·경로’로만 두고, 단순 인용은 큰 흐름을 보는 지도로만 씁니다.</li></ul></div>
 <div class="scope-card scope-meaning"><h3>의미 — 왜 넓혀 봐야 하나</h3><p>같은 절단이 위암에서는 종양을 줄이고 췌장암에서는 키웠습니다. 이 반대 방향은 미주신경 하나만으로는 설명되지 않고, <b>암종·단계·수용체·면역세포</b>가 함께 갈립니다.</p><p>넓게 봐야 용도변경 약이나 장내 미생물 변화가 신경 신호·경로를 통해 종양에 닿을 수 있는지라는 질문도 놓치지 않습니다. 다만 물질 수송(3b)은 아직 <b>검증 대기 가설</b>입니다.</p></div>
 </div>
+</div></details>
+<details class="scope-fold"><summary>Cancer neuroscience 대표 논문 — 무엇이고, 왜 대표인가</summary><div class="fold-body"><div class="vagus-box" aria-label="Cancer neuroscience 대표 논문">
+<p><b>먼저 연도부터 바로잡으면:</b> 분야 이름 ‘cancer neuroscience’는 2019년 12월 전문가 모임에서 합의되고 2020년 로드맵 논문으로 제시됐습니다. <b>2023년은 새로 정의된 해라기보다, 분야의 상태가 큰 학술지 논문들로 정리된 해</b>에 가깝습니다.</p>
+<p>아래 4편은 실험 논문이 아니라 <b>분야의 이름·범위·틀을 정한 리뷰·관점 논문</b>입니다. 그래서 대표 논문입니다. 실제 절단 실험의 출발점은 아래 핵심 5편(Zhao·Partecke 등)이 따로 맡습니다.</p>
+<div class="rep-paper"><h4>1. Monje et al. 2020 — 새로 생기는 분야 ‘암 신경과학’의 로드맵<span class="orig-title">Roadmap for the Emerging Field of Cancer Neuroscience · Cell</span></h4><p><b>왜 대표인가:</b> 분야 이름을 내걸고, 신경계와 암이 서로 영향을 준다는 문제의식과 다학제 연구 방향을 처음 한 장의 지도로 제시했습니다.</p><a href="https://doi.org/10.1016/j.cell.2020.03.034">https://doi.org/10.1016/j.cell.2020.03.034</a></div>
+<div class="rep-paper"><h4>2. Winkler et al. 2023 — 암 신경과학: 분야의 상태와 떠오르는 방향<span class="orig-title">Cancer neuroscience: State of the field, emerging directions · Cell</span></h4><p><b>왜 대표인가:</b> 신경세포-암세포의 직접 신호, 면역·기질을 통한 간접 작용까지 모아 2023년 시점 분야 전체의 현황과 다음 방향을 정리했습니다.</p><a href="https://doi.org/10.1016/j.cell.2023.02.002">https://doi.org/10.1016/j.cell.2023.02.002</a></div>
+<div class="rep-paper"><h4>3. Mancusi &amp; Monje 2023 — 암의 신경과학<span class="orig-title">The neuroscience of cancer · Nature</span></h4><p><b>왜 대표인가:</b> 뇌 속 암만이 아니라 몸 전체 암까지, 종양 곁의 국소 상호작용과 혈액·면역을 통한 전신 상호작용을 한 그림으로 묶었습니다.</p><a href="https://doi.org/10.1038/s41586-023-05968-y">https://doi.org/10.1038/s41586-023-05968-y</a></div>
+<div class="rep-paper"><h4>4. Hanahan &amp; Monje 2023 — 암의 특징은 종양미세환경에서 신경과학과 만난다<span class="orig-title">Cancer hallmarks intersect with neuroscience in the tumor microenvironment · Cancer Cell</span></h4><p><b>왜 대표인가:</b> 암 연구의 대표 틀인 ‘암의 특징(hallmarks)’ 안에 신경과 축삭을 종양미세환경의 구성요소로 넣어, 신경이 곁가지가 아님을 자리매김했습니다.</p><a href="https://doi.org/10.1016/j.ccell.2023.02.012">https://doi.org/10.1016/j.ccell.2023.02.012</a></div>
+<p><b>읽는 순서 제안:</b> Monje 2020(왜 분야가 생겼나) → Winkler 2023(지금 어디까지 왔나) → Mancusi &amp; Monje 2023(몸 전체 그림) → Hanahan &amp; Monje 2023(암의 틀에서 어디에 놓이나).</p>
+</div></div></details>
 <p class="scope-note"><b>읽는 기준:</b> 3a 신호는 확립된 연구가 많지만, 3b 물질 수송은 직접 추적된 화물이 병적 단백질·프리온 등에 제한됩니다. 이 저장소는 둘을 섞지 않고, 새 인용이 나올 때마다 큰 흐름이 어디로 움직이는지 기록합니다.</p>
 </div>
 <div class="stick-flow" role="img" aria-label="회원 → 핵심 5편 → 지도 → 키워드 → 전체 순서로 읽는 흐름"><div class="stick-step"><svg viewBox="0 0 60 70" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"><circle cx="27" cy="10" r="7" fill="#ffe08a" stroke="none"/><path d="M27 17v22M27 24l-12 8M27 24l13-7M27 39l-10 20M27 39l11 18"/></svg><span class="lab">🧑 회원</span></div><div class="stick-arrow">→</div><div class="stick-step"><svg viewBox="0 0 60 70" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"><circle cx="27" cy="10" r="7" fill="#ffe08a" stroke="none"/><path d="M27 17v22M27 24l-12 8M27 24l13-7M27 39l-10 20M27 39l11 18"/></svg><span class="lab">⭐ 핵심 5편</span></div><div class="stick-arrow">→</div><div class="stick-step"><svg viewBox="0 0 60 70" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"><circle cx="27" cy="10" r="7" fill="#ffe08a" stroke="none"/><path d="M27 17v22M27 24l-12 8M27 24l13-7M27 39l-10 20M27 39l11 18"/></svg><span class="lab">🗺️ 지도</span></div><div class="stick-arrow">→</div><div class="stick-step"><svg viewBox="0 0 60 70" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"><circle cx="27" cy="10" r="7" fill="#ffe08a" stroke="none"/><path d="M27 17v22M27 24l-12 8M27 24l13-7M27 39l-10 20M27 39l11 18"/></svg><span class="lab">🔎 키워드</span></div><div class="stick-arrow">→</div><div class="stick-step"><svg viewBox="0 0 60 70" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"><circle cx="27" cy="10" r="7" fill="#ffe08a" stroke="none"/><path d="M27 17v22M27 24l-12 8M27 24l13-7M27 39l-10 20M27 39l11 18"/></svg><span class="lab">📚 전체 993편</span></div></div>
