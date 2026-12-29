@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="ko" data-variant="briefing"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>렌즈 3 — 신경과 암 인덱스 샘플 (마이크로바이옴 인덱스와 같은 구조)</title>
+<meta name="description" content="렌즈 3는 미주신경만이 아니라 신경 전체와 암의 관계를 보는 관점입니다. 핵심 5편과 인용 993편, 정의·범위·의미, 주제 관계 지도, 목록, 시간 축, 흐름 지도, 연구 계보, 기준 자료, 7단계를 마이크로바이옴 인덱스와 같은 구조로 둡니다.">
+<meta name="keywords" content="렌즈3,신경과 암,미주신경,교감신경,감각신경,암,vagotomy,M3R,CHRM1,TNFα,NGF,cancer neuroscience">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+      :root {
+        --bg: #f5f2fb;
+        --surface: #ffffff;
+        --surface-2: #ece7fb;
+        --ink: #241d33;
+        --ink-soft: #554d6b;
+        --ink-faint: #7d7594;
+        --line: #ddd3f5;
+        --teal: #6d4fc2;
+        --green: #0f8a5e;
+        --green-soft: #d9f0e2;
+        --teal-soft: #ece7fb;
+        --rust: #b0512b;
+        --rust-soft: #f6e3d8;
+        --gold: #a97a12;
+        --gold-soft: #f3ead0;
+        --shadow: 0 1px 3px rgba(29, 38, 33, .08), 0 8px 24px rgba(29, 38, 33, .06);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #14101d;
+          --surface: #1e1930;
+          --surface-2: #282040;
+          --ink: #efeafd;
+          --ink-soft: #c4bce0;
+          --ink-faint: #9d94bd;
+          --line: #3a3158;
+          --teal: #b79cff;
+          --green: #3cc68a;
+          --green-soft: #123d2a;
+          --teal-soft: #2e2748;
+          --rust: #e08a5f;
+          --rust-soft: #3a2a20;
+          --gold: #dfb44e;
+          --gold-soft: #38301c;
+          --shadow: 0 1px 3px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Noto Sans KR", -apple-system, "Malgun Gothic", sans-serif;
+        font-size: 16px;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+      .wrap { max-width: 1060px; margin: 0 auto; padding: 0 20px 72px; }
+      h1, h2, h3 { font-family: "Noto Serif KR", "Noto Sans KR", serif; line-height: 1.3; }
+      a { color: var(--teal); overflow-wrap: anywhere; word-break: break-word; }
+
+      /* ---------- 머리글 ---------- */
+      header.intro { padding: 44px 0 8px; }
+      .intro .series { font-size: 13px; font-weight: 700; letter-spacing: .14em; color: var(--teal); margin: 0 0 10px; }
+      .intro h1 { font-size: clamp(30px, 6vw, 46px); font-weight: 900; margin: 0 0 14px; }
+      .intro p.lede { font-size: 17px; color: var(--ink-soft); max-width: 44em; margin: 0; }
+      .intro p.lede strong { color: var(--ink); }
+      .stat-strip {
+        display: flex; flex-wrap: wrap; gap: 12px; margin: 26px 0 4px;
+      }
+      .stat {
+        flex: 1 1 200px; background: var(--surface); border: 1px solid var(--line);
+        border-radius: 10px; padding: 14px 16px; box-shadow: var(--shadow);
+      }
+      .stat .num { font-family: "Noto Serif KR", serif; font-size: 26px; font-weight: 900; color: var(--teal); }
+      .stat .cap { font-size: 13px; color: var(--ink-soft); margin-top: 2px; }
+
+      /* ---------- 섹션 공통 ---------- */
+      section { margin-top: 52px; }
+      .sec-head { margin-bottom: 6px; }
+      .sec-head h2 { font-size: clamp(23px, 4.5vw, 30px); font-weight: 900; margin: 0 0 6px; }
+      .sec-head p { color: var(--ink-soft); margin: 0; max-width: 46em; }
+
+      /* ---------- 흐름 지도 ---------- */
+      .flow-layout { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 28px; margin-top: 22px; align-items: start; }
+      @media (max-width: 820px) { .flow-layout { grid-template-columns: 1fr; } }
+      .timeline { position: relative; padding-left: 30px; }
+      .timeline::before {
+        content: ""; position: absolute; left: 10px; top: 8px; bottom: 8px; width: 3px;
+        background: linear-gradient(var(--line), var(--teal) 55%, var(--rust));
+        border-radius: 2px;
+      }
+      .era { position: relative; margin-bottom: 10px; }
+      .era button {
+        width: 100%; text-align: left; cursor: pointer;
+        background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+        padding: 12px 16px 12px 18px; color: var(--ink);
+        font-family: inherit; font-size: 15px; box-shadow: var(--shadow);
+        display: block;
+      }
+      .era button:hover { border-color: var(--teal); }
+      .era .dot {
+        position: absolute; left: -30px; top: 16px; width: 23px; height: 23px;
+        display: flex; align-items: center; justify-content: center;
+      }
+      .era .dot::after {
+        content: ""; width: 13px; height: 13px; border-radius: 50%;
+        background: var(--bg); border: 3px solid var(--ink-faint);
+      }
+      .era.paper .dot::after { border-color: var(--teal); background: var(--teal); }
+      .era.community .dot::after { border-color: var(--rust); background: var(--rust); }
+      .era.active button { border-color: var(--teal); outline: 2px solid var(--teal-soft); }
+      .era .when { font-size: 12.5px; font-weight: 700; letter-spacing: .06em; color: var(--teal); }
+      .era.community .when { color: var(--rust); }
+      .era .what { font-weight: 700; font-size: 16px; display: block; margin-top: 1px; }
+      .era .hint { font-size: 13px; color: var(--ink-faint); display: block; }
+
+      .detail {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+        box-shadow: var(--shadow); padding: 22px; position: sticky; top: 16px;
+      }
+      @media (max-width: 820px) { .detail { position: static; } }
+      .detail .d-when { font-size: 13px; font-weight: 700; letter-spacing: .08em; color: var(--teal); margin: 0 0 4px; }
+      .detail h3 { font-size: 21px; font-weight: 900; margin: 0 0 10px; }
+      .detail p { color: var(--ink-soft); margin: 0 0 12px; font-size: 15px; }
+      .detail .d-papers { border-top: 1px dashed var(--line); padding-top: 12px; margin-top: 4px; }
+      .detail .d-papers .lbl { font-size: 12px; font-weight: 700; letter-spacing: .1em; color: var(--ink-faint); margin-bottom: 6px; }
+      .detail .d-papers div.item { font-size: 14px; margin-bottom: 4px; }
+      .tag {
+        display: inline-block; font-size: 12px; font-weight: 500; padding: 2px 9px;
+        border-radius: 999px; background: var(--surface-2); color: var(--ink-soft);
+        border: 1px solid var(--line); margin: 0 4px 4px 0;
+      }
+      .tag.t-teal { background: var(--teal-soft); color: var(--teal); border-color: transparent; font-weight: 700; }
+      .tag.t-rust { background: var(--rust-soft); color: var(--rust); border-color: transparent; font-weight: 700; }
+      .tag.t-gold { background: var(--gold-soft); color: var(--gold); border-color: transparent; font-weight: 700; }
+
+      /* ---------- 주제 관계 ---------- */
+      .net-box {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+        box-shadow: var(--shadow); padding: 10px 6px 4px; margin-top: 20px;
+      }
+      .net-box svg { width: 100%; height: auto; display: block; }
+      .net-node { cursor: pointer; }
+      .net-node circle { fill: var(--surface-2); stroke: var(--line); stroke-width: 1.5; transition: all .15s; }
+      .net-node text { fill: var(--ink); font-family: "Noto Sans KR", sans-serif; font-weight: 700; pointer-events: none; }
+      .net-node.core circle { fill: var(--teal); stroke: var(--teal); }
+      .net-node.core text { fill: #fff; }
+      @media (prefers-color-scheme: dark) { .net-node.core text { fill: #0c1512; } }
+      .net-node.dim { opacity: .28; }
+      .net-node.lit circle { stroke: var(--teal); stroke-width: 3; }
+      .net-edge { stroke: var(--line); stroke-width: 2; transition: all .15s; }
+      .net-edge.dim { opacity: .25; }
+      .net-edge.lit { stroke: var(--teal); stroke-width: 3; }
+      .net-edge.weak { stroke: #9a9a9a; stroke-width: 1.6; stroke-dasharray: 5 4; }
+      .net-edge.gap { stroke: #2563eb; stroke-width: 1.8; stroke-dasharray: 7 5; }
+      .net-edge-label { font-family: "Noto Sans KR", sans-serif; font-size: 11.5px; font-weight: 600; fill: var(--ink-soft); text-anchor: middle; pointer-events: auto; cursor: pointer; paint-order: stroke; stroke: var(--surface); stroke-width: 4px; stroke-linejoin: round; }
+      .net-edge-label.weak { fill: #8a8a8a; font-weight: 500; }
+      .net-edge-label.gap { fill: #2563eb; font-weight: 700; }
+      .net-edge-label.dim { opacity: .2; }
+      .net-layer { font-family: "Noto Sans KR", sans-serif; font-size: 10.5px; font-weight: 700; letter-spacing: .12em; fill: var(--ink-faint); }
+      .net-legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--ink-soft); margin-top: 12px; }
+      .net-legend .sw { display: inline-block; width: 26px; border-top: 2.5px solid var(--line); vertical-align: middle; margin-right: 6px; }
+      .net-legend .sw.weak { border-top: 2px dashed #9a9a9a; }
+      .net-legend .sw.gap { border-top: 2.5px dashed #2563eb; }
+      .net-info { margin-top: 10px; font-size: 13.5px; color: var(--ink-soft); background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; min-height: 2.6em; }
+      .net-info b { color: var(--ink); }
+      .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+      .chip {
+        cursor: pointer; font-family: inherit; font-size: 14px; font-weight: 500;
+        padding: 6px 14px; border-radius: 999px; min-height: 2.25rem;
+        background: var(--surface); color: var(--ink); border: 1px solid var(--line);
+      }
+      .chip:hover { border-color: var(--teal); }
+      .chip.on { background: var(--teal); border-color: var(--teal); color: #fff; font-weight: 700; }
+      @media (prefers-color-scheme: dark) { .chip.on { color: #0c1512; } }
+      .net-note { font-size: 13.5px; color: var(--ink-faint); margin-top: 10px; }
+
+      /* ---------- 계보 ---------- */
+      .lineage { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 20px; }
+      .lab {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+        box-shadow: var(--shadow); padding: 18px;
+      }
+      .lab .inst { font-size: 12.5px; font-weight: 700; letter-spacing: .08em; color: var(--gold); margin: 0 0 2px; }
+      .lab h3 { font-size: 19px; margin: 0 0 8px; font-weight: 900; }
+      .lab p { font-size: 14px; color: var(--ink-soft); margin: 0 0 10px; }
+      .lab .who { border-top: 1px dashed var(--line); padding-top: 10px; font-size: 14px; }
+      .lab .who b { color: var(--teal); }
+      .lab .arrow { color: var(--ink-faint); font-weight: 400; }
+
+      /* ---------- 논문 목록 ---------- */
+      .tools { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; align-items: center; }
+      .tools input[type="search"] {
+        flex: 1 1 240px; font-family: inherit; font-size: 16px; padding: 10px 14px;
+        border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+        min-height: 2.75rem;
+      }
+      .tools input[type="search"]:focus { outline: 2px solid var(--teal); outline-offset: 1px; }
+      .count-line { font-size: 13.5px; color: var(--ink-faint); margin: 14px 0 0; }
+      .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; margin-top: 12px; }
+      .card {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+        box-shadow: var(--shadow); padding: 18px; display: flex; flex-direction: column;
+      }
+      .card .c-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+      .card .year { font-family: "Noto Serif KR", serif; font-size: 22px; font-weight: 900; color: var(--teal); }
+      .card.community .year { color: var(--rust); }
+      .card .journal { font-size: 13px; font-weight: 700; color: var(--ink-faint); text-align: right; }
+      .card h3 { font-size: 17px; font-weight: 700; margin: 8px 0 4px; font-family: "Noto Sans KR", sans-serif; line-height: 1.45; }
+      .card .authors { font-size: 13px; color: var(--ink-faint); margin: 0 0 8px; }
+      .card .sum { font-size: 14px; color: var(--ink-soft); margin: 0 0 12px; flex: 1; }
+      .card .meta { font-size: 12.5px; color: var(--ink-faint); border-top: 1px dashed var(--line); padding-top: 10px; }
+      .card .orig { margin-top: 10px; font-size: 14px; font-weight: 700; }
+      .empty { grid-column: 1 / -1; text-align: center; color: var(--ink-faint); padding: 36px 0; font-size: 15px; }
+
+      /* ---------- 브리핑 목록 ---------- */
+      .briefing-list { list-style: none; padding: 0; margin-top: 16px; }
+      .briefing-list li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+      .briefing-list time { font-variant-numeric: tabular-nums; color: var(--ink-faint); margin-right: 8px; }
+      .briefing-list .b-who { color: var(--ink-faint); font-size: .9em; margin-left: 6px; }
+      .briefing-list .b-desc { margin: 4px 0 0; color: var(--ink-soft); font-size: .95em; }
+      .briefing-list .b-tags { margin-top: 6px; }
+      .briefing-list .b-tag { display: inline-block; background: var(--teal-soft); color: var(--teal); border-radius: 10px; padding: 1px 9px; margin: 0 4px 4px 0; font-size: .8em; }
+
+      footer { margin-top: 60px; border-top: 1px solid var(--line); padding-top: 18px; font-size: 13px; color: var(--ink-faint); }
+      footer p { margin: 0 0 6px; }
+    
+
+:root{--band:#341a6b;--p:#6d4fc2;--hot:#d00f56}
+@media(prefers-color-scheme:dark){:root{--band:#241047;--p:#b79cff}}
+.nb-wrap{max-width:860px;margin-inline:auto;padding:0 20px}
+.nb-header{background:var(--band);color:#fff;padding:34px 0}
+.nb-header .k{color:#cdbcf7;font-weight:700;letter-spacing:.08em;font-size:.85em}
+.nb-header h1{font-size:2em;margin:.2em 0}.nb-header .lead{color:#e9e2fb;max-width:44em}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px}.flow span{border:1px solid #7a63c9;border-radius:999px;padding:4px 12px}.flow b{color:#cdbcf7}
+.nb-sec{padding:26px 0}.nb-alt{background:var(--surface-2)}
+.term{font-weight:800;color:var(--p);letter-spacing:.06em;font-size:.85em}
+.nb-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.nb-card{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--surface);min-width:0}
+.nb-card a{overflow-wrap:anywhere;word-break:break-all}
+.nb-card h3{margin:.2em 0}.nb-card p{color:var(--ink-soft);margin:.3em 0}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 12px;margin:3px;color:var(--ink);text-decoration:none;background:var(--surface)}
+.key{border-left:5px solid var(--p);background:var(--surface-2);padding:14px 18px;margin:16px 0}
+.dots{color:var(--p);letter-spacing:3px}
+#nb-q{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font-size:1em}
+.cloud{line-height:2.1;text-align:center;padding:10px 4px}
+.cloud a{text-decoration:none;color:var(--p);font-weight:700;margin:0 7px;white-space:nowrap}
+.cloud a:hover{text-decoration:underline}
+.cloud .s1{font-size:.85em;font-weight:500;color:var(--mute)}
+.cloud .s2{font-size:1.05em}
+.cloud .s3{font-size:1.35em}
+.cloud .s4{font-size:1.7em}
+.lens-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:14px}
+.lens-card{--lens-accent:var(--p);--lens-soft:var(--teal-soft);border:1px solid var(--line);border-top:6px solid var(--lens-accent);border-radius:12px;padding:16px;background:linear-gradient(180deg,var(--lens-soft),var(--surface) 58%)}
+.lens-card.lens-1{--lens-accent:var(--rust);--lens-soft:var(--rust-soft)}
+.lens-card.lens-2{--lens-accent:var(--green);--lens-soft:var(--green-soft)}
+.lens-card.lens-3{--lens-accent:#6d4fc2;--lens-soft:#ece7fb}
+@media(prefers-color-scheme:dark){.lens-card.lens-3{--lens-accent:#b79cff;--lens-soft:#2e2748}}
+.lens-card h3{margin:.1em 0 .4em}
+.lens-card .q{font-weight:800;color:var(--lens-accent)}
+.lens-card p{color:var(--ink-soft);margin:.4em 0}
+.lens-card .lens-links{margin-top:12px;font-size:.92em;line-height:1.55}
+.lens-card .lens-links b{color:var(--ink)}
+.lens-card a{color:var(--lens-accent);font-weight:700;word-break:break-all}
+.legacy-note{background:var(--band);color:#e9e2fb;padding:22px 0;margin-top:10px}
+.nb-footer{background:var(--band);color:#e9e2fb;padding:24px 0}
+
+/* 헤더 정의·범위·의미 */
+.scope-box{margin-top:24px;background:rgba(255,255,255,.08);border:1px solid #7a63c9;border-radius:16px;padding:20px}
+.scope-box h2{font-size:1.35em;margin:.1em 0 .35em;color:#fff}
+.scope-box .scope-lead{color:#e9e2fb;margin:0 0 16px;max-width:46em}
+.vagus-box{background:rgba(255,255,255,.12);border:1px solid rgba(205,188,247,.65);border-left:8px solid #b79cff;border-radius:12px;padding:16px 18px;margin:0 0 16px}
+.vagus-box h3{margin:.1em 0 .45em;color:#fff;font-size:1.12em}
+.vagus-box p{color:#f1ecfd;margin:.35em 0}
+.vagus-box b{color:#ffe08a}
+.vagus-route{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:12px 0 4px;font-weight:700;color:#fff}
+.vagus-route span{border:1px solid rgba(205,188,247,.7);border-radius:999px;padding:3px 12px;background:rgba(52,26,107,.45)}
+.vagus-route i{color:#cdbcf7;font-style:normal}
+.scope-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.scope-card{background:rgba(255,255,255,.09);border:1px solid rgba(183,156,255,.45);border-top:6px solid #ffe08a;border-radius:12px;padding:16px}
+.scope-card.scope-range{border-top-color:#b79cff}
+.scope-card.scope-meaning{border-top-color:#ffb703}
+.scope-card h3{margin:.1em 0 .45em;color:#fff;font-size:1.08em}
+.scope-card p,.scope-card li{color:#f1ecfd}
+.scope-card p{margin:.35em 0}
+.scope-card ul{margin:.35em 0;padding-left:1.15em}
+.scope-card li{margin:.28em 0}
+.scope-card b{color:#ffe08a}
+.scope-note{margin:16px 0 0;color:#e9e2fb;border-top:1px dashed rgba(183,156,255,.55);padding-top:14px}
+.scope-note b{color:#ffe08a}
+
+/* 이번 주 outstanding */
+.nb-sec.this-week{background:linear-gradient(160deg,#341a6b 0%,#6d4fc2 130%);color:#fff;padding:44px 0 48px}
+.nb-sec.this-week .term{color:#ffe08a;font-size:1em}
+.nb-sec.this-week h2{font-size:clamp(30px,5.5vw,44px);line-height:1.2;margin:.15em 0 .25em;color:#fff}
+.nb-sec.this-week .tw-lead{color:#e9e2fb;font-size:1.08em;max-width:44em;margin:0 0 22px}
+.nb-sec.this-week .nb-cards{grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px}
+.nb-sec.this-week .nb-card{background:var(--surface);color:var(--ink);border:none;border-top:6px solid #ffb703;border-radius:16px;padding:20px;box-shadow:0 12px 32px rgba(0,0,0,.28)}
+.nb-sec.this-week .nb-card h3{font-size:1.22em;line-height:1.35}
+.nb-sec.this-week .nb-card .new{display:inline-block;background:#d00f56;color:#fff;font-weight:800;font-size:.78em;letter-spacing:.08em;border-radius:999px;padding:2px 10px;margin-bottom:8px}
+.nb-sec.this-week .nb-card a{display:block;max-width:100%;margin-top:8px;font-weight:800;color:var(--p);line-height:1.45;overflow-wrap:anywhere;word-break:break-all}
+.briefing-list li.this-week{background:var(--teal-soft);border:1px solid var(--p);border-left:8px solid #ffb703;border-radius:12px;padding:16px 18px;margin:12px 0}
+.briefing-list li.this-week::before{content:"🆕 이번 주 · 2026-12-29";display:block;font-weight:800;color:#d00f56;font-size:.85em;letter-spacing:.06em;margin-bottom:6px}
+@media(prefers-color-scheme:dark){.nb-sec.this-week{background:linear-gradient(160deg,#1c0b40,#341a6b 130%)}}
+/* stickman flow */
+.stick-flow{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:flex-end;margin-top:22px}
+.stick-step{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:76px;text-align:center}
+.stick-step svg{width:54px;height:64px;overflow:visible}
+.stick-step .lab{border:1px solid #7a63c9;border-radius:999px;padding:3px 12px;font-size:.92em;white-space:nowrap}
+.stick-arrow{font-size:1.3em;padding-bottom:34px;color:#cdbcf7;font-weight:800}
+.stick-flow.light .stick-arrow{color:var(--p)}
+.stick-flow.light .stick-step .lab{border-color:var(--line);background:var(--surface);color:var(--ink)}
+@media(max-width:560px){.stick-step{min-width:60px}.stick-step svg{width:44px;height:52px}.stick-arrow{padding-bottom:28px}}
+
+.barwrap{display:flex;align-items:flex-end;gap:8px;overflow-x:auto;padding:18px 4px 4px}
+.barcol{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:52px}
+.bar{width:34px;background:linear-gradient(180deg,var(--p,#6d4fc2),#341a6b);border-radius:8px 8px 0 0}
+.barnum{font-weight:800;color:var(--p,#6d4fc2)} .baryear{font-size:.85em;color:var(--mute)}
+.map-box{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:10px;overflow-x:auto}
+.node-rect{fill:var(--teal-soft);stroke:var(--p,#6d4fc2);stroke-width:2;cursor:pointer}
+.node-text{fill:var(--ink);font-weight:800;font-size:16px;pointer-events:none}
+.edge{fill:none;stroke:var(--p,#6d4fc2);stroke-width:2.5;opacity:.55}
+.map-node:focus .node-rect,.map-node:hover .node-rect{stroke-width:4}
+.group-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:16px 0}
+.group-card{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--surface)}
+.group-card .big{font-size:2.6em;font-weight:900;color:var(--p,#6d4fc2);line-height:1}
+.orig-title{display:block;font-size:.78em;font-weight:400;color:var(--mute);margin-top:3px;line-height:1.45}
+</style></head><body>
+<header class="nb-header"><div class="nb-wrap">
+<div class="k">🟣 렌즈 3 · 신경과 암 · 보라색 · 샘플 (아직 업로드 안 함)</div>
+<h1>무엇이, 어느 경로로,<br>어떻게, 언제 이동하는가?</h1>
+<p class="lead">핵심 5편 · 인용 993편. 처음 오셨다면 핵심 5편부터, 익숙하시면 지도부터 보세요. <b>절단 효과는 의존성이지 물질 수송 증거가 아닙니다.</b> 판단은 독자가 합니다.</p>
+<div class="scope-box" aria-label="렌즈 3 정의 범위 의미">
+<h2>먼저, 렌즈 3의 정의 · 범위 · 의미</h2>
+<p class="scope-lead"><b>미주신경은 출발점이지, 경계가 아닙니다.</b> 핵심 5편에서 시작했지만, 그 논문들을 인용한 993편은 미주신경만이 아니라 신경 전체와 암의 관계를 다루고 있습니다. 그래서 이 저장소는 범위를 신경 전체로 넓혀 봅니다.</p>
+<div class="vagus-box" aria-label="미주신경이란 무엇인가">
+<h3>먼저, 미주신경이란? — 몸속을 길게 떠도는 양방향 신경</h3>
+<p><b>미주신경(迷走神經, vagus nerve)</b>은 열두 쌍의 뇌신경 중 <b>제10뇌신경</b>입니다. ‘미주’는 이리저리 떠돈다는 뜻으로, 뇌줄기에서 나와 목과 가슴을 지나 배 속 장기까지 길게 뻗습니다. 부교감신경의 큰 줄기로, 몸을 쉬고 소화하는 쪽으로 조절합니다.</p>
+<div class="vagus-route" role="img" aria-label="미주신경 경로: 뇌줄기에서 목, 가슴의 심장과 폐, 배의 위 간 췌장 장으로 이어진다"><span>🧠 뇌줄기</span><i>→</i><span>목</span><i>→</i><span>가슴 · 심장·폐</span><i>→</i><span>배 · 위·간·췌장·장</span></div>
+<p><b>양방향 길입니다.</b> 몸의 상태(배부름·염증·장 움직임 같은 신호)를 뇌로 올려보내고, 뇌의 명령(심장 박동을 늦추고, 위·장의 움직임과 분비를 돕는 신호)을 몸으로 내려보냅니다. 주로 아세틸콜린이라는 신호물질을 씁니다.</p>
+<p><b>쉽게 풀면:</b> 미주신경은 뇌와 배 속 장기를 잇는 <b>긴 전화선이자 조절선</b>입니다. 그래서 위암·췌장암 논문에서 이 선을 끊는 실험을 하면, 종양이나 면역이 달라지는지를 볼 수 있습니다. 다만 끊으면 소화·담즙·장내 미생물도 함께 달라지므로, 결과만으로 ‘물질이 신경을 타고 갔다’고 말할 수는 없습니다.</p>
+</div>
+<div class="scope-grid">
+<div class="scope-card"><h3>정의 — 무엇을 보는 눈인가</h3><p>렌즈 3는 <b>신경이 종양과 주고받는 신호와, 신경을 따라 물질이 이동할 가능성</b>을 보는 관점입니다.</p><p>쉽게 말하면 신경은 종양 옆의 <b>전화선이자 도로</b>일 수 있습니다. 신호는 전화 통화(3a)이고, 물질 수송은 택배 이동(3b)입니다. 전화를 끊어 종양이 달라졌다고 해서, 택배가 그 길로 왔다는 뜻은 아닙니다.</p></div>
+<div class="scope-card scope-range"><h3>범위 — 어디까지 포함하나</h3><ul><li><b>신경 전체:</b> 미주신경, 교감·부교감신경, 감각신경, 신경세포와 슈반세포</li><li><b>신호와 수용체:</b> 아세틸콜린·M3R·CHRM1, NGF·Trk, 아드레날린 신호 등</li><li><b>실험과 현상:</b> 절단·자극·차단, 신경주위침범, 면역세포와의 상호작용</li><li><b>경계:</b> 신경과 직접 닿지 않은 일반 종양 생물학은 ‘기전·경로’로만 두고, 단순 인용은 큰 흐름을 보는 지도로만 씁니다.</li></ul></div>
+<div class="scope-card scope-meaning"><h3>의미 — 왜 넓혀 봐야 하나</h3><p>같은 절단이 위암에서는 종양을 줄이고 췌장암에서는 키웠습니다. 이 반대 방향은 미주신경 하나만으로는 설명되지 않고, <b>암종·단계·수용체·면역세포</b>가 함께 갈립니다.</p><p>넓게 봐야 용도변경 약이나 장내 미생물 변화가 신경 신호·경로를 통해 종양에 닿을 수 있는지라는 질문도 놓치지 않습니다. 다만 물질 수송(3b)은 아직 <b>검증 대기 가설</b>입니다.</p></div>
+</div>
+<p class="scope-note"><b>읽는 기준:</b> 3a 신호는 확립된 연구가 많지만, 3b 물질 수송은 직접 추적된 화물이 병적 단백질·프리온 등에 제한됩니다. 이 저장소는 둘을 섞지 않고, 새 인용이 나올 때마다 큰 흐름이 어디로 움직이는지 기록합니다.</p>
+</div>
+<div class="stick-flow" role="img" aria-label="회원 → 핵심 5편 → 지도 → 키워드 → 전체 순서로 읽는 흐름"><div class="stick-step"><svg viewBox="0 0 60 70" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"><circle cx="27" cy="10" r="7" fill="#ffe08a" stroke="none"/><path d="M27 17v22M27 24l-12 8M27 24l13-7M27 39l-10 20M27 39l11 18"/></svg><span class="lab">🧑 회원</span></div><div class="stick-arrow">→</div><div class="stick-step"><svg viewBox="0 0 60 70" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"><circle cx="27" cy="10" r="7" fill="#ffe08a" stroke="none"/><path d="M27 17v22M27 24l-12 8M27 24l13-7M27 39l-10 20M27 39l11 18"/></svg><span class="lab">⭐ 핵심 5편</span></div><div class="stick-arrow">→</div><div class="stick-step"><svg viewBox="0 0 60 70" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"><circle cx="27" cy="10" r="7" fill="#ffe08a" stroke="none"/><path d="M27 17v22M27 24l-12 8M27 24l13-7M27 39l-10 20M27 39l11 18"/></svg><span class="lab">🗺️ 지도</span></div><div class="stick-arrow">→</div><div class="stick-step"><svg viewBox="0 0 60 70" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"><circle cx="27" cy="10" r="7" fill="#ffe08a" stroke="none"/><path d="M27 17v22M27 24l-12 8M27 24l13-7M27 39l-10 20M27 39l11 18"/></svg><span class="lab">🔎 키워드</span></div><div class="stick-arrow">→</div><div class="stick-step"><svg viewBox="0 0 60 70" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"><circle cx="27" cy="10" r="7" fill="#ffe08a" stroke="none"/><path d="M27 17v22M27 24l-12 8M27 24l13-7M27 39l-10 20M27 39l11 18"/></svg><span class="lab">📚 전체 993편</span></div></div>
+</div></header>
+
+<section class="nb-sec this-week"><div class="nb-wrap">
+<div class="term">진입 1 · ⭐ 출발점</div><h2>핵심 5편 — 방향이 반대라서 출발점입니다</h2>
+<p class="tw-lead">같은 절단이 위암에서는 종양을 줄이고 췌장암에서는 키웠습니다. 인용 수는 2026-12-29 Europe PMC 수집 기준입니다.</p>
+<div class="nb-cards"><div class="nb-card"><span class="new">핵심 1 · 위암</span><h3>Zhao et al. 2014 — 신경을 끊으면 위암 발생이 줄어든다<span class="orig-title">Denervation suppresses gastric tumorigenesis</span></h3><p><b>절단·차단 시 종양 ↓</b><br>M3R → Wnt · 인용 수집 562편</p><a href="https://doi.org/10.1126/scitranslmed.3009569">https://doi.org/10.1126/scitranslmed.3009569</a></div><div class="nb-card"><span class="new">핵심 2 · 췌장암</span><h3>Partecke et al. 2017 — 횡격막 아래 미주신경 절단은 쥐 췌장암에서 TNFα를 통해 종양 성장을 촉진하고 생존을 줄인다<span class="orig-title">Subdiaphragmatic vagotomy promotes tumor growth and reduces survival via TNFα in a murine pancreatic cancer model</span></h3><p><b>절단 시 종양 ↑ · 생존 ↓</b><br>대식세포 TNFα · 인용 수집 100편</p><a href="https://doi.org/10.18632/oncotarget.15019">https://doi.org/10.18632/oncotarget.15019</a></div><div class="nb-card"><span class="new">핵심 3 · 위암</span><h3>Hayakawa et al. 2017 — 신경성장인자는 비정상적인 콜린성 신호를 통해 위암 발생을 촉진한다<span class="orig-title">Nerve growth factor promotes gastric tumorigenesis through aberrant cholinergic signaling</span></h3><p><b>NGF/Trk 차단 시 종양 ↓</b><br>tuft세포·NGF · 인용 수집 508편</p><a href="https://doi.org/10.1016/j.ccell.2016.11.005">https://doi.org/10.1016/j.ccell.2016.11.005</a></div><div class="nb-card"><span class="new">핵심 4 · 췌장암</span><h3>Renz et al. 2018 — 무스카린 수용체를 통한 콜린성 신호는 직접·간접으로 췌장암 발생과 암줄기세포성을 억제한다<span class="orig-title">Cholinergic signaling via muscarinic receptors directly and indirectly suppresses pancreatic tumorigenesis and cancer stemness</span></h3><p><b>절단·CHRM1 KO 시 종양 ↑</b><br>※ Expression of concern 병기 · 인용 수집 319편</p><a href="https://doi.org/10.1158/2159-8290.CD-18-0046">https://doi.org/10.1158/2159-8290.CD-18-0046</a></div><div class="nb-card"><span class="new">핵심 5 · 위암 전이</span><h3>Futoh et al. 2024 — 미주신경 신호는 쥐 위암의 복막전이 발생을 억제한다<span class="orig-title">Vagus nerve signal has an inhibitory influence on the development of peritoneal metastasis in murine gastric cancer</span></h3><p><b>절단 시 복막전이 ↑</b><br>같은 위암, 단계가 다르면 반대 · 인용 수집 14편</p><a href="https://doi.org/10.1038/s41598-024-58440-w">https://doi.org/10.1038/s41598-024-58440-w</a></div></div>
+</div></section>
+
+<section class="nb-sec nb-alt"><div class="nb-wrap">
+<div class="term">진입 2 · 🧵 이어지는 물음</div><h2>되풀이되는 질문 3개</h2>
+<p><b>왜 같은 절단이 암종·단계마다 반대인가?</b> <span class="dots">●●●●●</span></p>
+<p><b>신호(3a)와 물질 수송(3b)을 어떻게 구분하나?</b> <span class="dots">●●●●</span></p>
+<p><b>절단의 비특이 효과(위 배출·담즙·균총·면역)가 결과를 얼마나 설명하나?</b> <span class="dots">●●●</span></p>
+<div class="key">점 개수는 질문의 무게 표시일 뿐, 치료 효과를 뜻하지 않습니다.</div>
+<div class="group-grid">
+<div class="group-card"><div class="big">306</div><h3>1. 신경-암 직접 실험</h3><p>절단·자극·차단·수용체·신경세포·슈반세포까지 넓게.</p></div>
+<div class="group-card"><div class="big">142</div><h3>2. 기전·경로</h3><p>세포 신호·경로·종양 생물학에서 인용한 경우.</p></div>
+<div class="group-card"><div class="big">545</div><h3>3. 리뷰·지도</h3><p>전체 그림을 잡는 글. 합계 993편, 핵심 2편 이상 인용 350편.</p></div>
+</div>
+<p style="color:var(--mute)">제목·논문유형만으로 한 1차 자동 분류이며, 브리핑 전 원문 확인이 필요합니다. 너무 세밀하게 나누면 놓치는 것이 있어 넓게 3개로만 나눴습니다.</p>
+</div></section>
+
+<section class="nb-sec"><div class="nb-wrap">
+<div class="term">진입 3 · 🔎 키워드 찾기</div><h2>궁금한 말로 찾기</h2>
+<input type="search" id="nb-q" placeholder="예: vagus, 위암, TNF, 리뷰" aria-label="논문 검색">
+<div class="cloud" aria-label="키워드 클라우드"><a class="s4" href="#papers" data-q="vagus">미주신경</a><a class="s3" href="#papers" data-q="nerve">신경-암</a><a class="s3" href="#papers" data-q="cholinergic">콜린성 신호</a><a class="s2" href="#papers" data-q="위암">위암</a><a class="s2" href="#papers" data-q="췌장암">췌장암</a><a class="s2" href="#papers" data-q="vagotomy">vagotomy 절단</a><a class="s2" href="#papers" data-q="immune">면역</a><a class="s1" href="#papers" data-q="M3R">M3R</a><a class="s1" href="#papers" data-q="CHRM1">CHRM1</a><a class="s1" href="#papers" data-q="TNF">TNFα</a><a class="s1" href="#papers" data-q="NGF">NGF</a><a class="s1" href="#papers" data-q="perineural">신경주위침범</a><a class="s2" href="#papers" data-q="대장암">대장암</a><a class="s1" href="#papers" data-q="유방암">유방암</a><a class="s1" href="#papers" data-q="간암">간암</a><a class="s1" href="#papers" data-q="폐암">폐암</a><a class="s2" href="#papers" data-q="리뷰">리뷰·지도</a><a class="s1" href="#papers" data-q="Schwann">슈반세포</a><a class="s2" href="#papers" data-q="기전">기전·경로</a><a class="s1" href="#papers" data-q="뇌종양">뇌종양</a><a class="s1" href="#papers" data-q="전립선암">전립선암</a><a class="s2" href="#papers" data-q="직접 실험">직접 실험</a></div>
+<p style="color:var(--mute)">글자 크기는 자주 나온 정도일 뿐, 많이 나왔다고 효과가 있다는 뜻은 아닙니다. 누르면 아래 목록에서 그 말로 찾습니다.</p>
+</div></section>
+
+<section class="nb-sec nb-alt"><div class="nb-wrap">
+<div class="term">진입 4 · 🧭 읽는 법</div><h2>이렇게 만들어집니다</h2>
+<div class="stick-flow light" role="img" aria-label="Scholar alert → 원문 확인 → 3개로 분류 → 판단은 독자 순서"><div class="stick-step"><svg viewBox="0 0 60 70" fill="none" stroke="var(--p)" stroke-width="3.5" stroke-linecap="round"><circle cx="27" cy="10" r="7" fill="#ffe08a" stroke="none"/><path d="M27 17v22M27 24l-12 8M27 24l13-7M27 39l-10 20M27 39l11 18"/></svg><span class="lab">✉️ Scholar alert</span></div><div class="stick-arrow">→</div><div class="stick-step"><svg viewBox="0 0 60 70" fill="none" stroke="var(--p)" stroke-width="3.5" stroke-linecap="round"><circle cx="27" cy="10" r="7" fill="#ffe08a" stroke="none"/><path d="M27 17v22M27 24l-12 8M27 24l13-7M27 39l-10 20M27 39l11 18"/></svg><span class="lab">📄 원문 확인</span></div><div class="stick-arrow">→</div><div class="stick-step"><svg viewBox="0 0 60 70" fill="none" stroke="var(--p)" stroke-width="3.5" stroke-linecap="round"><circle cx="27" cy="10" r="7" fill="#ffe08a" stroke="none"/><path d="M27 17v22M27 24l-12 8M27 24l13-7M27 39l-10 20M27 39l11 18"/></svg><span class="lab">🗂️ 3개로 분류</span></div><div class="stick-arrow">→</div><div class="stick-step"><svg viewBox="0 0 60 70" fill="none" stroke="var(--p)" stroke-width="3.5" stroke-linecap="round"><circle cx="27" cy="10" r="7" fill="#ffe08a" stroke="none"/><path d="M27 17v22M27 24l-12 8M27 24l13-7M27 39l-10 20M27 39l11 18"/></svg><span class="lab">⚖️ 판단은 독자</span></div></div>
+<p>Google Scholar alert로 핵심 5편의 새 인용이 오면 목록에 더하고, 볼 만한 것만 브리핑으로 만듭니다. 프리프린트는 표시하고, AI 판단은 라벨을 붙입니다.</p>
+</div></section>
+
+<section class="nb-sec"><div class="nb-wrap">
+<div class="term">진입 5 · 👁️ 렌즈</div><h2>렌즈 1 · 렌즈 2 · 렌즈 3</h2>
+<p>이 저장소를 읽는 David의 관점입니다. 확립된 사실이 아니라, 논문을 볼 때 쓰는 질문 틀입니다.</p>
+<div class="lens-grid">
+<div class="lens-card lens-1"><h3>렌즈 1 — 약 자체</h3><p class="q">종양을 직접 치는가?</p><p>약이 몸에서 어떻게 흡수·분해되고(PK), 종양에 닿아 무엇을 하는가(PD)를 봅니다.</p><p class="lens-links"><b>관련 문서 — 이트라코나졸을 두 가지 눈으로 보기</b><br><a href="https://davidkangkr.github.io/Repurposing-Drugs-in-Oncology/2026-12-12-itraconazole-dual-lens-through-david-hypothesis.html">https://davidkangkr.github.io/Repurposing-Drugs-in-Oncology/2026-12-12-itraconazole-dual-lens-through-david-hypothesis.html</a></p></div>
+<div class="lens-card lens-2"><h3>렌즈 2 — 이웃 끊기 <span style="color:var(--green)">(녹색 · 마이크로바이옴)</span></h3><p class="q">종양을 돕는 이웃을 끊는가?</p><p>종양 곁의 미생물·미세환경이 암을 돕는 관계를 끊는지를 봅니다.</p><p class="lens-links"><b>관련 문서 — 마이크로바이옴과 암 인덱스</b><br><a href="https://davidkangkr.github.io/microbiome-cancer-briefings/">https://davidkangkr.github.io/microbiome-cancer-briefings/</a></p><p class="lens-links"><b>종양 속 미생물과 미세환경 (Cao)</b><br><a href="https://davidkangkr.github.io/microbiome-cancer-briefings/briefings/2026-11-15_cao_tumor-microbe-microenvironment.html">https://davidkangkr.github.io/microbiome-cancer-briefings/briefings/2026-11-15_cao_tumor-microbe-microenvironment.html</a></p></div>
+<div class="lens-card lens-3"><h3>렌즈 3 — 신경 전체 (미주신경 포함) <span style="color:#6d4fc2">(보라색 · 이 저장소)</span></h3><p class="q">무엇이 어느 경로로 어떻게 언제 이동하는가?</p><p>3a 신호는 확립, 3b 물질 수송은 검증 대기 가설입니다. 직접 추적된 화물은 병적 단백질·프리온뿐입니다.</p><p class="lens-links"><b>관련 문서 — 커뮤니티 문서</b><br><a href="https://davidkangkr.github.io/Repurposing-Drugs-in-Oncology/2026-12-29_vagus-lens3_community.html">https://davidkangkr.github.io/Repurposing-Drugs-in-Oncology/2026-12-29_vagus-lens3_community.html</a></p><p class="lens-links"><b>전문가 문서</b><br><a href="https://davidkangkr.github.io/Repurposing-Drugs-in-Oncology/2026-12-29_vagus-lens3_expert.html">https://davidkangkr.github.io/Repurposing-Drugs-in-Oncology/2026-12-29_vagus-lens3_expert.html</a></p></div>
+</div></div></section>
+
+<div class="legacy-note"><div class="nb-wrap">여기부터는 마이크로바이옴 인덱스와 <b>같은 구조</b>입니다. 주제 관계 지도 · 목록 · 시간 축 · 흐름 지도 · 연구 계보 · 기준 자료 · 7단계를 렌즈 3 내용으로 채웠습니다. (샘플이라 업로드 안 했습니다.)</div></div>
+
+<div class="wrap">
+<header class="intro">
+<p class="series">렌즈 3 · 신경과 암 브리핑 시리즈</p>
+<h1>어디서 와서, 어디로 가는가</h1>
+<p class="lede">이 지도는 논문 목록이 아니라 <strong>방향이 반대인 실험들이 하나의 분야가 되어 온 이야기</strong>입니다. 핵심 5편을 인용한 993편이 그 흐름의 크기입니다.</p>
+<div class="stat-strip">
+<div class="stat"><div class="num">993편</div><div class="cap">핵심 5편 인용, 중복 제거 후 (수집 1,503건)</div></div>
+<div class="stat"><div class="num">306 · 142 · 545</div><div class="cap">직접 실험 · 기전·경로 · 리뷰·지도</div></div>
+<div class="stat"><div class="num">350편</div><div class="cap">핵심 2편 이상을 함께 인용한 논문</div></div>
+</div></header>
+
+<section id="topics"><div class="sec-head"><h2>1. 주제 관계 지도</h2>
+<p>위에서 아래로 읽습니다. 상단 = 미주신경, 중단 = 암종별 방향, 하단 = 경로와 아직 빈틈인 물질 수송(3b). 노드를 누르면 설명이 아래에 뜹니다. 실선 = 실험으로 확인된 연결, 점선 = 검증 대기 가설.</p></div>
+<div class="map-box"><svg viewBox="0 0 800 440" width="100%" role="img" aria-label="미주신경과 암 주제 관계 지도"><path d="M340 60 L200 130 M460 60 L600 130 M400 64 L400 366 M220 160 L300 215 M580 160 L530 215 M660 175 L660 275 M200 285 L280 325" class="edge"/><g class="map-node" data-info="신호(3a)는 확립, 물질 수송(3b)은 검증 대기 가설. 절단 효과는 의존성이지 화물 도달 증거가 아니다." tabindex="0" role="button" aria-label="미주신경"><rect x="322" y="16" width="156" height="48" rx="12" class="node-rect"/><text x="400" y="46" text-anchor="middle" class="node-text">미주신경</text></g><g class="map-node" data-info="절단·M3 차단 시 종양 ↓ (Zhao 2014, Hayakawa 2017)" tabindex="0" role="button" aria-label="위암 발생"><rect x="62" y="126" width="156" height="48" rx="12" class="node-rect"/><text x="140" y="156" text-anchor="middle" class="node-text">위암 발생</text></g><g class="map-node" data-info="절단 시 전이 ↑ (Futoh 2024). 단계가 다르면 반대." tabindex="0" role="button" aria-label="위암 복막전이"><rect x="62" y="276" width="156" height="48" rx="12" class="node-rect"/><text x="140" y="306" text-anchor="middle" class="node-text">위암 복막전이</text></g><g class="map-node" data-info="절단 시 종양 ↑ (Partecke 2017, Renz 2018)" tabindex="0" role="button" aria-label="췌장암"><rect x="582" y="126" width="156" height="48" rx="12" class="node-rect"/><text x="660" y="156" text-anchor="middle" class="node-text">췌장암</text></g><g class="map-node" data-info="위암 촉진 쪽 경로" tabindex="0" role="button" aria-label="M3R·Wnt"><rect x="222" y="206" width="156" height="48" rx="12" class="node-rect"/><text x="300" y="236" text-anchor="middle" class="node-text">M3R·Wnt</text></g><g class="map-node" data-info="췌장 억제 쪽 수용체" tabindex="0" role="button" aria-label="CHRM1"><rect x="442" y="206" width="156" height="48" rx="12" class="node-rect"/><text x="520" y="236" text-anchor="middle" class="node-text">CHRM1</text></g><g class="map-node" data-info="절단 후 TNFα 상승, KO에서는 절단 효과 소실" tabindex="0" role="button" aria-label="TNFα·대식세포"><rect x="582" y="276" width="156" height="48" rx="12" class="node-rect"/><text x="660" y="306" text-anchor="middle" class="node-text">TNFα·대식세포</text></g><g class="map-node" data-info="신경 증식과 위암 발생" tabindex="0" role="button" aria-label="NGF·Trk"><rect x="222" y="316" width="156" height="48" rx="12" class="node-rect"/><text x="300" y="346" text-anchor="middle" class="node-text">NGF·Trk</text></g><g class="map-node" data-info="직접 추적 화물은 병적 단백질·프리온뿐. 약·소포 도달은 아직 증거 없음." tabindex="0" role="button" aria-label="물질 수송 3b ?"><rect x="322" y="366" width="156" height="48" rx="12" class="node-rect" stroke-dasharray="6 5"/><text x="400" y="396" text-anchor="middle" class="node-text">물질 수송 3b ?</text></g></svg></div>
+<div class="net-info" id="netInfo">노드를 눌러보세요.</div>
+</section>
+
+<section id="briefings"><div class="sec-head"><h2>2. 목록 — 핵심 5편과 최근 인용</h2>
+<p>핵심 5편은 노란 띠로 outstanding하게 표시했습니다. 아래는 2025–2026 인용 중 피인용 상위 12편입니다. 전체 993편은 CSV에 있습니다.</p></div>
+<ul class="briefing-list"><li class="this-week" data-search="Zhao et al. 2014 Denervation suppresses gastric tumorigenesis 핵심 1 · 위암 절단·차단 시 종양 ↓"><span class="year">Zhao et al. 2014</span> <a href="https://doi.org/10.1126/scitranslmed.3009569">신경을 끊으면 위암 발생이 줄어든다<span class="orig-title">Denervation suppresses gastric tumorigenesis</span></a><div class="b-desc">절단·차단 시 종양 ↓ · M3R → Wnt · 인용 수집 562편</div><div class="b-tags"><span class="b-tag">핵심 1 · 위암</span></div></li><li class="this-week" data-search="Partecke et al. 2017 Subdiaphragmatic vagotomy promotes tumor growth and reduces survival via TNFα in a murine pancreatic cancer model 핵심 2 · 췌장암 절단 시 종양 ↑ · 생존 ↓"><span class="year">Partecke et al. 2017</span> <a href="https://doi.org/10.18632/oncotarget.15019">횡격막 아래 미주신경 절단은 쥐 췌장암에서 TNFα를 통해 종양 성장을 촉진하고 생존을 줄인다<span class="orig-title">Subdiaphragmatic vagotomy promotes tumor growth and reduces survival via TNFα in a murine pancreatic cancer model</span></a><div class="b-desc">절단 시 종양 ↑ · 생존 ↓ · 대식세포 TNFα · 인용 수집 100편</div><div class="b-tags"><span class="b-tag">핵심 2 · 췌장암</span></div></li><li class="this-week" data-search="Hayakawa et al. 2017 Nerve growth factor promotes gastric tumorigenesis through aberrant cholinergic signaling 핵심 3 · 위암 NGF/Trk 차단 시 종양 ↓"><span class="year">Hayakawa et al. 2017</span> <a href="https://doi.org/10.1016/j.ccell.2016.11.005">신경성장인자는 비정상적인 콜린성 신호를 통해 위암 발생을 촉진한다<span class="orig-title">Nerve growth factor promotes gastric tumorigenesis through aberrant cholinergic signaling</span></a><div class="b-desc">NGF/Trk 차단 시 종양 ↓ · tuft세포·NGF · 인용 수집 508편</div><div class="b-tags"><span class="b-tag">핵심 3 · 위암</span></div></li><li class="this-week" data-search="Renz et al. 2018 Cholinergic signaling via muscarinic receptors directly and indirectly suppresses pancreatic tumorigenesis and cancer stemness 핵심 4 · 췌장암 절단·CHRM1 KO 시 종양 ↑"><span class="year">Renz et al. 2018</span> <a href="https://doi.org/10.1158/2159-8290.CD-18-0046">무스카린 수용체를 통한 콜린성 신호는 직접·간접으로 췌장암 발생과 암줄기세포성을 억제한다<span class="orig-title">Cholinergic signaling via muscarinic receptors directly and indirectly suppresses pancreatic tumorigenesis and cancer stemness</span></a><div class="b-desc">절단·CHRM1 KO 시 종양 ↑ · ※ Expression of concern 병기 · 인용 수집 319편</div><div class="b-tags"><span class="b-tag">핵심 4 · 췌장암</span></div></li><li class="this-week" data-search="Futoh et al. 2024 Vagus nerve signal has an inhibitory influence on the development of peritoneal metastasis in murine gastric cancer 핵심 5 · 위암 전이 절단 시 복막전이 ↑"><span class="year">Futoh et al. 2024</span> <a href="https://doi.org/10.1038/s41598-024-58440-w">미주신경 신호는 쥐 위암의 복막전이 발생을 억제한다<span class="orig-title">Vagus nerve signal has an inhibitory influence on the development of peritoneal metastasis in murine gastric cancer</span></a><div class="b-desc">절단 시 복막전이 ↑ · 같은 위암, 단계가 다르면 반대 · 인용 수집 14편</div><div class="b-tags"><span class="b-tag">핵심 5 · 위암 전이</span></div></li><li data-search="Characterization of single neurons reprogrammed by pancreatic cancer. 췌장암 1 신경-암 직접 실험 Renz 2018"><span class="year">2025</span> <a href="https://pubmed.ncbi.nlm.nih.gov/39961335/">췌장암에 의해 재프로그래밍된 단일 신경세포의 특성<span class="orig-title">Characterization of single neurons reprogrammed by pancreatic cancer.</span></a><div class="b-desc">췌장암 · 1 신경-암 직접 실험 · 인용한 핵심: Renz 2018 · 피인용 156</div><div class="b-tags"><span class="b-tag">췌장암</span><span class="b-tag">1 신경-암 직접 실험</span></div></li><li data-search="Nociceptive neurons promote gastric tumour progression via a CGRP-RAMP1 axis. 위암 1 신경-암 직접 실험 Zhao 2014; Hayakawa 2017"><span class="year">2025</span> <a href="https://pubmed.ncbi.nlm.nih.gov/39972142/">통증감지 신경세포는 CGRP-RAMP1 축을 통해 위암 진행을 촉진한다<span class="orig-title">Nociceptive neurons promote gastric tumour progression via a CGRP-RAMP1 axis.</span></a><div class="b-desc">위암 · 1 신경-암 직접 실험 · 인용한 핵심: Zhao 2014; Hayakawa 2017 · 피인용 151</div><div class="b-tags"><span class="b-tag">위암</span><span class="b-tag">1 신경-암 직접 실험</span></div></li><li data-search="Neuro-immune crosstalk in cancer: mechanisms and therapeutic implications. 암 전반/기타 3 리뷰·지도 Partecke 2017; Renz 2018"><span class="year">2025</span> <a href="https://pubmed.ncbi.nlm.nih.gov/40456735/">암에서 신경-면역 상호작용: 기전과 치료적 함의<span class="orig-title">Neuro-immune crosstalk in cancer: mechanisms and therapeutic implications.</span></a><div class="b-desc">암 전반/기타 · 3 리뷰·지도 · 인용한 핵심: Partecke 2017; Renz 2018 · 피인용 147</div><div class="b-tags"><span class="b-tag">암 전반/기타</span><span class="b-tag">3 리뷰·지도</span></div></li><li data-search="Integrated single-cell and spatial transcriptomics uncover distinct cellular subtypes involved in neural invasion in pancreatic cancer. 췌장암 1 신경-암 직접 실험 Hayakawa 2017; Renz 2018"><span class="year">2025</span> <a href="https://pubmed.ncbi.nlm.nih.gov/40680743/">단일세포·공간 전사체 통합 분석으로 밝힌 췌장암 신경침범 관련 세포 아형<span class="orig-title">Integrated single-cell and spatial transcriptomics uncover distinct cellular subtypes involved in neural invasion in pancreatic cancer.</span></a><div class="b-desc">췌장암 · 1 신경-암 직접 실험 · 인용한 핵심: Hayakawa 2017; Renz 2018 · 피인용 139</div><div class="b-tags"><span class="b-tag">췌장암</span><span class="b-tag">1 신경-암 직접 실험</span></div></li><li data-search="Neuro-immune cross-talk in cancer. 암 전반/기타 3 리뷰·지도 Zhao 2014; Partecke 2017; Renz 2018"><span class="year">2025</span> <a href="https://pubmed.ncbi.nlm.nih.gov/40523971/">암에서 신경-면역 상호작용<span class="orig-title">Neuro-immune cross-talk in cancer.</span></a><div class="b-desc">암 전반/기타 · 3 리뷰·지도 · 인용한 핵심: Zhao 2014; Partecke 2017; Renz 2018 · 피인용 133</div><div class="b-tags"><span class="b-tag">암 전반/기타</span><span class="b-tag">3 리뷰·지도</span></div></li><li data-search="Neuronal activity-dependent mechanisms of small cell lung cancer pathogenesis. 폐암 1 신경-암 직접 실험 Zhao 2014; Hayakawa 2017; Renz 2018"><span class="year">2025</span> <a href="https://pubmed.ncbi.nlm.nih.gov/40931074/">소세포폐암 발생의 신경세포 활동 의존 기전<span class="orig-title">Neuronal activity-dependent mechanisms of small cell lung cancer pathogenesis.</span></a><div class="b-desc">폐암 · 1 신경-암 직접 실험 · 인용한 핵심: Zhao 2014; Hayakawa 2017; Renz 2018 · 피인용 99</div><div class="b-tags"><span class="b-tag">폐암</span><span class="b-tag">1 신경-암 직접 실험</span></div></li><li data-search="Neuro-Mesenchymal Interaction Mediated by a β2-Adrenergic Nerve Growth Factor Feedforward Loop Promotes Colorectal Cancer Progression. 대장암 1 신경-암 직접 실험 Zhao 2014; Hayakawa 2017; Renz 2018"><span class="year">2025</span> <a href="https://pubmed.ncbi.nlm.nih.gov/39137067/">β2-아드레날린성 신경성장인자 피드포워드 회로가 매개하는 신경-중간엽 상호작용은 대장암 진행을 촉진한다<span class="orig-title">Neuro-Mesenchymal Interaction Mediated by a β2-Adrenergic Nerve Growth Factor Feedforward Loop Promotes Colorectal Cancer Progression.</span></a><div class="b-desc">대장암 · 1 신경-암 직접 실험 · 인용한 핵심: Zhao 2014; Hayakawa 2017; Renz 2018 · 피인용 95</div><div class="b-tags"><span class="b-tag">대장암</span><span class="b-tag">1 신경-암 직접 실험</span></div></li><li data-search="Digestive cancers: mechanisms, therapeutics and management. 암 전반/기타 3 리뷰·지도 Renz 2018"><span class="year">2025</span> <a href="https://pubmed.ncbi.nlm.nih.gov/39809756/">소화기암: 기전, 치료제, 관리<span class="orig-title">Digestive cancers: mechanisms, therapeutics and management.</span></a><div class="b-desc">암 전반/기타 · 3 리뷰·지도 · 인용한 핵심: Renz 2018 · 피인용 78</div><div class="b-tags"><span class="b-tag">암 전반/기타</span><span class="b-tag">3 리뷰·지도</span></div></li><li data-search="Cholinergic neuronal activity promotes diffuse midline glioma growth through muscarinic signaling. 뇌종양 1 신경-암 직접 실험 Zhao 2014; Hayakawa 2017"><span class="year">2025</span> <a href="https://pubmed.ncbi.nlm.nih.gov/40541184/">콜린성 신경세포 활동은 무스카린 신호를 통해 미만성 정중선 신경교종 성장을 촉진한다<span class="orig-title">Cholinergic neuronal activity promotes diffuse midline glioma growth through muscarinic signaling.</span></a><div class="b-desc">뇌종양 · 1 신경-암 직접 실험 · 인용한 핵심: Zhao 2014; Hayakawa 2017 · 피인용 75</div><div class="b-tags"><span class="b-tag">뇌종양</span><span class="b-tag">1 신경-암 직접 실험</span></div></li><li data-search="Neuroscience of cancer: unraveling the complex interplay between the nervous system, the tumor and the tumor immune microenvironment. 암 전반/기타 3 리뷰·지도 Partecke 2017; Hayakawa 2017; Renz 2018"><span class="year">2025</span> <a href="https://pubmed.ncbi.nlm.nih.gov/39825376/">암 신경과학: 신경계, 종양, 종양 면역미세환경의 복잡한 상호작용 풀기<span class="orig-title">Neuroscience of cancer: unraveling the complex interplay between the nervous system, the tumor and the tumor immune microenvironment.</span></a><div class="b-desc">암 전반/기타 · 3 리뷰·지도 · 인용한 핵심: Partecke 2017; Hayakawa 2017; Renz 2018 · 피인용 66</div><div class="b-tags"><span class="b-tag">암 전반/기타</span><span class="b-tag">3 리뷰·지도</span></div></li><li data-search="Hijacking of the nervous system in cancer: mechanism and therapeutic targets. 암 전반/기타 3 리뷰·지도 Zhao 2014; Hayakawa 2017; Renz 2018"><span class="year">2025</span> <a href="https://pubmed.ncbi.nlm.nih.gov/39915765/">암에서 신경계 납치: 기전과 치료 표적<span class="orig-title">Hijacking of the nervous system in cancer: mechanism and therapeutic targets.</span></a><div class="b-desc">암 전반/기타 · 3 리뷰·지도 · 인용한 핵심: Zhao 2014; Hayakawa 2017; Renz 2018 · 피인용 57</div><div class="b-tags"><span class="b-tag">암 전반/기타</span><span class="b-tag">3 리뷰·지도</span></div></li><li data-search="Cancer-nervous system crosstalk: from biological mechanism to therapeutic opportunities. 암 전반/기타 3 리뷰·지도 Zhao 2014; Renz 2018"><span class="year">2025</span> <a href="https://pubmed.ncbi.nlm.nih.gov/40320550/">암-신경계 상호작용: 생물학적 기전에서 치료 기회로<span class="orig-title">Cancer-nervous system crosstalk: from biological mechanism to therapeutic opportunities.</span></a><div class="b-desc">암 전반/기타 · 3 리뷰·지도 · 인용한 핵심: Zhao 2014; Renz 2018 · 피인용 53</div><div class="b-tags"><span class="b-tag">암 전반/기타</span><span class="b-tag">3 리뷰·지도</span></div></li></ul>
+</section>
+
+<section id="time-axis"><div class="sec-head"><h2>시간 축으로 한눈에 보기</h2>
+<p>연도별 인용 논문 수입니다. 수집의 모양일 뿐 치료 효과가 아닙니다. 2027년 3편은 출판 예정 표기라 제외했습니다.</p></div>
+<div class="barwrap"><div class="barcol"><div class="barnum">3</div><div class="bar" style="height:3px"></div><div class="baryear">2014</div></div><div class="barcol"><div class="barnum">20</div><div class="bar" style="height:18px"></div><div class="baryear">2015</div></div><div class="barcol"><div class="barnum">22</div><div class="bar" style="height:20px"></div><div class="baryear">2016</div></div><div class="barcol"><div class="barnum">35</div><div class="bar" style="height:31px"></div><div class="baryear">2017</div></div><div class="barcol"><div class="barnum">55</div><div class="bar" style="height:49px"></div><div class="baryear">2018</div></div><div class="barcol"><div class="barnum">62</div><div class="bar" style="height:55px"></div><div class="baryear">2019</div></div><div class="barcol"><div class="barnum">78</div><div class="bar" style="height:69px"></div><div class="baryear">2020</div></div><div class="barcol"><div class="barnum">104</div><div class="bar" style="height:92px"></div><div class="baryear">2021</div></div><div class="barcol"><div class="barnum">104</div><div class="bar" style="height:92px"></div><div class="baryear">2022</div></div><div class="barcol"><div class="barnum">98</div><div class="bar" style="height:87px"></div><div class="baryear">2023</div></div><div class="barcol"><div class="barnum">106</div><div class="bar" style="height:94px"></div><div class="baryear">2024</div></div><div class="barcol"><div class="barnum">134</div><div class="bar" style="height:119px"></div><div class="baryear">2025</div></div><div class="barcol"><div class="barnum">169</div><div class="bar" style="height:150px"></div><div class="baryear">2026</div></div></div>
+</section>
+
+<section id="flow"><div class="sec-head"><h2>3. 흐름 지도 — 방향이 갈리며 분야가 되다</h2>
+<p>시대를 눌러보세요. 각 지점에 핵심 논문과 그 뜻이 함께 보입니다.</p></div>
+<div class="flow-layout"><div class="timeline" id="timeline" role="list"><div class="era active"><span class="dot"></span><button type="button" data-era="0"><span class="when">2014</span><span class="what">Zhao — 위암에서 절단이 종양을 줄였다</span><span class="hint">출발점 1</span></button></div><div class="era"><span class="dot"></span><button type="button" data-era="1"><span class="when">2015–2016</span><span class="what">신경-암으로 넓어지다</span><span class="hint">뇌종양·췌장 감각신경·슈반세포</span></button></div><div class="era"><span class="dot"></span><button type="button" data-era="2"><span class="when">2017</span><span class="what">Hayakawa와 Partecke — 방향이 갈리다</span><span class="hint">위암 ↓ vs 췌장암 ↑</span></button></div><div class="era"><span class="dot"></span><button type="button" data-era="3"><span class="when">2018</span><span class="what">Renz — 췌장에서는 콜린성 신호가 억제 쪽</span><span class="hint">CHRM1</span></button></div><div class="era"><span class="dot"></span><button type="button" data-era="4"><span class="when">2020</span><span class="what">지도 논문 등장</span><span class="hint">Nerves in cancer · Roadmap</span></button></div><div class="era"><span class="dot"></span><button type="button" data-era="5"><span class="when">2023</span><span class="what">Cancer neuroscience</span><span class="hint">분야 선언</span></button></div><div class="era"><span class="dot"></span><button type="button" data-era="6"><span class="when">2024</span><span class="what">Futoh — 같은 위암, 전이 단계는 반대</span><span class="hint">복막전이 ↑</span></button></div><div class="era"><span class="dot"></span><button type="button" data-era="7"><span class="when">2025–2026</span><span class="what">인용 급증</span><span class="hint">134편 → 169편</span></button></div></div>
+<aside class="detail" id="eraDetail"><div class="d-when">2014</div><h3>Zhao — 위암에서 절단이 종양을 줄였다</h3><p>미주신경 절단·보툴리눔·M3 차단이 위암 발생·진행을 줄였다. 신경이 종양을 돕는 쪽으로 작용한 첫 핵심 장면.</p></aside></div>
+</section>
+
+<section id="lineage"><div class="sec-head"><h2>4. 연구 계보 — 핵심 5편에서 갈라진 길</h2>
+<p>어느 핵심을 인용했는지가 계보입니다. 핵심 2편 이상 인용 350편이 길들이 만나는 자리입니다.</p></div>
+<div class="lineage">
+<div class="lab"><div class="who">Zhao 2014 · Hayakawa 2017</div><p>위암 계보 — 절단·NGF 차단 시 종양 ↓. 인용 수집 562 + 508편.</p></div>
+<div class="lab"><div class="who">Partecke 2017 · Renz 2018</div><p>췌장암 계보 — 절단 시 종양 ↑. 인용 수집 100 + 319편.</p></div>
+<div class="lab"><div class="who">Futoh 2024</div><p>전이 계보 — 같은 위암에서도 단계가 다르면 반대. 인용 수집 14편, 이제 자라는 길.</p></div>
+<div class="lab"><div class="who">지도 논문들</div><p>Nerves in cancer (2020), Cancer neuroscience (2023)처럼 핵심을 함께 인용하며 분야를 선언한 글들.</p></div>
+</div></section>
+
+<section id="papers"><div class="sec-head"><h2>5. 기준 자료 — 그룹별 피인용 상위</h2>
+<p>3개 그룹에서 피인용이 많은 논문 3편씩입니다. 칩을 누르면 그룹별로 걸러집니다.</p></div>
+<div class="tools"><div class="chips" id="groupChips">
+<button class="chip on" data-group="">전체</button>
+<button class="chip" data-group="1 신경-암 직접 실험">1 직접 실험</button>
+<button class="chip" data-group="2 기전·경로">2 기전·경로</button>
+<button class="chip" data-group="3 리뷰·지도">3 리뷰·지도</button>
+</div></div>
+<div class="cards" id="cards"><article class="card" data-group="1 신경-암 직접 실험" data-search="Neuronal Activity Promotes Glioma Growth through Neuroligin-3 Secretion. 뇌종양 1 신경-암 직접 실험"><div class="c-top"><span class="tag">1 신경-암 직접 실험</span><span class="year">2015</span></div><h3><a href="https://pubmed.ncbi.nlm.nih.gov/25913192/">신경세포 활동은 뉴롤리긴-3 분비를 통해 신경교종 성장을 촉진한다<span class="orig-title">Neuronal Activity Promotes Glioma Growth through Neuroligin-3 Secretion.</span></a></h3><p class="sum">뇌종양 · 인용한 핵심: Zhao 2014 · 피인용 879</p><p class="orig">https://pubmed.ncbi.nlm.nih.gov/25913192/</p></article><article class="card" data-group="1 신경-암 직접 실험" data-search="Nerve Growth Factor Promotes Gastric Tumorigenesis through Aberrant Cholinergic Signaling. 위암 1 신경-암 직접 실험"><div class="c-top"><span class="tag">1 신경-암 직접 실험</span><span class="year">2017</span></div><h3><a href="https://pubmed.ncbi.nlm.nih.gov/27989802/">신경성장인자는 비정상적인 콜린성 신호를 통해 위암 발생을 촉진한다<span class="orig-title">Nerve Growth Factor Promotes Gastric Tumorigenesis through Aberrant Cholinergic Signaling.</span></a></h3><p class="sum">위암 · 인용한 핵심: Zhao 2014 · 피인용 540</p><p class="orig">https://pubmed.ncbi.nlm.nih.gov/27989802/</p></article><article class="card" data-group="1 신경-암 직접 실험" data-search="Adrenergic nerves activate an angio-metabolic switch in prostate cancer. 전립선암 1 신경-암 직접 실험"><div class="c-top"><span class="tag">1 신경-암 직접 실험</span><span class="year">2017</span></div><h3><a href="https://pubmed.ncbi.nlm.nih.gov/29051371/">아드레날린성 신경은 전립선암에서 혈관-대사 스위치를 켠다<span class="orig-title">Adrenergic nerves activate an angio-metabolic switch in prostate cancer.</span></a></h3><p class="sum">전립선암 · 인용한 핵심: Zhao 2014 · 피인용 475</p><p class="orig">https://pubmed.ncbi.nlm.nih.gov/29051371/</p></article><article class="card" data-group="2 기전·경로" data-search="A Metabolite-Triggered Tuft Cell-ILC2 Circuit Drives Small Intestinal Remodeling. 암 아님/미확인 2 기전·경로"><div class="c-top"><span class="tag">2 기전·경로</span><span class="year">2018</span></div><h3><a href="https://pubmed.ncbi.nlm.nih.gov/29887373/">대사산물이 촉발하는 터프트세포-ILC2 회로가 소장 재형성을 이끈다<span class="orig-title">A Metabolite-Triggered Tuft Cell-ILC2 Circuit Drives Small Intestinal Remodeling.</span></a></h3><p class="sum">암 아님/미확인 · 인용한 핵심: Hayakawa 2017 · 피인용 464</p><p class="orig">https://pubmed.ncbi.nlm.nih.gov/29887373/</p></article><article class="card" data-group="2 기전·경로" data-search="Quantitative evidence for early metastatic seeding in colorectal cancer. 대장암 2 기전·경로"><div class="c-top"><span class="tag">2 기전·경로</span><span class="year">2019</span></div><h3><a href="https://pubmed.ncbi.nlm.nih.gov/31209394/">대장암에서 조기 전이 씨뿌림의 정량적 증거<span class="orig-title">Quantitative evidence for early metastatic seeding in colorectal cancer.</span></a></h3><p class="sum">대장암 · 인용한 핵심: Hayakawa 2017 · 피인용 428</p><p class="orig">https://pubmed.ncbi.nlm.nih.gov/31209394/</p></article><article class="card" data-group="2 기전·경로" data-search="Mist1 Expressing Gastric Stem Cells Maintain the Normal and Neoplastic Gastric Epithelium and Are Supported by a Perivascular Stem Cell Niche. 위암 2 기전·경로"><div class="c-top"><span class="tag">2 기전·경로</span><span class="year">2015</span></div><h3><a href="https://pubmed.ncbi.nlm.nih.gov/26585400/">Mist1 발현 위 줄기세포는 정상·종양성 위 상피를 유지하며 혈관주위 줄기세포 틈새의 지지를 받는다<span class="orig-title">Mist1 Expressing Gastric Stem Cells Maintain the Normal and Neoplastic Gastric Epithelium and Are Supported by a Perivascular Stem Cell Niche.</span></a></h3><p class="sum">위암 · 인용한 핵심: Zhao 2014 · 피인용 292</p><p class="orig">https://pubmed.ncbi.nlm.nih.gov/26585400/</p></article><article class="card" data-group="3 리뷰·지도" data-search="Haematopoietic stem cell activity and interactions with the niche. 암 아님/미확인 3 리뷰·지도"><div class="c-top"><span class="tag">3 리뷰·지도</span><span class="year">2019</span></div><h3><a href="https://pubmed.ncbi.nlm.nih.gov/30745579/">조혈줄기세포 활동과 틈새와의 상호작용<span class="orig-title">Haematopoietic stem cell activity and interactions with the niche.</span></a></h3><p class="sum">암 아님/미확인 · 인용한 핵심: Hayakawa 2017 · 피인용 883</p><p class="orig">https://pubmed.ncbi.nlm.nih.gov/30745579/</p></article><article class="card" data-group="3 리뷰·지도" data-search="Neuroimmune Interactions: From the Brain to the Immune System and Vice Versa. 암 아님/미확인 3 리뷰·지도"><div class="c-top"><span class="tag">3 리뷰·지도</span><span class="year">2018</span></div><h3><a href="https://pubmed.ncbi.nlm.nih.gov/29351513/">신경면역 상호작용: 뇌에서 면역계로, 면역계에서 뇌로<span class="orig-title">Neuroimmune Interactions: From the Brain to the Immune System and Vice Versa.</span></a></h3><p class="sum">암 아님/미확인 · 인용한 핵심: Zhao 2014 · 피인용 794</p><p class="orig">https://pubmed.ncbi.nlm.nih.gov/29351513/</p></article><article class="card" data-group="3 리뷰·지도" data-search="Cancer neuroscience: State of the field, emerging directions. 암 전반/기타 3 리뷰·지도"><div class="c-top"><span class="tag">3 리뷰·지도</span><span class="year">2023</span></div><h3><a href="https://pubmed.ncbi.nlm.nih.gov/37059069/">암 신경과학: 분야의 현재와 새로운 방향<span class="orig-title">Cancer neuroscience: State of the field, emerging directions.</span></a></h3><p class="sum">암 전반/기타 · 인용한 핵심: Zhao 2014; Hayakawa 2017; Renz 2018 · 피인용 571</p><p class="orig">https://pubmed.ncbi.nlm.nih.gov/37059069/</p></article></div>
+<p class="count-line" id="countLine"></p>
+</section>
+
+<section id="critical"><div class="sec-head"><h2>6. 전문가용 7단계 비판적 읽기</h2>
+<p>실험 논문에만 적용합니다. 프리프린트는 B등급·검증 대기로 표시합니다.</p></div>
+<ul class="briefing-list">
+<li data-search="kumar vagus lung preprint 프리프린트"><span class="year">2026 · bioRxiv 프리프린트</span> Kumar 외 — 장 세균과 미주신경, 폐 배양 7단계<div class="b-desc">5분 속도의 흡인·오염 대안 미배제. 절단은 의존성이지 화물 수송 직접 증거 아님.</div></li>
+<li data-search="bauer vagus liver preprint 프리프린트"><span class="year">2024 · bioRxiv 프리프린트</span> Bauer 외 — 미주신경과 간 종양 7단계<div class="b-desc">절단 시 간 종양 감소, CD8/CHRM3. 미생물→종양 크기 연결은 미검증, 제목 “Controls”는 과장.</div></li>
+</ul></section>
+
+<section class="nb-sec"><div class="term">진입 6 · 암종별 진입</div><h2>암종으로 바로 찾기</h2>
+<div class="chips">
+<button class="chip" data-q="위암">위암 122</button><button class="chip" data-q="췌장암">췌장암 107</button><button class="chip" data-q="대장암">대장암 40</button><button class="chip" data-q="유방암">유방암 40</button><button class="chip" data-q="간암">간암 28</button><button class="chip" data-q="폐암">폐암 25</button><button class="chip" data-q="뇌종양">뇌종양 16</button><button class="chip" data-q="전립선암">전립선암 14</button>
+</div>
+<p style="color:var(--mute)">숫자는 인용 993편 중 제목·분류 기준 암종 표시입니다. 칩을 누르면 위 목록에서 그 말로 찾습니다.</p>
+</section>
+</div>
+
+<section class="nb-sec" id="color-theme" style="max-width:860px;margin-inline:auto;padding:28px 18px"><div class="term">색상 테마 정의</div><h2>색으로 저장소를 구분합니다</h2><p>독자가 어느 관점의 저장소에 있는지 색만 보고도 알 수 있도록, 렌즈마다 메인 색을 하나로 고정합니다. 색은 우열이나 효과의 뜻이 아니라 구분 표시입니다.</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:14px"><div style="border:1px solid var(--line,#ddd);border-top:6px solid #b0512b;border-radius:14px;padding:16px;background:var(--card,#fff)"><h3 style="margin:0 0 6px"><span style="display:inline-block;width:16px;height:16px;border-radius:50%;background:#b0512b;vertical-align:-2px;margin-right:7px"></span>렌즈 1 — 적갈색</h3><p style="margin:0 0 8px">약 자체 — 종양을 직접 치는가? (PK/PD)</p><p style="margin:0;overflow-wrap:anywhere;word-break:break-all"><b>Repurposing-Drugs-in-Oncology</b><br><a href="https://davidkangkr.github.io/Repurposing-Drugs-in-Oncology/">https://davidkangkr.github.io/Repurposing-Drugs-in-Oncology/</a></p></div><div style="border:1px solid var(--line,#ddd);border-top:6px solid #0f8a5e;border-radius:14px;padding:16px;background:var(--card,#fff)"><h3 style="margin:0 0 6px"><span style="display:inline-block;width:16px;height:16px;border-radius:50%;background:#0f8a5e;vertical-align:-2px;margin-right:7px"></span>렌즈 2 — 녹색</h3><p style="margin:0 0 8px">이웃 끊기 — 종양을 돕는 미생물·미세환경을 끊는가?</p><p style="margin:0;overflow-wrap:anywhere;word-break:break-all"><b>microbiome-cancer-briefings</b><br><a href="https://davidkangkr.github.io/microbiome-cancer-briefings/">https://davidkangkr.github.io/microbiome-cancer-briefings/</a></p></div><div style="border:1px solid var(--line,#ddd);border-top:6px solid #6d4fc2;border-radius:14px;padding:16px;background:var(--card,#fff)"><h3 style="margin:0 0 6px"><span style="display:inline-block;width:16px;height:16px;border-radius:50%;background:#6d4fc2;vertical-align:-2px;margin-right:7px"></span>렌즈 3 — 보라색 <span style="background:#d00f56;color:#fff;border-radius:999px;padding:2px 9px;font-size:12px;font-weight:800">이 저장소</span></h3><p style="margin:0 0 8px">신경 전체 (미주신경 포함) — 무엇이 어느 경로로 어떻게 언제 이동·작용하는가? 3a 신호 / 3b 물질 수송(검증 대기 가설)</p><p style="margin:0;overflow-wrap:anywhere;word-break:break-all"><b>nerve-cancer-briefings</b> <span style="opacity:.75">(저장소 생성 예정)</span><br><a href="https://davidkangkr.github.io/nerve-cancer-briefings/">https://davidkangkr.github.io/nerve-cancer-briefings/</a></p></div></div></section>
+<footer class="nb-footer"><div class="nb-wrap">렌즈 3 인덱스 샘플 · 마이크로바이옴 인덱스와 같은 구조 · 보라색 메인 펜벤다졸 briefing 테마 (렌즈 2 마이크로바이옴은 녹색) · 업로드 전<br>승인하시면 저장소를 만들고 build_index.py 방식으로 매주 갱신합니다. 기존 강점은 지우지 않습니다.</div></footer>
+<script>
+var ERAS=[{"when": "2014", "what": "Zhao — 위암에서 절단이 종양을 줄였다", "body": "미주신경 절단·보툴리눔·M3 차단이 위암 발생·진행을 줄였다. 신경이 종양을 돕는 쪽으로 작용한 첫 핵심 장면."}, {"when": "2015–2016", "what": "신경-암으로 넓어지다", "body": "인용이 위암을 넘어 신경세포 활동, 감각신경 제거, 슈반세포로 확장됐다. 절단만이 아니라 신경 전체를 봐야 한다는 신호."}, {"when": "2017", "what": "Hayakawa와 Partecke — 방향이 갈리다", "body": "같은 해, 위암에서는 NGF 차단이 종양을 줄이고 췌장암에서는 절단이 종양을 키웠다. 방향은 암종·단계·수용체마다 반대다."}, {"when": "2018", "what": "Renz — 췌장에서는 콜린성 신호가 억제 쪽", "body": "절단·CHRM1 KO 시 췌장 종양이 가속됐다. Expression of concern 병기 유지."}, {"when": "2020", "what": "지도 논문 등장", "body": "핵심 4편을 함께 인용하는 리뷰가 나오며 분야 이름이 붙기 시작했다. 핵심 2편 이상 인용 350편이 이 흐름의 크기다."}, {"when": "2023", "what": "Cancer neuroscience", "body": "핵심 3편을 인용한 분야 정리 논문이 나왔다. 렌즈 3는 이 큰 흐름 안에 있다."}, {"when": "2024", "what": "Futoh — 같은 위암, 전이 단계는 반대", "body": "발생 단계와 전이 단계에서 절단 방향이 반대였다. '언제 끊었는가'를 적지 않은 비교는 무의미하다."}, {"when": "2025–2026", "what": "인용 급증", "body": "수집 기준 연도별 인용 논문이 늘고 있다. Google Scholar alert로 새 인용을 계속 더해 큰 흐름을 본다."}];
+document.querySelectorAll('[data-era]').forEach(function(btn){btn.addEventListener('click',function(){
+ document.querySelectorAll('.era').forEach(function(e){e.classList.remove('active')});
+ btn.parentElement.classList.add('active');
+ var d=ERAS[+btn.dataset.era];
+ document.getElementById('eraDetail').innerHTML='<div class="d-when">'+d.when+'</div><h3>'+d.what+'</h3><p>'+d.body+'</p>';
+})});
+document.querySelectorAll('.map-node').forEach(function(n){function show(){document.getElementById('netInfo').textContent=n.dataset.info}
+ n.addEventListener('click',show);n.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();show()}})});
+var q=document.getElementById('nb-q');
+function filter(v){v=(v||'').trim().toLowerCase();var shown=0;
+ document.querySelectorAll('[data-search]').forEach(function(el){var ok=!v||el.dataset.search.toLowerCase().includes(v)||el.textContent.toLowerCase().includes(v);el.style.display=ok?'':'none';if(ok&&el.closest('#cards'))shown++});
+ var cl=document.getElementById('countLine');if(cl)cl.textContent=v?('“'+v+'”로 찾은 기준 자료 '+shown+'편'):'';
+}
+if(q)q.addEventListener('input',function(){filter(q.value)});
+document.querySelectorAll('[data-q]').forEach(function(a){a.addEventListener('click',function(){if(q){q.value=a.dataset.q;filter(q.value)}})});
+document.querySelectorAll('#groupChips .chip').forEach(function(ch){ch.addEventListener('click',function(){
+ document.querySelectorAll('#groupChips .chip').forEach(function(c){c.classList.remove('on')});ch.classList.add('on');
+ var g=ch.dataset.group;document.querySelectorAll('#cards .card').forEach(function(card){card.style.display=(!g||card.dataset.group===g)?'':'none'});
+})});
+</script>
+</body></html>
