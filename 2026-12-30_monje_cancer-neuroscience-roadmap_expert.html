@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Monje 2020 — Cancer Neuroscience 로드맵 전문가 분석</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Red+Hat+Display:wght@800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fdfcff,#150a2e);--ink:light-dark(#21143f,#efeaff);--mute:light-dark(#5c5278,#c4b8e8);
+--band:light-dark(#341a6b,#241047);--panel:light-dark(#f1ecfb,#1e1240);--line:light-dark(#ddd2f2,#3d2a6e);
+--p:light-dark(#6d4fc2,#b79cff);--b:light-dark(#4a2f9e,#cdbcf7);--hot:light-dark(#c1121f,#ff8a94);
+--rust:light-dark(#b5502a,#e89a76);--green:light-dark(#2e7d4f,#8fd6ab)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",sans-serif;font-size:16.5px;line-height:1.7;word-break:keep-all;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+.wrap{max-width:860px;margin-inline:auto;padding-inline:20px}
+header.band,footer.band{background:var(--band);color:#fff}
+header.band{padding:44px 0 36px}footer.band{padding:34px 0 44px;margin-top:0}
+footer.band a{color:#d9ccff}
+.kicker{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#cdbcf7;margin:0 0 10px}
+h1{font-family:"Red Hat Display","Noto Sans KR",sans-serif;font-size:clamp(28px,5.4vw,44px);line-height:1.22;margin:0 0 14px;font-weight:800}
+.lead{font-size:18.5px;line-height:1.65;margin:0 0 18px;max-width:44em}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{border:1px solid #8f76d6;border-radius:999px;padding:5px 13px;font-size:13.5px}
+section{padding:34px 0 8px}
+section.alt{background:var(--panel)}
+.term{display:flex;align-items:center;gap:10px;margin:0 0 6px;font-size:14px;font-weight:700;color:var(--p)}
+.term .sn{background:var(--p);color:light-dark(#fff,#241047);width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:14px;flex:none}
+h2{font-size:clamp(22px,4vw,29px);line-height:1.35;margin:0 0 14px}
+h3{font-size:18px;margin:24px 0 8px}
+p{margin:0 0 14px;max-width:44em}
+a{color:var(--b);overflow-wrap:anywhere;word-break:break-all}
+.url{font-size:13.5px}
+.sum30{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:28px auto 4px}
+.alt .sum30{background:var(--bg)}
+.sum30 h2{font-size:19px;margin-bottom:8px}
+.key{border-left:4px solid var(--p);padding:4px 0 4px 16px;margin:18px 0}
+.key p{margin:0}
+.ai-label{display:inline-block;background:var(--hot);color:light-dark(#fff,#2b0a0d);font-weight:900;font-size:13px;border-radius:6px;padding:2px 9px;margin-right:6px;vertical-align:2px}
+.q-label{display:inline-block;background:var(--p);color:light-dark(#fff,#241047);font-weight:900;font-size:13px;border-radius:6px;padding:2px 9px;margin-right:6px;vertical-align:2px}
+table{width:100%;border-collapse:collapse;margin:16px 0 22px;font-size:15px}
+th{text-align:left;color:var(--p);font-size:13.5px;padding:8px 10px;border-bottom:2px solid var(--p)}
+td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+figure{margin:18px 0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+svg{width:100%;height:auto;display:block}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 6px;padding:0;list-style:none}
+.toc a{display:inline-flex;align-items:center;min-height:36px;border:1px solid var(--line);border-radius:999px;padding:4px 14px;text-decoration:none;font-size:14px;background:var(--panel)}
+ul,ol{max-width:44em;padding-left:22px}li{margin-bottom:7px}
+.refs{font-size:14.5px}.refs li{margin-bottom:12px}
+.small{font-size:14px;color:var(--mute)}footer .small{color:#cdbcf7}
+.lens-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.lens{border:1px solid #8f76d6;border-radius:12px;padding:14px}
+.lens b{display:block;margin-bottom:4px}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:7px}
+@media(max-width:760px){
+ .lens-grid{grid-template-columns:1fr}
+ table,thead,tbody,tr,td{display:block;width:100%}
+ thead{display:none}
+ tr{border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin-bottom:12px;background:var(--bg)}
+ .alt tr{background:var(--panel)}
+ td{border-bottom:none;padding:5px 0}
+ td::before{content:attr(data-l);display:block;font-size:12.5px;font-weight:700;color:var(--p)}
+}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<p class="kicker">전문가용 · 렌즈 3 (보라) · Cancer Neuroscience</p>
+<h1>Monje 2020, “암 신경과학”이라는 분야의 로드맵을 읽다</h1>
+<p class="lead">신경계가 암의 시작·성장·전이를 조절하고, 암과 그 치료가 다시 신경계를 바꾼다는 양방향 관계를 하나의 분야로 선언한 4쪽짜리 Commentary의 구조, 인용 증거, 빈칸을 분석합니다.</p>
+<ul class="chips"><li>Commentary / 로드맵</li><li>실험 논문 아님</li><li>참고문헌 17편</li><li>3a 신호 중심 · 3b 물질 수송 없음</li></ul>
+</div></header>
+
+<div class="wrap">
+<div class="sum30">
+<h2>⏱️ 30초 요약</h2>
+<p>Monje 등(2020)은 새 실험 결과가 아니라, 2019년 Banbury 회의에서 모인 신경과학자·암생물학자들이 “cancer neuroscience(암 신경과학)”의 범위와 남은 질문을 정리한 <b>로드맵 선언문</b>입니다. 핵심 원리는 하나입니다. <b>신경이 암에 미치는 효과는, 그 암의 정상 대응 세포(normal counterpart)에 신경이 미치는 효과로 예측할 수 있다.</b> 근거는 주로 교종 시냅스와 자율신경-말초암 실험 모델이며, 사람 치료 효과는 이 글에서 입증되지 않았습니다.</p>
+</div>
+<nav><ul class="toc">
+<li><a href="#s1">1 정체</a></li><li><a href="#s2">2 통일 원리</a></li><li><a href="#s3">3 Figure 1</a></li><li><a href="#s4">4 증거 지도</a></li><li><a href="#s5">5 양방향 재형성</a></li><li><a href="#s6">6 신호 분류</a></li><li><a href="#s7">7 치료와 독성</a></li><li><a href="#s8">8 남은 질문</a></li><li><a href="#s9">9 비판적 평가</a></li><li><a href="#s10">10 렌즈 3 적합성</a></li><li><a href="#refs">참고문헌</a></li>
+</ul></nav>
+</div>
+
+<section id="s1"><div class="wrap">
+<p class="term"><span class="sn">1</span><span>🧭</span><b>문헌의 정체</b></p>
+<h2>이 글은 실험도, 체계적 리뷰도 아닙니다</h2>
+<p>Monje M, Borniger JC, D’Silva NJ, 외. “Roadmap for the Emerging Field of Cancer Neuroscience.” <i>Cell</i> 2020년 4월 16일;181(2):219–222. DOI <a class="url" href="https://doi.org/10.1016/j.cell.2020.03.034">https://doi.org/10.1016/j.cell.2020.03.034</a> · PMC <a class="url" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7286095/">https://pmc.ncbi.nlm.nih.gov/articles/PMC7286095/</a> · PMID 32302564.</p>
+<table>
+<thead><tr><th>항목</th><th>내용</th></tr></thead>
+<tbody>
+<tr><td data-l="형식">Commentary (4쪽, 참고문헌 17편). 새 데이터, 방법(Methods), 문헌 검색 전략이 없습니다.</td><td data-l="의미">근거의 강도는 인용된 원논문 각각의 강도를 넘을 수 없습니다. 이 글 자체는 “분야 선언 + 질문 목록”으로 읽어야 합니다.</td></tr>
+<tr><td data-l="기원">2019년 12월 10–13일 Banbury 회의 “Nervous System and Cancer”의 산물. 감사의 글에서 2015년 NCI “Nerves in Cancer” 회의를 토대로 인정합니다.</td><td data-l="의미">특정 연구자 집단의 합의·의제 설정 문서입니다. 분야 전체의 중립적 총괄이 아닙니다.</td></tr>
+<tr><td data-l="목적">새 분야의 범위 정의, 떠오르는 원리 제시, 시급한 미해결 질문 지목, 다학제 협력 촉구.</td><td data-l="의미">치료 권고나 임상 지침이 아닙니다.</td></tr>
+</tbody></table>
+</div></section>
+
+<section class="alt" id="s2"><div class="wrap">
+<p class="term"><span class="sn">2</span><span>🔑</span><b>통일 원리</b></p>
+<h2>“정상 대응 세포에 하는 일을, 암세포에도 한다”</h2>
+<p>글의 유일한 통일 원리(unifying principle)는 이렇습니다. 신경-암 상호작용의 기능적 효과는 대개 <b>그 암의 정상 대응 세포에 대한 신경계의 영향으로 예측</b>할 수 있다는 것입니다. 예시는 교종입니다. 정상 뇌에서 글루탐산성 신경 활동이 교세포 전구세포의 증식을 촉진하듯(Gibson 2014), 같은 신경 활동이 악성 교종의 성장을 실험 모델에서 촉진합니다(Venkatesh 2015, 2019).</p>
+<figure>
+<svg viewBox="0 0 820 300" role="img" aria-label="신경 신호가 정상 세포와 암세포에 같은 방향으로 작용하고, 암이 다시 신경을 끌어들이는 흐름 그림">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--p)"/></marker></defs>
+<g font-family="Noto Sans KR,sans-serif" font-size="16" font-weight="700">
+<circle cx="90" cy="70" r="22" style="fill:none;stroke:var(--ink);stroke-width:4"/>
+<path d="M90 92 V160 M90 115 L55 145 M90 115 L125 145 M90 160 L62 225 M90 160 L118 225" style="stroke:var(--ink);stroke-width:4;fill:none;stroke-linecap:round"/>
+<text x="90" y="262" text-anchor="middle" style="fill:var(--mute)">사람</text>
+<path d="M150 110 C230 60 300 60 370 95" style="stroke:var(--p);stroke-width:4;fill:none" marker-end="url(#ar)"/>
+<text x="258" y="52" text-anchor="middle" style="fill:var(--p)">신경 신호 ⚡</text>
+<circle cx="450" cy="105" r="52" style="fill:var(--panel);stroke:var(--p);stroke-width:3"/>
+<text x="450" y="98" text-anchor="middle" style="fill:var(--ink)">정상 대응</text>
+<text x="450" y="122" text-anchor="middle" style="fill:var(--ink)">세포</text>
+<path d="M510 105 H585" style="stroke:var(--p);stroke-width:4" marker-end="url(#ar)"/>
+<text x="548" y="88" text-anchor="middle" style="fill:var(--mute)">같은 방향?</text>
+<circle cx="680" cy="105" r="58" style="fill:var(--panel);stroke:var(--hot);stroke-width:3"/>
+<text x="680" y="98" text-anchor="middle" style="fill:var(--ink)">암세포</text>
+<text x="680" y="122" text-anchor="middle" style="fill:var(--hot)">증식 ↑</text>
+<path d="M680 168 C680 240 300 255 165 165" style="stroke:var(--hot);stroke-width:3;fill:none;stroke-dasharray:7 6" marker-end="url(#ar)"/>
+<text x="430" y="282" text-anchor="middle" style="fill:var(--hot)">암 → NGF 등 분비 → 신경 끌어들이기 (되먹임)</text>
+</g></svg>
+<figcaption>이해를 돕는 그림이며 실제 해부 구조는 아닙니다. 위쪽 실선은 통일 원리(신경→정상 세포와 암세포에 같은 방향), 아래쪽 점선은 암이 신경을 재형성하는 역방향입니다.</figcaption>
+</figure>
+<div class="key"><p>이 원리는 예측 도구이지 법칙이 아닙니다. 같은 콜린성 신호가 위암에서는 성장을 촉진하고 췌장암에서는 억제한다는 글 내부의 반례(4절)가, “장기 맥락”이 원리보다 앞설 수 있음을 보여 줍니다.</p></div>
+</div></section>
+
+<section id="s3"><div class="wrap">
+<p class="term"><span class="sn">3</span><span>🖼️</span><b>Figure 1 분해</b></p>
+<h2>네 개의 패널이 분야의 지도입니다</h2>
+<table>
+<thead><tr><th>패널</th><th>무엇을 보여 주나</th><th>확정 / 미확정</th></tr></thead>
+<tbody>
+<tr><td data-l="패널"><b>A. 시냅스</b></td><td data-l="내용">신경세포-뇌종양(교종) 사이의 진짜 시냅스. 신경전달물질과 막전압 변화로 성장 조절.</td><td data-l="상태">중추신경계에서는 실험으로 확인. 말초신경 축삭과 중추 밖 암세포 사이 시냅스는 <b>탐색 과제</b>로 명시.</td></tr>
+<tr><td data-l="패널"><b>B. 측분비(paracrine)</b></td><td data-l="내용">신경 말단에서 나온 신경전달물질·성장인자가 암세포에 직접, 또는 미세환경의 다른 세포를 거쳐 작용. 암 유래 인자가 신경 활동을 되키움.</td><td data-l="상태">여러 장기 실험 모델에서 보고. 직접/간접 비중은 종양마다 미정.</td></tr>
+<tr><td data-l="패널"><b>C. 전신</b></td><td data-l="내용">암 유래 순환 인자 → 수면 등 신경 기능 변화. 역으로 호르몬·전구세포·면역 기능 변화를 통한 신경→암 영향.</td><td data-l="상태">방향성은 제시됐으나 인자별 인과 사슬은 대부분 미완성.</td></tr>
+<tr><td data-l="패널"><b>D. 치료 독성</b></td><td data-l="내용">암 치료가 말초신경병증부터 인지 저하까지 신경 독성을 일으킴.</td><td data-l="상태">독성의 기전, 그리고 그 독성이 치료 효능에 기여하는지는 <b>열린 질문</b>.</td></tr>
+</tbody></table>
+</div></section>
+
+<section class="alt" id="s4"><div class="wrap">
+<p class="term"><span class="sn">4</span><span>🗺️</span><b>인용 증거 지도</b></p>
+<h2>17편 중 핵심 근거는 이 일곱 편입니다</h2>
+<table>
+<thead><tr><th>인용</th><th>주장</th><th>DOI (전문 표시)</th></tr></thead>
+<tbody>
+<tr><td data-l="인용">Venkatesh 2015, <i>Cell</i></td><td data-l="주장">신경 활동이 뉴롤리긴-3 분비를 통해 교종 성장을 촉진 (측분비 경로).</td><td data-l="DOI"><a class="url" href="https://doi.org/10.1016/j.cell.2015.04.012">https://doi.org/10.1016/j.cell.2015.04.012</a></td></tr>
+<tr><td data-l="인용">Venkataramani 2019, <i>Nature</i></td><td data-l="주장">글루탐산성 시냅스 입력이 교종 세포로 들어가 뇌종양 진행을 구동.</td><td data-l="DOI"><a class="url" href="https://doi.org/10.1038/s41586-019-1564-x">https://doi.org/10.1038/s41586-019-1564-x</a></td></tr>
+<tr><td data-l="인용">Venkatesh 2019, <i>Nature</i></td><td data-l="주장">교종이 신경 회로에 전기·시냅스적으로 통합. 간극연접으로 연결된 신경-교종 네트워크를 전류가 전파하고, 탈분극이 성장을 촉진.</td><td data-l="DOI"><a class="url" href="https://doi.org/10.1038/s41586-019-1563-y">https://doi.org/10.1038/s41586-019-1563-y</a></td></tr>
+<tr><td data-l="인용">Zeng 2019, <i>Nature</i></td><td data-l="주장">뇌로 전이한 유방암 세포가 시냅스 근처로 돌기를 뻗어 NMDAR 신호를 받아 성장. 흥분성 전달의 암 촉진 효과가 전이암으로 확장.</td><td data-l="DOI"><a class="url" href="https://doi.org/10.1038/s41586-019-1576-6">https://doi.org/10.1038/s41586-019-1576-6</a></td></tr>
+<tr><td data-l="인용">Magnon 2013, <i>Science</i></td><td data-l="주장">자율신경 발달이 전립선암 진행에 기여. 말초 자율신경-암 축의 대표 사례.</td><td data-l="DOI"><a class="url" href="https://doi.org/10.1126/science.1236361">https://doi.org/10.1126/science.1236361</a></td></tr>
+<tr><td data-l="인용">Hayakawa 2017, <i>Cancer Cell</i></td><td data-l="주장">신경성장인자(NGF)가 비정상 콜린성 신호를 통해 위암 발생을 <b>촉진</b>.</td><td data-l="DOI"><a class="url" href="https://doi.org/10.1016/j.ccell.2016.11.005">https://doi.org/10.1016/j.ccell.2016.11.005</a></td></tr>
+<tr><td data-l="인용">Renz 2018, <i>Cancer Discovery</i></td><td data-l="주장">무스카린 수용체 경유 콜린성 신호가 췌장암 발생과 암 줄기세포성을 직접·간접으로 <b>억제</b>. Hayakawa와 정반대 방향.</td><td data-l="DOI"><a class="url" href="https://doi.org/10.1158/2159-8290.CD-18-0046">https://doi.org/10.1158/2159-8290.CD-18-0046</a><br><b>※ Expression of concern(우려 표명) 상태</b> — 편집자 노트 DOI <a class="url" href="https://doi.org/10.1158/2159-8290.CD-26-1218">https://doi.org/10.1158/2159-8290.CD-26-1218</a>. 철회는 아니나, 이 인용에 기대는 결론은 할인해서 읽어야 합니다.</td></tr>
+</tbody></table>
+<p>Hayakawa(위, 촉진)와 Renz(췌장, 억제)의 대비가 이 글에서 가장 중요한 경고입니다. “콜린성 신호 = 좋다/나쁘다” 같은 일반화는 성립하지 않고, <b>신경 종류 × 장기 × 종양 단계</b>의 맥락이 방향을 정합니다. 글도 이를 “context-specific”으로 명시합니다.</p>
+</div></section>
+
+<section id="s5"><div class="wrap">
+<p class="term"><span class="sn">5</span><span>↔️</span><b>양방향 재형성</b></p>
+<h2>암도 신경을 다시 만듭니다</h2>
+<ul>
+<li><b>축삭생성(axonogenesis):</b> 중추 밖 암이 신경 축삭을 종양 미세환경으로 끌어들입니다. 신경 밀도는 여러 종양에서 공격성과 강하게 상관합니다. 암세포의 신경성장인자(NGF 등 뉴로트로핀) 분비가 이를 밀고, 아드레날린성·콜린성 신호 증가가 다시 NGF를 부르는 <b>양성 되먹임(feed-forward)</b>이 보고됐습니다(Hayakawa 2017).</li>
+<li><b>신경주위 침범(perineural invasion):</b> 암이 신경 섬유를 침범해 말초신경을 재형성하고 만성 통증 증후군을 만듭니다.</li>
+<li><b>중추 회로 재형성:</b> 교종 분비 신호가 비정상 시냅스생성과 신경 흥분성 증가, 발작을 유발하고, 그 늘어난 신경 활동이 다시 교종 성장을 미는 고리가 됩니다(Yu 2020 인용).</li>
+<li><b>전신 효과:</b> 중추 밖 암이 멀리서 뇌 기능(예: 수면)을 흔들 수 있습니다(Borniger 2018 인용). 순환하는 신경 전구세포에서 종양 내 신경생성이 일어난다는 보고도 인용됩니다(Mauffrey 2019).</li>
+</ul>
+<p>즉 이 분야의 그림은 “신경 → 암” 일방향이 아니라, <b>서로를 키우는 고리</b>입니다. 개입 지점은 고리의 어느 마디든 될 수 있지만, 어느 마디를 끊어야 사람에서 이득이 되는지는 이 글이 답하지 않습니다.</p>
+</div></section>
+
+<section class="alt" id="s6"><div class="wrap">
+<p class="term"><span class="sn">6</span><span>⚡</span><b>직접 vs 미세환경 경유 · 신호 분류</b></p>
+<h2>신호는 암세포에 직접 닿기도, 이웃을 거쳐 닿기도 합니다</h2>
+<p>글은 신경-암 소통을 두 층으로 나눕니다. (1) 신경이 암세포에 <b>직접</b> 작용하는 경우, (2) 면역세포·내피세포 등 미세환경의 다른 세포를 <b>경유</b>하는 경우입니다. 경유 사례로 아드레날린성 신경의 내피세포 대사 조절을 통한 혈관신생(Zahalka 2017)과, 신경의 면역 기능 조절(Borovikova 2000)이 인용됩니다. 국소 미세환경뿐 아니라 순환 카테콜아민 같은 전신 신호도 포함됩니다.</p>
+<h3>신호 분류표 (이 글의 범위 안)</h3>
+<table>
+<thead><tr><th>신호 유형</th><th>매개체</th><th>글에서의 위치</th></tr></thead>
+<tbody>
+<tr><td data-l="유형">전기·시냅스</td><td data-l="매개체">글루탐산, 막전압 탈분극, 간극연접 전류</td><td data-l="위치">교종·뇌전이에서 확인. 말초 존재 여부 미지.</td></tr>
+<tr><td data-l="유형">신경전달물질 측분비</td><td data-l="매개체">아세틸콜린(무스카린), 아드레날린성 신호, 카테콜아민</td><td data-l="위치">말초암의 주 경로. 방향은 장기 맥락 의존.</td></tr>
+<tr><td data-l="유형">성장인자</td><td data-l="매개체">뉴롤리긴-3, NGF 등 뉴로트로핀</td><td data-l="위치">활동 의존 분비 + 축삭생성 되먹임.</td></tr>
+<tr><td data-l="유형">전신 순환</td><td data-l="매개체">호르몬, 순환 전구세포, 면역 기능 변화</td><td data-l="위치">Figure 1C. 인과 사슬 미완성.</td></tr>
+<tr><td data-l="유형">물질 수송 (3b)</td><td data-l="매개체">단백질·소포·약물 등이 신경을 타고 이동</td><td data-l="위치"><b>이 글에 없음.</b> 10절 참조.</td></tr>
+</tbody></table>
+</div></section>
+
+<section id="s7"><div class="wrap">
+<p class="term"><span class="sn">7</span><span>💊</span><b>치료 독성과 임상 번역</b></p>
+<h2>“신경을 해치는 것이 치료의 일부인가”는 열린 질문입니다</h2>
+<p>방사선·화학요법은 인지 저하(“chemobrain”)와 말초신경병증(감각 소실, 근력 약화, 통증)을 남깁니다. 표적치료·면역치료의 장기 신경 효과는 이제야 드러나는 중이라고 글은 말합니다. 핵심 미해결 질문은 두 가지입니다. (1) 치료 유발 신경 독성의 세포·분자 기전은 무엇인가. (2) <b>그 신경 독성이 항종양 효능 자체에 기여하는가</b> — 즉 신경을 끊는 부작용이 실은 치료 효과의 일부일 수 있는가. 답은 “아직 모른다”입니다.</p>
+<p>임상에 대해서는 마지막 문단에서 “신경 기전을 표적하는 초기 임상시험이 이미 진행 중”이라고만 언급합니다. 시험 이름, 대상, 결과는 없습니다. <b>이 문장은 효능 주장이 아니며, 그렇게 읽으면 안 됩니다.</b></p>
+</div></section>
+
+<section class="alt" id="s8"><div class="wrap">
+<p class="term"><span class="sn">8</span><span>❓</span><b>시급한 질문과 도구</b></p>
+<h2>로드맵이 요구하는 것: 지도, 단일세포, 회로 도구</h2>
+<ul>
+<li><b>회로 지도:</b> 중추신경계에서 해 온 회로 매핑을 뇌신경·말초신경·장신경계로 확장할 것. 이들의 해부는 “잘 특성화되지 않았다”고 명시합니다.</li>
+<li><b>단일세포 분석</b> + 계보 분석 도구 + 다능성 줄기세포 모델로, 수많은 신경 종류를 특정 암 표현형과 연결할 것.</li>
+<li><b>신경과학 도구 이식:</b> 전기생리학부터 광유전학까지, 현대 신경과학의 도구를 암 병태생리에 적용할 것.</li>
+<li><b>종양별·단계별 추적:</b> 암과 신경 재형성이 함께 진화하므로, 종양 종류와 진행 과정마다 따로 볼 것.</li>
+<li><b>다학제:</b> 신경과학·발생생물학·면역학·암생물학의 협업. 직접 상호작용만이 아니라 기질·면역·전신 환경까지 포함.</li>
+</ul>
+</div></section>
+
+<section id="s9"><div class="wrap">
+<p class="term"><span class="sn">9</span><span>🔍</span><b>비판적 평가</b></p>
+<h2>선언문으로서의 강점과 한계</h2>
+<p><span class="ai-label">AI 뮤즈 판단</span>아래 평가는 원문이 아니라 이 분석의 판단입니다.</p>
+<ul>
+<li><b>방법 없음:</b> 검색 전략·선정 기준이 없어 선택 편향을 평가할 수 없습니다. 17편은 분야의 전수가 아니라 저자들이 고른 대표작입니다.</li>
+<li><b>교종·중추 편중:</b> 가장 단단한 기전(시냅스·전기 통합)은 뇌종양에 몰려 있습니다. 말초암 쪽은 측분비 신호 수준이며, 말초 시냅스·전기 결합의 존재 자체가 미지라고 글도 인정합니다.</li>
+<li><b>말초 교세포 공백:</b> 중추 밖 신경-암 상호작용에서 다양한 말초 교세포의 역할은 “대부분 탐구되지 않았다”고 명시됩니다.</li>
+<li><b>사람 근거 미등급:</b> 인용 근거의 대부분은 실험 모델입니다. 사람 데이터의 양과 질을 등급화하지 않아, 독자가 임상 근접도를 과대평가하기 쉽습니다.</li>
+<li><b>이해상충:</b> 저자 다수(M.M., P.S.F., T.C.W., H.H., E.K.S., D.A.T.)가 Cygnal Therapeutics의 과학자문위원회 소속이고, J.B.H.는 그 회사 직원이며, F.W.는 Divide &amp; Conquer 공동창업자입니다. 분야 선언과 사업 이해가 겹치는 구조이므로, 낙관적 전망 문장은 할인해서 읽는 것이 타당합니다.</li>
+<li><b>인용의 사후 상태:</b> 핵심 대비 사례 중 하나인 Renz 2018은 현재 Expression of concern 상태입니다(4절). 2020년 시점의 글 잘못은 아니지만, 오늘 읽는 독자는 반영해야 합니다.</li>
+</ul>
+</div></section>
+
+<section class="alt" id="s10"><div class="wrap">
+<p class="term"><span class="sn">10</span><span>🟣</span><b>렌즈 3 적합성</b></p>
+<h2>이 글은 3a(신호)의 헌장이고, 3b(물질 수송)는 비어 있습니다</h2>
+<p><span class="q-label">꿈많은사람2 질문</span>용도변경 약의 작용을 렌즈 1(약의 도달·직접 작용)과 렌즈 2(미생물 이웃)만이 아니라, 신경 신호와 물질 이동이라는 세 번째 렌즈로도 볼 수 있지 않은가?</p>
+<table>
+<thead><tr><th>렌즈 3 구성</th><th>Monje 2020에서의 상태</th></tr></thead>
+<tbody>
+<tr><td data-l="구성"><b>3a 신호</b> — 신경 신호가 종양 성장을 돕거나 막음</td><td data-l="상태"><b>이 글이 정식화한 것.</b> 시냅스·측분비·전신 신호의 분류와 통일 원리가 여기 해당합니다.</td></tr>
+<tr><td data-l="구성"><b>3b 물질 수송</b> — 단백질·소포·약물이 신경을 타고 이동</td><td data-l="상태"><b>부재.</b> “미주신경(vagus)”은 본문이 아니라 Borovikova 2000 참고문헌 제목(“Vagus nerve stimulation attenuates the systemic inflammatory response to endotoxin”)에만 등장합니다. 미생물(microbiome)은 언급 자체가 없습니다.</td></tr>
+<tr><td data-l="구성">간접 경로 가설 — 용도변경 약 → 미생물 변화 → 신경 신호 → 종양</td><td data-l="상태">이 글의 근거로는 <b>빈칸이자 질문</b>입니다. 글의 신호 분류에 미생물 마디가 없으므로, 이 경로는 Monje 2020이 지지하는 것이 아니라 독자가 새로 세워야 하는 가설입니다.</td></tr>
+<tr><td data-l="구성">베타차단제와 ReDO 목록의 겹침</td><td data-l="상태"><span class="ai-label">AI 뮤즈 판단</span>아드레날린성 신호가 이 글의 신호 분류에 들어 있고 베타차단제가 용도변경 약 목록에도 있다는 겹침은, <b>가설을 세울 자리</b>일 뿐 효능 근거가 아닙니다. 이 글은 베타차단제를 언급하지 않습니다.</td></tr>
+</tbody></table>
+<div class="key"><p>정리하면, 렌즈 3는 결국 cancer neuroscience와 같은 지도를 보고 있습니다. 다만 Monje 2020이 그려 준 지도는 신호(3a)의 지도이고, 물질이 신경을 타고 오가는 길(3b)과 미생물이 끼어드는 길은 이 지도 밖에 있습니다. 그 바깥이 우리 질문의 자리입니다.</p></div>
+</div></section>
+
+<section id="refs"><div class="wrap">
+<p class="term"><span class="sn">§</span><span>📚</span><b>참고문헌</b></p>
+<h2>원문과 핵심 인용</h2>
+<ol class="refs">
+<li>Monje M, Borniger JC, D’Silva NJ, 외. Roadmap for the Emerging Field of Cancer Neuroscience. <i>Cell</i> 2020;181(2):219–222. <a class="url" href="https://doi.org/10.1016/j.cell.2020.03.034">https://doi.org/10.1016/j.cell.2020.03.034</a> · 전문 <a class="url" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7286095/">https://pmc.ncbi.nlm.nih.gov/articles/PMC7286095/</a> · PMID 32302564</li>
+<li>Venkatesh HS 외. Neuronal Activity Promotes Glioma Growth through Neuroligin-3 Secretion. <i>Cell</i> 2015;161:803–816. <a class="url" href="https://doi.org/10.1016/j.cell.2015.04.012">https://doi.org/10.1016/j.cell.2015.04.012</a></li>
+<li>Venkataramani V 외. Glutamatergic synaptic input to glioma cells drives brain tumour progression. <i>Nature</i> 2019;573:532–538. <a class="url" href="https://doi.org/10.1038/s41586-019-1564-x">https://doi.org/10.1038/s41586-019-1564-x</a></li>
+<li>Venkatesh HS 외. Electrical and synaptic integration of glioma into neural circuits. <i>Nature</i> 2019;573:539–545. <a class="url" href="https://doi.org/10.1038/s41586-019-1563-y">https://doi.org/10.1038/s41586-019-1563-y</a></li>
+<li>Zeng Q 외. Synaptic proximity enables NMDAR signalling to promote brain metastasis. <i>Nature</i> 2019;573:526–531. <a class="url" href="https://doi.org/10.1038/s41586-019-1576-6">https://doi.org/10.1038/s41586-019-1576-6</a></li>
+<li>Magnon C 외. Autonomic nerve development contributes to prostate cancer progression. <i>Science</i> 2013;341:1236361. <a class="url" href="https://doi.org/10.1126/science.1236361">https://doi.org/10.1126/science.1236361</a></li>
+<li>Hayakawa Y 외. Nerve Growth Factor Promotes Gastric Tumorigenesis through Aberrant Cholinergic Signaling. <i>Cancer Cell</i> 2017;31:21–34. <a class="url" href="https://doi.org/10.1016/j.ccell.2016.11.005">https://doi.org/10.1016/j.ccell.2016.11.005</a></li>
+<li>Renz BW 외. Cholinergic Signaling via Muscarinic Receptors Directly and Indirectly Suppresses Pancreatic Tumorigenesis and Cancer Stemness. <i>Cancer Discovery</i> 2018;8:1458–1473. <a class="url" href="https://doi.org/10.1158/2159-8290.CD-18-0046">https://doi.org/10.1158/2159-8290.CD-18-0046</a> ※ Expression of concern — 편집자 노트 <a class="url" href="https://doi.org/10.1158/2159-8290.CD-26-1218">https://doi.org/10.1158/2159-8290.CD-26-1218</a></li>
+<li>Borovikova LV 외. Vagus nerve stimulation attenuates the systemic inflammatory response to endotoxin. <i>Nature</i> 2000;405:458–462. (Monje 2020에서 “vagus”가 등장하는 유일한 자리 — 참고문헌 제목)</li>
+</ol>
+<p class="small">원문의 전체 참고문헌 17편은 PMC 전문에서 확인할 수 있습니다. 이 문서는 치료 권고나 복용법 제안이 아닙니다. 기록은 있는 그대로, 판단은 독자가 합니다.</p>
+</div></section>
+
+<footer class="band"><div class="wrap">
+<p><b>꿈많은사람2 · 전문가용 · 렌즈 3 보라 테마</b></p>
+<p class="small">커뮤니티용 분석: <a class="url" href="https://davidkangkr.github.io/nerve-cancer-briefings/2026-12-30_monje_cancer-neuroscience-roadmap_community.html">https://davidkangkr.github.io/nerve-cancer-briefings/2026-12-30_monje_cancer-neuroscience-roadmap_community.html</a></p>
+<p class="small">세 렌즈의 색 정의 — 문서 색만 봐도 어느 렌즈의 글인지 알 수 있게 고정합니다.</p>
+<div class="lens-grid">
+<div class="lens"><b><span class="dot" style="background:#c96a45"></span>렌즈 1 · 녹슨색(rust)</b>약 자체의 PK/PD — 도달과 직접 작용.<br><a class="url" href="https://davidkangkr.github.io/Repurposing-Drugs-in-Oncology/">https://davidkangkr.github.io/Repurposing-Drugs-in-Oncology/</a></div>
+<div class="lens"><b><span class="dot" style="background:#57b47e"></span>렌즈 2 · 녹색(green)</b>미생물–암–미세환경 관계.<br><a class="url" href="https://davidkangkr.github.io/microbiome-cancer-briefings/">https://davidkangkr.github.io/microbiome-cancer-briefings/</a></div>
+<div class="lens"><b><span class="dot" style="background:#b79cff"></span>렌즈 3 · 보라(purple)</b>신경 신호(3a)와 물질 수송(3b). 이 문서의 테마: --band #341a6b, --p #6d4fc2, 다크 #241047 / #b79cff.<br><a class="url" href="https://davidkangkr.github.io/Repurposing-Drugs-in-Oncology/2026-12-29_vagus-lens3_expert.html">https://davidkangkr.github.io/Repurposing-Drugs-in-Oncology/2026-12-29_vagus-lens3_expert.html</a></div>
+</div>
+<p class="small">Monje 2020은 3a 신호의 로드맵입니다. 3b 물질 수송과 미생물 경유 경로는 이 글 밖에 있는 질문으로 남습니다.</p>
+</div></footer>
+</body>
+</html>

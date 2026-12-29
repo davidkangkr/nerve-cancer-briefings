@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>종양이 신경을 부른다 — Monje 2020 Cancer Neuroscience 로드맵</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Red+Hat+Display:wght@800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fcfbff,#150a2e);--ink:light-dark(#21153d,#efeaff);--mute:light-dark(#5d5478,#bdb0dd);
+--band:light-dark(#341a6b,#241047);--panel:light-dark(#f2edfc,#221447);--panel2:light-dark(#ffffff,#1c103e);
+--line:light-dark(#ddd2f2,#3d2a6e);--p:light-dark(#6d4fc2,#b79cff);--pdeep:light-dark(#4c2f96,#cdb8ff);
+--hot:light-dark(#c2183f,#ff7a9c);--rust:light-dark(#b45309,#f0a35e);--green:light-dark(#15803d,#5fd68a);
+--amberbg:light-dark(#fff7e0,#3a2c10)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",system-ui,sans-serif;font-size:16.5px;line-height:1.7;word-break:keep-all;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+.wrap{max-width:860px;margin-inline:auto;padding-inline:20px}
+a{color:var(--pdeep);overflow-wrap:anywhere;word-break:break-all}
+p{max-width:44em}
+header.band{background:var(--band);color:#fff;padding:44px 0 36px}
+.kicker{font-size:.82rem;font-weight:700;letter-spacing:.14em;color:#cdb8ff;margin:0 0 10px}
+h1{font-size:clamp(1.9rem,6vw,2.9rem);line-height:1.22;margin:0 0 14px;font-weight:900;max-width:16em}
+.lead{font-size:1.12rem;line-height:1.65;color:#e6dcff;max-width:38em;margin:0 0 18px}
+.meta{font-size:.9rem;color:#c9b8f2;margin:0}
+.meta a{color:#fff}
+.flowchips{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:20px 0 4px;font-size:.9rem;font-weight:700}
+.chip{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 13px}
+.arrow{color:#b79cff}
+section{padding:34px 0 8px}
+.term{display:flex;align-items:center;gap:10px;font-size:.85rem;font-weight:700;letter-spacing:.1em;color:var(--p);margin:0 0 6px}
+.sn{font-family:"Red Hat Display",sans-serif;background:var(--p);color:light-dark(#fff,#241047);width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.95rem;flex:none}
+h2{font-size:clamp(1.35rem,4.5vw,1.8rem);line-height:1.35;margin:0 0 14px;font-weight:900}
+h3{font-size:1.05rem;margin:0 0 6px}
+.sum30{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin:26px auto 0}
+.sum30 h2{font-size:1.2rem;margin-bottom:8px}
+.sum30 p{margin:0}
+.key{border-left:4px solid var(--p);background:var(--panel);padding:14px 18px;border-radius:0 12px 12px 0;margin:18px 0}
+.key p{margin:0}
+.lenses{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.lens{background:var(--panel2);border:1px solid var(--line);border-top:5px solid var(--line);border-radius:14px;padding:16px}
+.lens.l1{border-top-color:var(--rust)}.lens.l2{border-top-color:var(--green)}.lens.l3{border-top-color:var(--p);background:var(--panel)}
+.lens .tag{font-size:.78rem;font-weight:900;letter-spacing:.08em}
+.l1 .tag{color:var(--rust)}.l2 .tag{color:var(--green)}.l3 .tag{color:var(--p)}
+.lens p{font-size:.94rem;margin:6px 0 0;color:var(--mute)}
+figure{margin:20px 0;background:var(--panel2);border:1px solid var(--line);border-radius:16px;padding:18px 14px 10px}
+figcaption{font-size:.86rem;color:var(--mute);text-align:center;padding:8px 8px 6px}
+svg{width:100%;height:auto;display:block}
+.plain{background:var(--amberbg);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:18px 0}
+.plain .lbl{font-weight:900;font-size:.85rem;letter-spacing:.06em;margin:0 0 8px}
+.plain p{margin:0 0 8px}.plain p:last-child{margin-bottom:0}
+.scenes{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.scene{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:left;font:inherit;color:inherit;cursor:pointer;min-height:44px;width:100%}
+.scene[aria-pressed="true"]{border-color:var(--p);outline:2px solid var(--p);background:var(--panel)}
+.scene .ab{font-family:"Red Hat Display",sans-serif;font-size:1.5rem;font-weight:800;color:var(--p)}
+.scene p{font-size:.93rem;color:var(--mute);margin:4px 0 0}
+#sceneDetail{background:var(--panel);border-radius:14px;padding:18px 20px;margin:0 0 8px}
+#sceneDetail p{margin:0}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.vscard{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--panel2)}
+.vscard.up{border-top:5px solid var(--hot)}.vscard.down{border-top:5px solid var(--green)}
+.vscard .dir{font-size:1.6rem;font-weight:900;line-height:1.2}
+.up .dir{color:var(--hot)}.down .dir{color:var(--green)}
+.vscard p{font-size:.94rem}
+.doi{font-size:.82rem;line-height:1.55}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--pdeep);font-size:.86rem;letter-spacing:.04em}
+td:first-child{font-weight:700;white-space:nowrap}
+.ab2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.abcard{border-radius:14px;padding:18px;border:1px solid var(--line);background:var(--panel2)}
+.abcard.a{border-top:5px solid var(--p)}.abcard.b{border-top:5px dashed var(--mute)}
+.abcard p{font-size:.94rem}
+.ai{border:1.5px solid var(--hot);border-radius:16px;padding:20px 22px;margin:18px 0;background:var(--panel2)}
+.ai .lbl{display:inline-block;background:var(--hot);color:light-dark(#fff,#2b0714);font-weight:900;font-size:.85rem;border-radius:6px;padding:3px 10px;margin-bottom:10px}
+.ai p{margin:0 0 10px}.ai p:last-child{margin-bottom:0}
+.route{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0;font-weight:700;font-size:.92rem}
+.route .chip{background:var(--panel);border-color:var(--line);color:var(--ink)}
+.route .q{border-style:dashed;color:var(--mute)}
+.know{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.know>div{background:var(--panel);border-radius:14px;padding:18px}
+.know ul{margin:8px 0 0;padding-left:1.15em}.know li{margin-bottom:6px;font-size:.95rem}
+details{border:1px solid var(--line);border-radius:12px;padding:6px 18px;margin:10px 0;background:var(--panel2)}
+summary{cursor:pointer;font-weight:700;padding:10px 0;min-height:44px}
+details p,details li{font-size:.95rem}
+.src{background:var(--panel);border-radius:16px;padding:20px 22px;margin:16px 0 30px}
+.src li{margin-bottom:12px;font-size:.93rem}
+.src ul{margin:0;padding-left:1.15em}
+footer.band{background:var(--band);color:#e6dcff;padding:36px 0 44px;margin-top:40px}
+footer h2{color:#fff;font-size:1.25rem}
+footer a{color:#fff}
+.footlenses{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.footlenses>div{background:rgba(255,255,255,.09);border-radius:12px;padding:14px;font-size:.88rem}
+.footlenses b{display:block;margin-bottom:4px}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+@media(max-width:640px){
+ .lenses,.scenes,.vs,.ab2,.know,.footlenses{grid-template-columns:1fr}
+ td:first-child{white-space:normal}
+ table,thead,tbody,tr,th,td{display:block}
+ thead{display:none}
+ tr{border-bottom:2px solid var(--line);padding:10px 0}
+ td{border-bottom:none;padding:4px 2px}
+ td::before{content:attr(data-l);display:block;font-size:.78rem;font-weight:700;color:var(--p);letter-spacing:.05em}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="band">
+ <div class="wrap">
+  <p class="kicker">렌즈 3 · 신경 — 커뮤니티용</p>
+  <h1>종양이 신경을 부른다</h1>
+  <p class="lead">암과 신경이 서로 신호를 주고받는다는 새 분야, <b>Cancer Neuroscience(암 신경과학)</b>의 이름을 처음 내건 로드맵 논문 Monje 2020을 쉽게 읽습니다.</p>
+  <p class="meta">글 · 꿈많은사람2 &nbsp;|&nbsp; 원문 Monje et al., <i>Cell</i> 2020 Apr 16;181(2):219–222<br>
+  DOI <a href="https://doi.org/10.1016/j.cell.2020.03.034">https://doi.org/10.1016/j.cell.2020.03.034</a></p>
+  <div class="flowchips" aria-label="글의 흐름">
+    <span class="chip">왜 봤나</span><span class="arrow">→</span>
+    <span class="chip">종양이 부른다</span><span class="arrow">→</span>
+    <span class="chip">신경이 답한다</span><span class="arrow">→</span>
+    <span class="chip">방향은 반대일 수도</span><span class="arrow">→</span>
+    <span class="chip">판단은 독자가</span>
+  </div>
+ </div>
+</header>
+
+<main class="wrap">
+
+ <div class="sum30">
+  <h2>30초 요약</h2>
+  <p>종양은 신경성장인자(NGF) 같은 “여기로 와” 신호를 내보내고, 신경은 그 신호를 따라 종양 안으로 자라 들어옵니다. 들어온 신경이 내는 신경전달물질 신호는 종양을 <b>키울 수도, 억누를 수도</b> 있습니다. 이 글은 새 실험이 아니라, 그 증거들을 모아 분야의 지도(로드맵)를 그린 4페이지 Commentary입니다.</p>
+ </div>
+
+ <section>
+  <p class="term"><span class="sn">1</span> 왜 이 논문을 봤나</p>
+  <h2>용도변경 약을 세 가지 눈으로 보기</h2>
+  <p>꿈많은사람2는 용도변경된 약들이 종양에 닿는 길을 세 가지 렌즈로 나눠 보고 있습니다. 이 문서는 그중 세 번째, 신경의 눈입니다.</p>
+  <div class="lenses">
+   <div class="lens l1"><span class="tag">렌즈 1 · 녹슨색</span><h3>약 자체</h3><p>약이 몸에 들어가 종양세포를 직접 치는가. 약동학·약력학(PK/PD)의 눈.</p></div>
+   <div class="lens l2"><span class="tag">렌즈 2 · 녹색</span><h3>미생물 이웃</h3><p>종양을 돕는 이웃인 장내 미생물과 그 대사산물을 끊는가.</p></div>
+   <div class="lens l3"><span class="tag">렌즈 3 · 보라색</span><h3>신경</h3><p>신경 신호가 종양에 닿는 길을 바꾸는가. 이 글이 보는 눈.</p></div>
+  </div>
+  <p>출발점은 미주신경이었습니다. 동물의 미주신경을 끊었더니 종양이 달라졌다는 실험들을 따라가다 보니, 그 질문 전체를 다루는 분야에 이미 이름이 있었습니다. 바로 <b>Cancer Neuroscience</b>이고, 그 이름을 제시한 대표 문서가 Monje 2020 로드맵입니다. 그래서 미주신경 하나가 아니라, 신경과 암 전체의 지도를 먼저 펼쳐 봅니다.</p>
+ </section>
+
+ <section>
+  <p class="term"><span class="sn">2</span> 쉽게 풀어 쓴 설명</p>
+  <h2>중학생도 알게: 종양은 신경을 불러들이는 집이다</h2>
+  <figure>
+   <svg viewBox="0 0 800 230" role="img" aria-label="종양이 신호를 보내고 신경이 자라 들어와 신호를 되돌리는 네 단계 그림">
+    <!-- step 1 tumor -->
+    <g>
+      <circle cx="95" cy="95" r="42" style="fill:var(--hot)" opacity=".85"/>
+      <circle cx="78" cy="82" r="11" fill="#fff" opacity=".55"/><circle cx="112" cy="108" r="9" fill="#fff" opacity=".55"/><circle cx="100" cy="72" r="7" fill="#fff" opacity=".55"/>
+      <path d="M140 70 q14 -12 26 -4 M145 95 q16 -4 26 4 M140 120 q14 10 26 4" fill="none" style="stroke:var(--p)" stroke-width="3" stroke-linecap="round"/>
+      <text x="95" y="172" text-anchor="middle" font-size="16" font-weight="700" style="fill:var(--ink)">1. 종양이 “여기로 와”</text>
+      <text x="95" y="196" text-anchor="middle" font-size="14" style="fill:var(--mute)">NGF 같은 신호를 냅니다</text>
+    </g>
+    <path d="M185 95 h38" style="stroke:var(--mute)" stroke-width="3"/><path d="M215 84 l14 11 -14 11" fill="none" style="stroke:var(--mute)" stroke-width="3"/>
+    <!-- step 2 nerve grows -->
+    <g>
+      <circle cx="330" cy="95" r="40" style="fill:var(--hot)" opacity=".45"/>
+      <path d="M262 40 q40 20 58 48 M262 150 q42 -18 60 -46 M270 95 h52" fill="none" style="stroke:var(--p)" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="262" cy="40" r="8" style="fill:var(--p)"/><circle cx="262" cy="150" r="8" style="fill:var(--p)"/><circle cx="270" cy="95" r="8" style="fill:var(--p)"/>
+      <text x="320" y="172" text-anchor="middle" font-size="16" font-weight="700" style="fill:var(--ink)">2. 신경이 자라 들어옵니다</text>
+      <text x="320" y="196" text-anchor="middle" font-size="14" style="fill:var(--mute)">신경이 종양의 이웃이 됩니다</text>
+    </g>
+    <path d="M400 95 h38" style="stroke:var(--mute)" stroke-width="3"/><path d="M430 84 l14 11 -14 11" fill="none" style="stroke:var(--mute)" stroke-width="3"/>
+    <!-- step 3 signal -->
+    <g>
+      <path d="M470 95 h70" style="stroke:var(--p)" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="470" cy="95" r="10" style="fill:var(--p)"/>
+      <path d="M545 78 l22 17 -22 17 M560 66 l26 29 -26 29" fill="none" style="stroke:var(--p)" stroke-width="3.5" stroke-linecap="round"/>
+      <text x="530" y="172" text-anchor="middle" font-size="16" font-weight="700" style="fill:var(--ink)">3. 신경이 신호를 보냅니다</text>
+      <text x="530" y="196" text-anchor="middle" font-size="14" style="fill:var(--mute)">전기 신호 + 신경전달물질</text>
+    </g>
+    <path d="M618 95 h34" style="stroke:var(--mute)" stroke-width="3"/><path d="M644 84 l14 11 -14 11" fill="none" style="stroke:var(--mute)" stroke-width="3"/>
+    <!-- step 4 stickman + tumor up/down -->
+    <g>
+      <circle cx="715" cy="52" r="13" fill="none" style="stroke:var(--ink)" stroke-width="3.5"/>
+      <path d="M715 65 v34 M715 76 l-20 14 M715 76 l20 -12 M715 99 l-16 30 M715 99 l16 30" fill="none" style="stroke:var(--ink)" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M762 118 v-34 M750 96 l12 -14 12 14" fill="none" style="stroke:var(--hot)" stroke-width="4" stroke-linecap="round"/>
+      <path d="M688 118 v30 M676 136 l12 14 12 -14" fill="none" style="stroke:var(--green)" stroke-width="4" stroke-linecap="round"/>
+      <text x="722" y="172" text-anchor="middle" font-size="16" font-weight="700" style="fill:var(--ink)">4. 커지거나, 줄어듭니다</text>
+      <text x="722" y="196" text-anchor="middle" font-size="14" style="fill:var(--mute)">방향은 암마다 다릅니다</text>
+    </g>
+   </svg>
+   <figcaption>이해를 돕는 그림이며 실제 종양·신경의 모습은 아닙니다. 핵심은 “부른다 → 들어온다 → 신호한다 → 방향은 암마다 다르다”입니다.</figcaption>
+  </figure>
+  <div class="plain">
+   <p class="lbl">쉽게 풀어 쓴 설명</p>
+   <p>종양을 빈집이라고 생각해 보세요. 이 집은 그냥 비어 있지 않고, “여기로 와”라는 쪽지를 계속 뿌립니다. 그 쪽지의 이름 중 하나가 <b>신경성장인자(NGF)</b>입니다.</p>
+   <p>신경은 그 쪽지를 보고 집 안으로 가지를 뻗어 들어옵니다. 들어온 신경은 가만히 있지 않고 전기 신호와 <b>신경전달물질</b>(아세틸콜린, 아드레날린 같은 화학 신호)을 종양에 보냅니다.</p>
+   <p>그런데 그 신호가 항상 종양을 키우는 것은 아닙니다. 어떤 암에서는 키우고, 어떤 암에서는 억누릅니다. 그래서 “신경을 끊으면 된다”는 한 문장으로는 끝나지 않습니다. <b>어느 암에서, 어느 신경이, 어느 방향으로</b> 작용하는지가 질문입니다.</p>
+  </div>
+  <div class="key"><p><b>먼저 알아둘 전제.</b> Monje 2020은 새 실험 논문이 아닙니다. 2019년 12월 Banbury 회의에 모인 신경과학자·암생물학자들이 기존 증거를 모아 “이 분야를 Cancer Neuroscience라 부르자, 앞으로 이런 질문을 풀자”고 정리한 4페이지 로드맵(Commentary)입니다. 이 글의 주장은 “우리가 실험했더니”가 아니라 “지금까지의 증거를 모으면 지도가 이렇게 그려진다”입니다.</p></div>
+ </section>
+
+ <section>
+  <p class="term"><span class="sn">3</span> Figure 1 네 장면</p>
+  <h2>신경과 암이 만나는 네 가지 장면</h2>
+  <p>논문의 Figure 1은 만남을 네 장면으로 나눕니다. 카드를 눌러 보세요.</p>
+  <div class="scenes">
+   <button type="button" class="scene" data-scene="a" aria-pressed="true"><span class="ab">A</span><h3>뇌종양의 시냅스</h3><p>신경세포가 교모세포종 세포와 직접 시냅스를 만들어 신호합니다.</p></button>
+   <button type="button" class="scene" data-scene="b" aria-pressed="false"><span class="ab">B</span><h3>말초신경의 곁신호</h3><p>종양 곁 신경이 신경전달물질·성장인자를 뿌려 성장을 조절합니다.</p></button>
+   <button type="button" class="scene" data-scene="c" aria-pressed="false"><span class="ab">C</span><h3>몸 전체의 신호</h3><p>수면·호르몬·면역을 거쳐 신경계와 암이 서로 영향을 줍니다.</p></button>
+   <button type="button" class="scene" data-scene="d" aria-pressed="false"><span class="ab">D</span><h3>치료가 신경을 다치게 할 때</h3><p>말초신경병증부터 이른바 케모브레인까지, 치료의 신경 독성.</p></button>
+  </div>
+  <div id="sceneDetail" aria-live="polite"><p><b>A · 뇌종양의 시냅스.</b> 뇌 안에서는 신경세포와 교모세포종(악성 뇌종양) 세포 사이에 진짜 시냅스(신호 접점)가 생기고, 신경전달물질과 전압 변화가 종양 성장을 조절합니다. 뇌 밖 말초신경도 이런 시냅스를 만드는지는 아직 모른다고 논문은 적습니다.</p></div>
+ </section>
+
+ <section>
+  <p class="term"><span class="sn">4</span> 방향이 반대인 두 암</p>
+  <h2>같은 아세틸콜린 신호, 위암은 키우고 췌장암은 억누른다</h2>
+  <p>부교감신경이 내는 아세틸콜린 신호 하나만 봐도 방향이 갈립니다. 그래서 이 분야의 첫 규칙은 “신경 신호 = 나쁘다”가 아니라 <b>“조직마다 다르다”</b>입니다.</p>
+  <div class="vs">
+   <div class="vscard up">
+    <p class="dir">위암 ↑ 촉진</p>
+    <p><b>Hayakawa 2017.</b> 위암세포가 NGF를 내 신경을 불러들이고, 들어온 신경의 아세틸콜린 신호가 다시 종양 성장을 미는 되먹임 고리가 보고됐습니다.</p>
+    <p class="doi">https://doi.org/10.1016/j.ccell.2016.11.005</p>
+   </div>
+   <div class="vscard down">
+    <p class="dir">췌장암 ↓ 억제</p>
+    <p><b>Renz 2018.</b> 췌장에서는 반대로, 아세틸콜린 신호가 무스카린 수용체를 거쳐 종양 형성과 암줄기세포 성질을 억눌렀습니다.</p>
+    <p class="doi">https://doi.org/10.1158/2159-8290.CD-18-0046</p>
+   </div>
+  </div>
+  <p>두 논문 모두 동물·세포 수준의 연구이며, 사람 치료로 바로 옮길 수 있는 결과가 아닙니다. 여기서 가져갈 것은 효능 주장이 아니라 <b>방향이 암종마다 뒤집힐 수 있다</b>는 지도 위의 표시입니다.</p>
+ </section>
+
+ <section>
+  <p class="term"><span class="sn">5</span> 신호의 종류 구분</p>
+  <h2>어떤 신호를 말하는 것인가 — 세 렌즈의 신호는 다르다</h2>
+  <table>
+   <thead><tr><th>렌즈</th><th>신호의 실체</th><th>어디서 오나</th></tr></thead>
+   <tbody>
+    <tr><td data-l="렌즈">렌즈 1 · 약 자체</td><td data-l="신호의 실체">세포 안 신호 경로 — AKT, ERK, NF-κB, Wnt 등</td><td data-l="어디서 오나">약이 종양세포 안 스위치를 켜고 끕니다</td></tr>
+    <tr><td data-l="렌즈">렌즈 2 · 미생물 이웃</td><td data-l="신호의 실체">미생물 대사산물, 면역 신호</td><td data-l="어디서 오나">장내·종양 곁 미생물이 만든 물질이 닿습니다</td></tr>
+    <tr><td data-l="렌즈">렌즈 3 · 신경</td><td data-l="신호의 실체">전기 신호 + 신경전달물질 (아세틸콜린, 아드레날린 등)</td><td data-l="어디서 오나">신경이 종양 곁에서, 또는 몸 전체를 거쳐 보냅니다</td></tr>
+   </tbody>
+  </table>
+  <p>같은 “신호”라는 말을 써도 실체가 다릅니다. 어떤 논문이 어느 신호를 말하는지 구분하지 않으면, 서로 다른 이야기를 한 이야기로 착각하게 됩니다.</p>
+ </section>
+
+ <section>
+  <p class="term"><span class="sn">6</span> 3a와 3b</p>
+  <h2>신호가 가는 길(3a)과 물질이 실려 가는 길(3b)은 다르다</h2>
+  <div class="ab2">
+   <div class="abcard a">
+    <h3>3a · 신호 전달 — 이 논문의 내용</h3>
+    <p>전기 신호와 신경전달물질이 신경에서 종양으로 닿는 길입니다. Monje 2020의 네 장면은 전부 이 3a의 이야기입니다.</p>
+   </div>
+   <div class="abcard b">
+    <h3>3b · 물질 운반 — 이 논문에는 없음</h3>
+    <p>약이나 미생물이 만든 물질이 신경을 타고 실려 가는 길입니다. 이 로드맵은 그 증거를 제시하지 않습니다. 미주신경은 참고문헌 제목에 한 번 등장할 뿐이고, 미생물(마이크로바이옴)은 아예 언급되지 않습니다.</p>
+   </div>
+  </div>
+  <p>즉 이 논문은 “신경 신호가 종양에 닿는다”는 지도는 그려 주지만, “먹은 약이나 장내 미생물 산물이 신경을 타고 종양까지 간다”는 주장은 하지 않습니다. 그 빈칸은 빈칸으로 남겨 둡니다.</p>
+ </section>
+
+ <section>
+  <p class="term"><span class="sn">7</span> 용도변경 약과의 연결</p>
+  <h2>그럼 용도변경 약은 이 지도 어디에 닿는가?</h2>
+  <div class="ai">
+   <span class="lbl">AI 뮤즈 판단</span>
+   <p><b>베타차단제는 렌즈 1과 렌즈 3이 겹칠 수 있는 자리입니다.</b> 베타차단제는 원래 심장·혈압 약이지만, 아드레날린 신호를 받는 베타 수용체를 막는 약이기도 합니다. 아드레날린은 신경이 종양에 보내는 신호 중 하나이므로, 베타차단제를 “종양세포를 직접 치는 약(렌즈 1)”으로만 보지 않고 “신경 신호를 막는 약(렌즈 3)”으로도 볼 수 있다는 것이 이 판단의 내용입니다. 효과가 있다는 주장이 아니라, <b>어느 렌즈로 봐야 하는가</b>에 대한 자리 표시입니다.</p>
+   <p><b>간접 경로는 아직 질문입니다.</b> 아래 길은 그럴듯해 보이지만, Monje 2020이 증명한 길이 아닙니다.</p>
+   <div class="route">
+     <span class="chip">용도변경 약</span><span class="arrow">→</span>
+     <span class="chip q">장내 미생물 변화?</span><span class="arrow">→</span>
+     <span class="chip q">대사산물·면역 변화?</span><span class="arrow">→</span>
+     <span class="chip q">신경 신호 변화?</span><span class="arrow">→</span>
+     <span class="chip">종양</span>
+   </div>
+   <p>물음표가 붙은 칸마다 증거가 따로 필요합니다. 이 글은 그 길을 사실로 제시하지 않고, 앞으로 확인할 질문으로 남깁니다. 판단은 독자가 합니다.</p>
+  </div>
+ </section>
+
+ <section>
+  <p class="term"><span class="sn">8</span> 정리</p>
+  <h2>아는 것과 모르는 것</h2>
+  <div class="know">
+   <div><h3>이 로드맵이 보여 주는 것</h3>
+    <ul>
+     <li>종양이 NGF 같은 신호로 신경을 불러들인다는 증거의 모음</li>
+     <li>신경 신호가 종양을 키울 수도, 억누를 수도 있다는 방향의 갈림</li>
+     <li>시냅스·곁신호·몸 전체·치료 독성, 네 장면의 지도</li>
+    </ul></div>
+   <div><h3>아직 모르는 것</h3>
+    <ul>
+     <li>사람에서 신경 신호를 막거나 켜면 종양이 실제로 달라지는지</li>
+     <li>약·미생물 산물이 신경을 타고 운반되는지 (3b)</li>
+     <li>어느 암에서 어느 방향인지의 전체 목록</li>
+    </ul></div>
+  </div>
+
+  <details>
+   <summary>용어 풀이 (눌러서 펼치기)</summary>
+   <ul>
+    <li><b>NGF(신경성장인자)</b> — 신경이 자라도록 부르는 신호 물질 중 하나.</li>
+    <li><b>신경전달물질</b> — 신경이 신호를 전할 때 쓰는 화학 물질. 아세틸콜린, 아드레날린, 글루타메이트 등.</li>
+    <li><b>시냅스</b> — 신경세포가 다른 세포에 신호를 건네는 접점.</li>
+    <li><b>곁신호(파라크린)</b> — 접점 없이, 곁에 뿌려져 닿는 신호.</li>
+    <li><b>미주신경</b> — 뇌에서 장까지 길게 이어지는 부교감신경. 이 글의 출발점이 된 신경.</li>
+    <li><b>Commentary(로드맵)</b> — 새 실험이 아니라, 분야의 증거와 질문을 정리해 방향을 제시하는 글.</li>
+   </ul>
+  </details>
+  <details>
+   <summary>확인 퀴즈 1 — Monje 2020은 어떤 종류의 논문인가요?</summary>
+   <p><b>답:</b> 새 실험 논문이 아니라 4페이지 Commentary(로드맵)입니다. 기존 증거를 모아 분야의 이름과 질문을 정리한 글이라, 이 글 자체가 효능을 증명하지는 않습니다.</p>
+  </details>
+  <details>
+   <summary>확인 퀴즈 2 — 아세틸콜린 신호는 항상 종양을 키우나요?</summary>
+   <p><b>답:</b> 아닙니다. 위암(Hayakawa 2017)에서는 촉진, 췌장암(Renz 2018)에서는 억제로 방향이 반대였습니다. 암종마다 다릅니다.</p>
+  </details>
+ </section>
+
+ <section>
+  <p class="term"><span class="sn">9</span> 원본 링크</p>
+  <h2>직접 확인하기</h2>
+  <div class="src"><ul>
+   <li>Monje et al. 2020, <i>Cell</i> — DOI: <a href="https://doi.org/10.1016/j.cell.2020.03.034">https://doi.org/10.1016/j.cell.2020.03.034</a></li>
+   <li>무료 전문(PMC): <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7286095/">https://pmc.ncbi.nlm.nih.gov/articles/PMC7286095/</a></li>
+   <li>Hayakawa et al. 2017, 위암 — <a href="https://doi.org/10.1016/j.ccell.2016.11.005">https://doi.org/10.1016/j.ccell.2016.11.005</a></li>
+   <li>Renz et al. 2018, 췌장암 — <a href="https://doi.org/10.1158/2159-8290.CD-18-0046">https://doi.org/10.1158/2159-8290.CD-18-0046</a></li>
+  </ul></div>
+ </section>
+
+</main>
+
+<footer class="band">
+ <div class="wrap">
+  <h2>색깔의 약속 — 렌즈마다 한 색</h2>
+  <p>이 문서들의 색은 우열이 아니라 구분입니다. 어느 렌즈로 보고 있는지를 색으로 표시할 뿐, 어느 쪽이 더 중요하다는 뜻은 아닙니다.</p>
+  <div class="footlenses">
+   <div><b><span class="dot" style="background:#f0a35e"></span>렌즈 1 · 녹슨색 — 약 자체</b>
+   <a href="https://davidkangkr.github.io/Repurposing-Drugs-in-Oncology/">https://davidkangkr.github.io/Repurposing-Drugs-in-Oncology/</a></div>
+   <div><b><span class="dot" style="background:#5fd68a"></span>렌즈 2 · 녹색 — 미생물 이웃</b>
+   <a href="https://davidkangkr.github.io/microbiome-cancer-briefings/">https://davidkangkr.github.io/microbiome-cancer-briefings/</a></div>
+   <div><b><span class="dot" style="background:#b79cff"></span>렌즈 3 · 보라색 — 신경</b>
+   <a href="https://davidkangkr.github.io/nerve-cancer-briefings/">https://davidkangkr.github.io/nerve-cancer-briefings/</a></div>
+  </div>
+  <p>전문가용 분석: <a href="https://davidkangkr.github.io/nerve-cancer-briefings/2026-12-30_monje_cancer-neuroscience-roadmap_expert.html">https://davidkangkr.github.io/nerve-cancer-briefings/2026-12-30_monje_cancer-neuroscience-roadmap_expert.html</a></p>
+  <p>글 · 꿈많은사람2 — 기록은 그대로, 판단은 독자가 합니다.</p>
+ </div>
+</footer>
+
+<script>
+var scenes={
+ a:"<p><b>A · 뇌종양의 시냅스.</b> 뇌 안에서는 신경세포와 교모세포종(악성 뇌종양) 세포 사이에 진짜 시냅스(신호 접점)가 생기고, 신경전달물질과 전압 변화가 종양 성장을 조절합니다. 뇌 밖 말초신경도 이런 시냅스를 만드는지는 아직 모른다고 논문은 적습니다.</p>",
+ b:"<p><b>B · 말초신경의 곁신호.</b> 뇌 밖에서는 종양 곁의 신경이 활동에 따라 신경전달물질과 성장인자를 뿌리고, 그 곁신호가 여러 조직에서 종양 성장을 조절합니다. 반대로 종양이 낸 물질이 신경을 바꿔, 종양 곁 신경 활동을 더 키우기도 합니다.</p>",
+ c:"<p><b>C · 몸 전체의 신호.</b> 암에서 나온 물질이 혈액을 타고 수면 같은 신경계 기능을 바꾸고, 반대로 신경계는 호르몬·전구세포·면역 기능의 변화를 거쳐 암의 진행에 영향을 줍니다. 종양 곁만이 아니라 몸 전체가 무대입니다.</p>",
+ d:"<p><b>D · 치료가 신경을 다치게 할 때.</b> 암 치료는 자주 신경계 독성을 남깁니다. 손발 저림 같은 말초신경병증부터 인지 저하(이른바 케모브레인)까지, 이 역시 암과 신경의 만남으로 다룹니다.</p>"
+};
+var detail=document.getElementById('sceneDetail');
+document.querySelectorAll('.scene').forEach(function(btn){
+ btn.addEventListener('click',function(){
+  document.querySelectorAll('.scene').forEach(function(b){b.setAttribute('aria-pressed','false')});
+  btn.setAttribute('aria-pressed','true');
+  detail.innerHTML=scenes[btn.getAttribute('data-scene')];
+ });
+});
+</script>
+</body>
+</html>
