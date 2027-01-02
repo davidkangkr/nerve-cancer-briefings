@@ -27,6 +27,7 @@ jobs:
           S2_API_KEY: ${{ secrets.S2_API_KEY }}
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           SEED_LABELS: "S1,S2,S3,S4,S5,S6,S7,S8,S9,S10"
+          PRINT_B64: "1"
         run: python scripts/compare_all_citations.py
       - uses: actions/upload-artifact@v4
         with:

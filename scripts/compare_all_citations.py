@@ -80,6 +80,12 @@ def main():
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(result, f, ensure_ascii=False)
+    if os.environ.get("PRINT_B64"):
+        import base64, gzip
+        blob = base64.b64encode(gzip.compress(json.dumps(result, ensure_ascii=False).encode("utf-8"))).decode()
+        for i in range(0, len(blob), 4000):
+            print("B64:" + blob[i:i + 4000])
+        print("B64END")
 
 
 if __name__ == "__main__":
