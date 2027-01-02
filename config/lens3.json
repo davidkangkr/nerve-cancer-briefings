@@ -162,7 +162,17 @@
       "openalex_matched_title": "Pathological tau propagation from the brain to the colon via the vagal efferent pathway in Alzheimer’s disease",
       "openalex_cited_by_count": 18,
       "title_mismatch": false,
-      "label": "S10"
+      "label": "S10",
+      "require_terms": [
+        "cancer",
+        "tumor",
+        "tumour",
+        "neoplasm",
+        "carcinoma",
+        "metastasis",
+        "oncology",
+        "malignan*"
+      ]
     }
   ]
 }

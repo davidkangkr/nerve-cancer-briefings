@@ -98,8 +98,11 @@ def norm_title(t):
 
 
 def term_regex(term):
-    words = [re.escape(w) for w in term.lower().split()]
-    return re.compile(r"\b" + r"[\s\-]+".join(words) + r"\b", re.I)
+    """Whole-word match; a trailing * matches any word ending (malignan* -> malignant, malignancy)."""
+    prefix = term.endswith("*")
+    words = [re.escape(w) for w in term.rstrip("*").lower().split()]
+    tail = r"\w*" if prefix else r"\b"
+    return re.compile(r"\b" + r"[\s\-]+".join(words) + tail, re.I)
 
 
 def iso_week_label(d):
@@ -481,6 +484,14 @@ def main():
     cancer_rx = [(t, term_regex(t)) for t in cancer]
     exclude_rx = [(t, term_regex(t)) for t in cfg.get("exclude_terms", [])]
 
+    # per-seed rule: some seeds count only if the citing paper's title/abstract has one of require_terms
+    seed_require = {}
+    for s in cfg.get("seeds", []):
+        if s.get("require_terms"):
+            seed_require[s["label"]] = [term_regex(t) for t in s["require_terms"]]
+    dropped_by_seed_rule = {lab: 0 for lab in seed_require}
+    dropped_no_valid_seed = 0
+
     fresh, already_seen, excluded = [], 0, 0
     seen_keys = set(seen)
     for k, r in pool.items():
@@ -491,10 +502,24 @@ def main():
         if r["excluded_by"]:
             excluded += 1
             continue
-        r["cited_seeds"] = sorted(set(r.get("cited_seeds") or []), key=lambda x: int(x[1:]))
+        text = " ".join(filter(None, [r.get("title"), r.get("abstract")]))
+        seeds_here = set(r.get("cited_seeds") or [])
+        valid = set()
+        for lab in seeds_here:
+            rx = seed_require.get(lab)
+            if rx and not any(x.search(text) for x in rx):
+                dropped_by_seed_rule[lab] += 1
+            else:
+                valid.add(lab)
+        if seeds_here and not valid and not use_keywords:
+            dropped_no_valid_seed += 1
+            continue
+        r["cited_seeds"] = sorted(valid, key=lambda x: int(x[1:]))
         r["cites_seed"] = bool(r["cited_seeds"])
         r.setdefault("first_seen_week", week)
         fresh.append(r)
+    stats["seed_rule_removed_link"] = dropped_by_seed_rule
+    stats["dropped_by_seed_rule"] = dropped_no_valid_seed
     stats["already_seen"] = already_seen
     stats["excluded"] = excluded
     stats["new_candidates"] = len(fresh)
@@ -542,7 +567,8 @@ def main():
         "window": {"from": start.isoformat(), "to": today.isoformat()},
         "routes": stats["routes"],
         "seeds": [{"label": s.get("label"), "title": s["title"], "doi": s.get("doi"),
-                   "s2_paper_id": s.get("s2_paper_id"), "openalex_id": s.get("openalex_id")}
+                   "s2_paper_id": s.get("s2_paper_id"), "openalex_id": s.get("openalex_id"),
+                   "require_terms": s.get("require_terms")}
                   for s in cfg.get("seeds", [])],
         "query": {"semanticscholar": q_s2, "openalex": q_oa, "exclude_terms": cfg.get("exclude_terms", [])}
                  if use_keywords else None,

@@ -18,6 +18,7 @@
   - `seeds`: 씨앗 논문 10편. 첫 실행 때 Semantic Scholar · OpenAlex ID를 찾아 저장하고, 찾은 제목이 적어 둔 제목과 다르면 `title_mismatch: true`로 표시합니다.
   - `routes.seed_citations` (켜짐): 씨앗 논문을 인용한 새 논문 (Semantic Scholar `/paper/{id}/citations`, OpenAlex `cites:` 필터)
   - `routes.keyword_search` (꺼짐): 신경 쪽 단어 하나 + 암 쪽 단어 하나로 제목·초록 검색. 비교용으로 남겨 둡니다.
+  - `seeds[].require_terms`: 그 씨앗을 인용한 논문은 제목·초록에 이 단어 중 하나가 있을 때만 받습니다. 지금은 S10(타우 전파 논문)에만 암 단어(cancer, tumor, tumour, neoplasm, carcinoma, metastasis, oncology, malignan*)를 걸어 두었습니다.
   - `exclude_terms`: 제외 단어 (비어 있음)
 - 결과
   - `data/weekly/YYYY-Www.json`: 그 주의 새 논문 (최대 50편). 논문마다 제목, 저자, 학술지, 발행일, DOI, Semantic Scholar paperId, OpenAlex id, 초록, 주소, 출처, 인용한 씨앗 논문(S1~S10), 걸린 검색어
