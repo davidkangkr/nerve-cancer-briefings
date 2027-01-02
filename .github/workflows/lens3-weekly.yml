@@ -10,9 +10,7 @@ on:
     branches:
       - "claude/**"
     paths:
-      - ".github/workflows/lens3-weekly.yml"
       - "scripts/collect_lens3.py"
-      - "config/lens3.json"
 
 permissions:
   contents: write
