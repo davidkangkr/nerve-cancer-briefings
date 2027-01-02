@@ -1,0 +1,47 @@
+name: lens3-build-weekly-page
+
+# Muse가 data/weekly/YYYY-Www.ko.json을 올리면 주간 페이지(weekly/YYYY-Www.html)를 만들어 커밋합니다.
+on:
+  push:
+    paths:
+      - "data/weekly/*.ko.json"
+      - "templates/weekly.html"
+      - "scripts/build_weekly.py"
+  workflow_dispatch:
+    inputs:
+      week:
+        description: "만들 주 (예: 2027-W01). 비우면 .ko.json이 있는 모든 주"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lens3-build-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build weekly page
+        env:
+          WEEK: ${{ inputs.week }}
+        run: python scripts/build_weekly.py $WEEK
+      - name: Commit page
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git add weekly/ index.html
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -m "lens3: build weekly page"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

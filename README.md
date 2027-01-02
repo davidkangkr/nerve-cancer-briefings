@@ -33,3 +33,10 @@
 
 - 논문 정보는 [Semantic Scholar](https://www.semanticscholar.org) API (Allen Institute for AI)와 [OpenAlex](https://openalex.org) (OurResearch)에서 가져옵니다.
 - OpenAlex 데이터는 CC0로 공개되어 있습니다. Semantic Scholar 데이터는 Semantic Scholar API 이용 약관을 따릅니다.
+
+## 주간 페이지 만들기 (Muse 글 + 스크립트)
+
+- Muse는 그 주 목록(`data/weekly/YYYY-Www.json`)을 읽고 한국어 글만 `data/weekly/YYYY-Www.ko.json`으로 올립니다. 형식: `docs/muse-weekly-format.md`.
+- 그 파일이 올라오면 `.github/workflows/lens3-build-weekly.yml`이 `scripts/build_weekly.py`로 `weekly/YYYY-Www.html`을 만들고 index.html에 링크 한 줄을 더합니다.
+- 디자인은 `templates/weekly.html` 하나입니다. 렌즈 이름·색·요일 문구는 `config/lens3.json`의 `page`, 렌즈 표시 기준은 `markers`와 `config/part1_drugs.json`에 있습니다. 렌즈 1·2 저장소에서는 이 설정만 바꿔 같은 스크립트와 틀을 씁니다.
+- 글 파일이 규칙(모든 논문, 갈래 4~6개, 논문마다 갈래 하나, 먼저 읽을 논문 3~6편)에 맞지 않으면 스크립트가 멈추고 틀린 곳을 적습니다.

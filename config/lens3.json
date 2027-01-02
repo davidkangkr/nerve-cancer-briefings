@@ -45,7 +45,9 @@
       "openalex_matched_title": "The neuroscience of cancer",
       "openalex_cited_by_count": 454,
       "title_mismatch": false,
-      "label": "S1"
+      "label": "S1",
+      "short": "Mancusi·Monje 2023",
+      "topic": "암의 신경과학"
     },
     {
       "title": "Cancer neuroscience: State of the field, emerging directions",
@@ -58,7 +60,9 @@
       "openalex_matched_title": "Cancer neuroscience: State of the field, emerging directions",
       "openalex_cited_by_count": 692,
       "title_mismatch": false,
-      "label": "S2"
+      "label": "S2",
+      "short": "Winkler 2023",
+      "topic": "분야의 현재"
     },
     {
       "title": "Roadmap for the emerging field of cancer neuroscience",
@@ -71,7 +75,9 @@
       "openalex_matched_title": "Roadmap for the Emerging Field of Cancer Neuroscience",
       "openalex_cited_by_count": 444,
       "title_mismatch": false,
-      "label": "S3"
+      "label": "S3",
+      "short": "Monje 2020",
+      "topic": "로드맵"
     },
     {
       "title": "Cancer hallmarks intersect with neuroscience in the tumor microenvironment",
@@ -84,7 +90,9 @@
       "openalex_matched_title": "Cancer hallmarks intersect with neuroscience in the tumor microenvironment",
       "openalex_cited_by_count": 400,
       "title_mismatch": false,
-      "label": "S4"
+      "label": "S4",
+      "short": "Hanahan·Monje 2023",
+      "topic": "암의 특징"
     },
     {
       "title": "Denervation suppresses gastric tumorigenesis",
@@ -97,7 +105,9 @@
       "openalex_matched_title": "Denervation suppresses gastric tumorigenesis",
       "openalex_cited_by_count": 761,
       "title_mismatch": false,
-      "label": "S5"
+      "label": "S5",
+      "short": "Zhao 2014",
+      "topic": "신경 절단과 위암"
     },
     {
       "title": "Nerve growth factor promotes gastric tumorigenesis through aberrant cholinergic signaling",
@@ -110,7 +120,9 @@
       "openalex_matched_title": "Nerve Growth Factor Promotes Gastric Tumorigenesis through Aberrant Cholinergic Signaling",
       "openalex_cited_by_count": 629,
       "title_mismatch": false,
-      "label": "S6"
+      "label": "S6",
+      "short": "Hayakawa 2017",
+      "topic": "NGF와 위암"
     },
     {
       "title": "Cholinergic signaling via muscarinic receptors directly and indirectly suppresses pancreatic tumorigenesis and cancer stemness",
@@ -123,7 +135,9 @@
       "openalex_matched_title": "Cholinergic Signaling via Muscarinic Receptors Directly and Indirectly Suppresses Pancreatic Tumorigenesis and Cancer Stemness",
       "openalex_cited_by_count": 410,
       "title_mismatch": false,
-      "label": "S7"
+      "label": "S7",
+      "short": "Renz 2018",
+      "topic": "무스카린과 췌장암"
     },
     {
       "title": "Subdiaphragmatic vagotomy promotes tumor growth and reduces survival via TNFα in a murine pancreatic cancer model",
@@ -136,7 +150,9 @@
       "openalex_matched_title": "Subdiaphragmatic vagotomy promotes tumor growth and reduces survival via TNFα in a murine pancreatic cancer model",
       "openalex_cited_by_count": 134,
       "title_mismatch": false,
-      "label": "S8"
+      "label": "S8",
+      "short": "Partecke 2017",
+      "topic": "미주신경 절단과 췌장암"
     },
     {
       "title": "Vagus nerve signal has an inhibitory influence on the development of peritoneal metastasis in murine gastric cancer",
@@ -149,7 +165,9 @@
       "openalex_matched_title": "Vagus nerve signal has an inhibitory influence on the development of peritoneal metastasis in murine gastric cancer",
       "openalex_cited_by_count": 17,
       "title_mismatch": false,
-      "label": "S9"
+      "label": "S9",
+      "short": "Futoh 2024",
+      "topic": "미주신경과 복막전이"
     },
     {
       "title": "Pathological tau propagation from the brain to the colon via the vagal efferent pathway in Alzheimer's disease",
@@ -172,7 +190,131 @@
         "metastasis",
         "oncology",
         "malignan*"
+      ],
+      "short": "타우 전파 2025",
+      "topic": "뇌에서 대장으로"
+    }
+  ],
+  "page": {
+    "lens_key": "l3",
+    "lens_label": "렌즈 3",
+    "lens_name": "신경과 암",
+    "lens_emoji": "🟣",
+    "site_url": "https://davidkangkr.github.io/nerve-cancer-briefings/",
+    "update_text": "매주 월요일 아침(시드니 시간) 새 목록이 올라옵니다.",
+    "index_line": "🆕 <a href=\"weekly/{week}.html\" style=\"font-weight:800\">이번 주 새 논문 ({week}, {n}편)</a>",
+    "index_anchor": "<!-- weekly-links -->",
+    "colors": {
+      "bg": [
+        "#f5f2fb",
+        "#14101d"
+      ],
+      "panel": [
+        "#ffffff",
+        "#1e1930"
+      ],
+      "ink": [
+        "#241d33",
+        "#efeafd"
+      ],
+      "mute": [
+        "#554d6b",
+        "#c4bce0"
+      ],
+      "line": [
+        "#ddd3f5",
+        "#3a3158"
+      ],
+      "band": [
+        "#341a6b",
+        "#241047"
+      ],
+      "b": [
+        "#6d4fc2",
+        "#b79cff"
+      ],
+      "p": [
+        "#7a63c9",
+        "#cdbcf7"
+      ],
+      "soft": [
+        "#ece7fb",
+        "#2e2748"
+      ],
+      "pat": [
+        "#a97a12",
+        "#dfb44e"
       ]
     }
-  ]
+  },
+  "markers": {
+    "l1": {
+      "label": "렌즈 1",
+      "colors": {
+        "fg": [
+          "#b0512b",
+          "#e08a5f"
+        ],
+        "bg": [
+          "#f6e3d8",
+          "#3a2a20"
+        ]
+      },
+      "source": "part1_drugs"
+    },
+    "l2": {
+      "label": "렌즈 2",
+      "text": "미생물",
+      "colors": {
+        "fg": [
+          "#0f8a5e",
+          "#3cc68a"
+        ],
+        "bg": [
+          "#d9f0e2",
+          "#123d2a"
+        ]
+      },
+      "terms": [
+        "microbiome",
+        "microbiota",
+        "microbial",
+        "microbe",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "fungi",
+        "mycobiome",
+        "미생물",
+        "세균",
+        "균총"
+      ]
+    },
+    "l3": {
+      "label": "렌즈 3",
+      "text": "신경",
+      "colors": {
+        "fg": [
+          "#6d4fc2",
+          "#b79cff"
+        ],
+        "bg": [
+          "#ece7fb",
+          "#2e2748"
+        ]
+      },
+      "terms": [
+        "nerve",
+        "neural",
+        "neuronal",
+        "vagus",
+        "vagal",
+        "sympathetic",
+        "adrenergic",
+        "cholinergic",
+        "perineural",
+        "신경"
+      ]
+    }
+  }
 }

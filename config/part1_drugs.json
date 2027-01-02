@@ -1,0 +1,425 @@
+{
+ "source": "20261128-anticancer_repurposed_drugs_and_supplements.md (Part 1, 57 repurposed drugs; source: https://m.blog.naver.com/grsanga/223962532697)",
+ "exclude_aliases": [
+  "DCA"
+ ],
+ "drugs": [
+  {
+   "name": "Fenbendazole",
+   "aliases": [
+    "Fenbendazole",
+    "펜벤다졸"
+   ]
+  },
+  {
+   "name": "Mebendazole",
+   "aliases": [
+    "Mebendazole",
+    "메벤다졸"
+   ]
+  },
+  {
+   "name": "Albendazole",
+   "aliases": [
+    "Albendazole",
+    "알벤다졸"
+   ]
+  },
+  {
+   "name": "Ivermectin",
+   "aliases": [
+    "Ivermectin",
+    "이버멕틴"
+   ]
+  },
+  {
+   "name": "Niclosamide",
+   "aliases": [
+    "Niclosamide",
+    "니클로사미드"
+   ]
+  },
+  {
+   "name": "Pyrvinium",
+   "aliases": [
+    "Pyrvinium",
+    "피르비늄"
+   ]
+  },
+  {
+   "name": "Levamisole",
+   "aliases": [
+    "Levamisole",
+    "레바미솔"
+   ]
+  },
+  {
+   "name": "Chloroquine",
+   "aliases": [
+    "Chloroquine",
+    "클로로퀸"
+   ]
+  },
+  {
+   "name": "Artesunate",
+   "aliases": [
+    "Artesunate",
+    "아르테수네이트"
+   ]
+  },
+  {
+   "name": "Artemisinin",
+   "aliases": [
+    "Artemisinin",
+    "아르테미시닌"
+   ]
+  },
+  {
+   "name": "Metformin",
+   "aliases": [
+    "Metformin",
+    "메트포르민"
+   ]
+  },
+  {
+   "name": "Sitagliptin",
+   "aliases": [
+    "Sitagliptin",
+    "Januvia",
+    "시타글립틴",
+    "자누비아"
+   ]
+  },
+  {
+   "name": "Simvastatin",
+   "aliases": [
+    "Simvastatin",
+    "심바스타틴"
+   ]
+  },
+  {
+   "name": "Atorvastatin",
+   "aliases": [
+    "Atorvastatin",
+    "아토르바스타틴"
+   ]
+  },
+  {
+   "name": "Lovastatin",
+   "aliases": [
+    "Lovastatin",
+    "로바스타틴"
+   ]
+  },
+  {
+   "name": "Fluvastatin",
+   "aliases": [
+    "Fluvastatin",
+    "플루바스타틴"
+   ]
+  },
+  {
+   "name": "Mevastatin",
+   "aliases": [
+    "Mevastatin",
+    "메바스타틴"
+   ]
+  },
+  {
+   "name": "Pravastatin",
+   "aliases": [
+    "Pravastatin",
+    "프라바스타틴"
+   ]
+  },
+  {
+   "name": "Itraconazole",
+   "aliases": [
+    "Itraconazole",
+    "이트라코나졸"
+   ]
+  },
+  {
+   "name": "Doxycycline",
+   "aliases": [
+    "Doxycycline",
+    "독시사이클린"
+   ]
+  },
+  {
+   "name": "Azithromycin",
+   "aliases": [
+    "Azithromycin",
+    "아지스로마이신"
+   ]
+  },
+  {
+   "name": "Clarithromycin",
+   "aliases": [
+    "Clarithromycin",
+    "클래리스로마이신"
+   ]
+  },
+  {
+   "name": "Salinomycin",
+   "aliases": [
+    "Salinomycin",
+    "살리노마이신"
+   ]
+  },
+  {
+   "name": "Celecoxib",
+   "aliases": [
+    "Celecoxib",
+    "Celebrex",
+    "셀레콕시브",
+    "쎄레브렉스"
+   ]
+  },
+  {
+   "name": "Diclofenac",
+   "aliases": [
+    "Diclofenac",
+    "디클로페낙"
+   ]
+  },
+  {
+   "name": "Aspirin",
+   "aliases": [
+    "Aspirin",
+    "아스피린"
+   ]
+  },
+  {
+   "name": "Ketorolac",
+   "aliases": [
+    "Ketorolac",
+    "케토롤락"
+   ]
+  },
+  {
+   "name": "Propranolol",
+   "aliases": [
+    "Propranolol",
+    "Inderal",
+    "프로프라놀롤",
+    "인데놀"
+   ]
+  },
+  {
+   "name": "Syrosingopine",
+   "aliases": [
+    "Syrosingopine",
+    "시로신고핀"
+   ]
+  },
+  {
+   "name": "Digoxin",
+   "aliases": [
+    "Digoxin",
+    "디곡신"
+   ]
+  },
+  {
+   "name": "Dipyridamole",
+   "aliases": [
+    "Dipyridamole",
+    "디피리다몰"
+   ]
+  },
+  {
+   "name": "Pentoxifylline",
+   "aliases": [
+    "Pentoxifylline",
+    "펜톡시필린"
+   ]
+  },
+  {
+   "name": "Amiloride",
+   "aliases": [
+    "Amiloride",
+    "아밀로라이드"
+   ]
+  },
+  {
+   "name": "Acetazolamide",
+   "aliases": [
+    "Acetazolamide",
+    "아세타졸아미드"
+   ]
+  },
+  {
+   "name": "Sildenafil",
+   "aliases": [
+    "Sildenafil",
+    "Viagra",
+    "실데나필",
+    "비아그라"
+   ]
+  },
+  {
+   "name": "Tadalafil",
+   "aliases": [
+    "Tadalafil",
+    "Cialis",
+    "타다라필",
+    "시알리스"
+   ]
+  },
+  {
+   "name": "Vardenafil",
+   "aliases": [
+    "Vardenafil",
+    "바르데나필"
+   ]
+  },
+  {
+   "name": "Cimetidine",
+   "aliases": [
+    "Cimetidine",
+    "시메티딘"
+   ]
+  },
+  {
+   "name": "Omeprazole",
+   "aliases": [
+    "Omeprazole",
+    "오메프라졸"
+   ]
+  },
+  {
+   "name": "Disulfiram",
+   "aliases": [
+    "Disulfiram",
+    "디설피람"
+   ]
+  },
+  {
+   "name": "Valproic acid",
+   "aliases": [
+    "Valproic acid",
+    "발프로산"
+   ]
+  },
+  {
+   "name": "Lithium carbonate",
+   "aliases": [
+    "Lithium carbonate",
+    "탄산리튬"
+   ]
+  },
+  {
+   "name": "Low-dose Naltrexone",
+   "aliases": [
+    "Low-dose Naltrexone",
+    "LDN",
+    "저용량 날트렉손"
+   ]
+  },
+  {
+   "name": "Mepazine",
+   "aliases": [
+    "Mepazine",
+    "메파진"
+   ]
+  },
+  {
+   "name": "Biperiden",
+   "aliases": [
+    "Biperiden",
+    "비페리덴"
+   ]
+  },
+  {
+   "name": "Rapamycin",
+   "aliases": [
+    "Rapamycin",
+    "Sirolimus",
+    "라파마이신"
+   ]
+  },
+  {
+   "name": "Thalidomide",
+   "aliases": [
+    "Thalidomide",
+    "탈리도마이드"
+   ]
+  },
+  {
+   "name": "Auranofin",
+   "aliases": [
+    "Auranofin",
+    "오라노핀"
+   ]
+  },
+  {
+   "name": "Zoledronic acid",
+   "aliases": [
+    "Zoledronic acid",
+    "졸레드론산"
+   ]
+  },
+  {
+   "name": "Mifepristone",
+   "aliases": [
+    "Mifepristone",
+    "미페프리스톤"
+   ]
+  },
+  {
+   "name": "Thymosin alpha-1",
+   "aliases": [
+    "Thymosin alpha-1",
+    "티모신 알파1",
+    "티모신 α1"
+   ]
+  },
+  {
+   "name": "Dichloroacetate",
+   "aliases": [
+    "Dichloroacetate",
+    "DCA",
+    "디클로로아세테이트"
+   ]
+  },
+  {
+   "name": "Sodium phenylbutyrate",
+   "aliases": [
+    "Sodium phenylbutyrate",
+    "페닐부티르산 나트륨"
+   ]
+  },
+  {
+   "name": "Ammonium tetrathiomolybdate",
+   "aliases": [
+    "Ammonium tetrathiomolybdate",
+    "암모늄 테트라티오몰리브데이트"
+   ]
+  },
+  {
+   "name": "Benzethonium chloride",
+   "aliases": [
+    "Benzethonium chloride",
+    "벤제토늄 클로라이드"
+   ]
+  },
+  {
+   "name": "2-Deoxy-D-glucose",
+   "aliases": [
+    "2-Deoxy-D-glucose",
+    "2-DG",
+    "2-데옥시글루코스",
+    "2-DG"
+   ]
+  },
+  {
+   "name": "3-Bromopyruvate",
+   "aliases": [
+    "3-Bromopyruvate",
+    "3-BP",
+    "3-브로모피루브산",
+    "3BP"
+   ]
+  }
+ ]
+}
