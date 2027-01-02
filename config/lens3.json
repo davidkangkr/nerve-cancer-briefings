@@ -36,53 +36,133 @@
   "seeds": [
     {
       "title": "The neuroscience of cancer",
-      "s2_paper_id": null,
-      "openalex_id": null
+      "s2_paper_id": "461c1ae60bad147f44289f0eea5962fe5e99c6f9",
+      "openalex_id": "https://openalex.org/W4380550728",
+      "s2_matched_title": "The neuroscience of cancer",
+      "year": 2023,
+      "s2_citation_count": 358,
+      "doi": "10.1038/s41586-023-05968-y",
+      "openalex_matched_title": "The neuroscience of cancer",
+      "openalex_cited_by_count": 454,
+      "title_mismatch": false,
+      "label": "S1"
     },
     {
       "title": "Cancer neuroscience: State of the field, emerging directions",
-      "s2_paper_id": null,
-      "openalex_id": null
+      "s2_paper_id": "b0c672a0dafde21f8a2c0ff58ab2ffe0f632c28f",
+      "openalex_id": "https://openalex.org/W4365446430",
+      "s2_matched_title": "Cancer neuroscience: state of the field, emerging directions",
+      "year": 2023,
+      "s2_citation_count": 571,
+      "doi": "10.1016/j.cell.2023.02.002",
+      "openalex_matched_title": "Cancer neuroscience: State of the field, emerging directions",
+      "openalex_cited_by_count": 692,
+      "title_mismatch": false,
+      "label": "S2"
     },
     {
       "title": "Roadmap for the emerging field of cancer neuroscience",
-      "s2_paper_id": null,
-      "openalex_id": null
+      "s2_paper_id": "b9de4ffdba4a54d1e48b3ea80c1b6675b2e6145c",
+      "openalex_id": "https://openalex.org/W3017089772",
+      "s2_matched_title": "Roadmap for the Emerging Field of Cancer Neuroscience",
+      "year": 2020,
+      "s2_citation_count": 369,
+      "doi": "10.1016/j.cell.2020.03.034",
+      "openalex_matched_title": "Roadmap for the Emerging Field of Cancer Neuroscience",
+      "openalex_cited_by_count": 444,
+      "title_mismatch": false,
+      "label": "S3"
     },
     {
       "title": "Cancer hallmarks intersect with neuroscience in the tumor microenvironment",
-      "s2_paper_id": null,
-      "openalex_id": null
+      "s2_paper_id": "3a8fdae0f0eca54b733f6b24ec9ef57bef9be14c",
+      "openalex_id": "https://openalex.org/W4324046265",
+      "s2_matched_title": "Cancer hallmarks intersect with neuroscience in the tumor microenvironment",
+      "year": 2023,
+      "s2_citation_count": 328,
+      "doi": "10.1016/j.ccell.2023.02.012",
+      "openalex_matched_title": "Cancer hallmarks intersect with neuroscience in the tumor microenvironment",
+      "openalex_cited_by_count": 400,
+      "title_mismatch": false,
+      "label": "S4"
     },
     {
       "title": "Denervation suppresses gastric tumorigenesis",
-      "s2_paper_id": null,
-      "openalex_id": null
+      "s2_paper_id": "3d896dd9710a4d1621254f8fc2e6211dc1cea881",
+      "openalex_id": "https://openalex.org/W2113774043",
+      "s2_matched_title": "Denervation suppresses gastric tumorigenesis",
+      "year": 2014,
+      "s2_citation_count": 646,
+      "doi": "10.1126/scitranslmed.3009569",
+      "openalex_matched_title": "Denervation suppresses gastric tumorigenesis",
+      "openalex_cited_by_count": 761,
+      "title_mismatch": false,
+      "label": "S5"
     },
     {
       "title": "Nerve growth factor promotes gastric tumorigenesis through aberrant cholinergic signaling",
-      "s2_paper_id": null,
-      "openalex_id": null
+      "s2_paper_id": "2e29b96b641f47056175138af0cb72827d693cb7",
+      "openalex_id": "https://openalex.org/W2562236228",
+      "s2_matched_title": "Nerve growth factor promotes gastric tumorigenesis through aberrant cholinergic signaling",
+      "year": 2016,
+      "s2_citation_count": 547,
+      "doi": "10.1016/j.ccell.2016.11.005",
+      "openalex_matched_title": "Nerve Growth Factor Promotes Gastric Tumorigenesis through Aberrant Cholinergic Signaling",
+      "openalex_cited_by_count": 629,
+      "title_mismatch": false,
+      "label": "S6"
     },
     {
       "title": "Cholinergic signaling via muscarinic receptors directly and indirectly suppresses pancreatic tumorigenesis and cancer stemness",
-      "s2_paper_id": null,
-      "openalex_id": null
+      "s2_paper_id": "e293832a21ce6ab1287c39ecc45f872bd6dcf8ea",
+      "openalex_id": "https://openalex.org/W2891570794",
+      "s2_matched_title": "Cholinergic Signaling via Muscarinic Receptors Directly and Indirectly Suppresses Pancreatic Tumorigenesis and Cancer Stemness",
+      "year": 2018,
+      "s2_citation_count": 294,
+      "doi": "10.1158/2159-8290.cd-18-0046",
+      "openalex_matched_title": "Cholinergic Signaling via Muscarinic Receptors Directly and Indirectly Suppresses Pancreatic Tumorigenesis and Cancer Stemness",
+      "openalex_cited_by_count": 410,
+      "title_mismatch": false,
+      "label": "S7"
     },
     {
       "title": "Subdiaphragmatic vagotomy promotes tumor growth and reduces survival via TNFα in a murine pancreatic cancer model",
-      "s2_paper_id": null,
-      "openalex_id": null
+      "s2_paper_id": "3d5b2d28a792d6df302b399f3ad8288119474c96",
+      "openalex_id": "https://openalex.org/W2584887617",
+      "s2_matched_title": "Subdiaphragmatic vagotomy promotes tumor growth and reduces survival via TNFα in a murine pancreatic cancer model",
+      "year": 2017,
+      "s2_citation_count": 107,
+      "doi": "10.18632/oncotarget.15019",
+      "openalex_matched_title": "Subdiaphragmatic vagotomy promotes tumor growth and reduces survival via TNFα in a murine pancreatic cancer model",
+      "openalex_cited_by_count": 134,
+      "title_mismatch": false,
+      "label": "S8"
     },
     {
       "title": "Vagus nerve signal has an inhibitory influence on the development of peritoneal metastasis in murine gastric cancer",
-      "s2_paper_id": null,
-      "openalex_id": null
+      "s2_paper_id": "3e563863b5b7c7f85e5d951db79a5f01f37a1af6",
+      "openalex_id": "https://openalex.org/W4393861053",
+      "s2_matched_title": "Vagus nerve signal has an inhibitory influence on the development of peritoneal metastasis in murine gastric cancer",
+      "year": 2024,
+      "s2_citation_count": 13,
+      "doi": "10.1038/s41598-024-58440-w",
+      "openalex_matched_title": "Vagus nerve signal has an inhibitory influence on the development of peritoneal metastasis in murine gastric cancer",
+      "openalex_cited_by_count": 17,
+      "title_mismatch": false,
+      "label": "S9"
     },
     {
       "title": "Pathological tau propagation from the brain to the colon via the vagal efferent pathway in Alzheimer's disease",
-      "s2_paper_id": null,
-      "openalex_id": null
+      "s2_paper_id": "b32ccde4c3b2d48da80d97ddcdc8322d33c33c70",
+      "openalex_id": "https://openalex.org/W4413898718",
+      "s2_matched_title": "Pathological tau propagation from the brain to the colon via the vagal efferent pathway in Alzheimer’s disease",
+      "year": 2025,
+      "s2_citation_count": 14,
+      "doi": "10.1136/gutjnl-2024-334571",
+      "openalex_matched_title": "Pathological tau propagation from the brain to the colon via the vagal efferent pathway in Alzheimer’s disease",
+      "openalex_cited_by_count": 18,
+      "title_mismatch": false,
+      "label": "S10"
     }
   ]
 }
