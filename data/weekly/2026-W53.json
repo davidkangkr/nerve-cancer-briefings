@@ -1,0 +1,1641 @@
+{
+  "lens": "lens3",
+  "lens_name": "암과 신경 (cancer neuroscience)",
+  "week": "2026-W53",
+  "generated_at": "2027-01-02T22:43:51+11:00",
+  "window": {
+    "from": "2026-12-03",
+    "to": "2027-01-02"
+  },
+  "query": {
+    "semanticscholar": "(nerve | neural | neuronal | vagus | vagal | vagotomy | cholinergic | muscarinic | adrenergic | denervation | \"perineural invasion\" | \"nerve growth factor\" | neurotransmitter | \"cancer neuroscience\") + (cancer | tumor | neoplasm | carcinoma | metastasis)",
+    "openalex": "(nerve OR neural OR neuronal OR vagus OR vagal OR vagotomy OR cholinergic OR muscarinic OR adrenergic OR denervation OR \"perineural invasion\" OR \"nerve growth factor\" OR neurotransmitter OR \"cancer neuroscience\") AND (cancer OR tumor OR neoplasm OR carcinoma OR metastasis)",
+    "exclude_terms": []
+  },
+  "counts": {
+    "s2_key_present": true,
+    "openalex_key_present": true,
+    "s2_total_reported": 493,
+    "s2_pages": 1,
+    "s2_truncated": false,
+    "openalex_total_reported": 1063,
+    "openalex_pages": 6,
+    "openalex_truncated": false,
+    "s2_fetched": 493,
+    "openalex_fetched": 1063,
+    "overlap_by_doi": 452,
+    "overlap_by_title_no_doi": 2,
+    "merged_unique": 1102,
+    "seeds_with_s2_id": 0,
+    "already_seen": 0,
+    "excluded": 0,
+    "new_candidates": 1102,
+    "kept": 50,
+    "carried_to_backlog": 200,
+    "not_carried": 852
+  },
+  "attribution": "Data from Semantic Scholar (https://www.semanticscholar.org) and OpenAlex (https://openalex.org).",
+  "papers": [
+    {
+      "title": "From ulcerative colitis to colorectal cancer: the brain-gut-microbiota axis as a driver of inflammation-to-cancer transition",
+      "authors": [
+        "Hong Gao",
+        "Man Yu",
+        "Nan-Nan Li",
+        "Si-Tong Wu",
+        "Ling-Feng Ma",
+        "Qing-Feng Wang",
+        "Li-Jiang Zhou",
+        "Li Yang"
+      ],
+      "venue": "Frontiers in Immunology",
+      "publication_date": "2026-12-09",
+      "doi": "10.3389/fimmu.2026.1884675",
+      "s2_paper_id": "ee9a7a878378024924e207de76e9b4d4ab54a4c2",
+      "openalex_id": "https://openalex.org/W7249761650",
+      "abstract": "Ulcerative colitis (UC) carries a cumulative risk of colitis-associated colorectal cancer (CAC) approaching 18% over 30 years, representing a 2–3-fold increase relative to the general population. The classical “inflammation–dysplasia–carcinoma” paradigm, centered on local oxidative DNA damage and sustained NF-κB/STAT3 activation, inadequately explains the marked inter-individual variability in cancer susceptibility among patients with comparable inflammatory burdens. Here we reframe UC-to-CAC progression through the brain–gut–microbiota axis, integrating neural, microbial, immunological, and epigenetic dimensions. At the microbial level, enrichment of tumorigenic species (Fusobacterium nucleatum, enterotoxigenic Bacteroides fragilis, pks+ Escherichia coli) and depletion of butyrate-producing commensals (Faecalibacterium prausnitzii, Roseburia spp., Akkermansia muciniphila) synergistically amplify mucosal inflammation and epithelial carcinogenesis via biofilm-mediated metabolic reprogramming. At the neuroimmune level, impaired vagal cholinergic anti-inflammatory signaling (α7nAChR–JAK2–STAT3) and inflammatory remodeling of the enteric nervous system jointly foster a pro-tumorigenic neuroinflammatory microenvironment. At the psychoneuroimmunological level, chronic stress activates the HPA axis and sympathetic β-adrenergic pathways, suppressing CD8+ T cell infiltration while expanding myeloid-derived suppressor cells and M2-polarized tumor-associated macrophages, thereby driving tumor immune evasion. These converging insults imprint durable yet reversible “epigenetic scars”—aberrant DNA methylation, histone modifications, and non-coding RNA dysregulation—that sustain carcinogenic risk beyond the resolution of inflammation. We further propose precision prevention strategies encompassing multi-omics risk stratification (microbiome, metabolome, and psychometric profiling; AUC estimates of approximately 0.75–0.85 are derived mainly from sporadic CRC classifiers and represent provisional benchmarks requiring prospective validation in dedicated UC-CAC cohorts), next-generation probiotics and fecal microbiota transplantation, vagus nerve stimulation, cognitive behavioral therapy/mindfulness-based stress reduction, and microbiota-augmented immune checkpoint inhibitor therapy. This framework advocates a paradigm shift from reductionist models toward systems-level, individualized cancer prevention in UC.",
+      "url": "https://www.semanticscholar.org/paper/ee9a7a878378024924e207de76e9b4d4ab54a4c2",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "adrenergic",
+        "cancer",
+        "carcinoma",
+        "cholinergic",
+        "nerve",
+        "neural",
+        "tumor",
+        "vagal",
+        "vagus"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Cholinergic signaling promotes neuroendocrine features and tumorigenesis of small cell lung cancer",
+      "authors": [
+        "Rachel A. Davis",
+        "Eleena Sherman",
+        "Garrett B. Scarpa",
+        "Shamsuddin A. Bhiyan",
+        "Mikaela Taylor",
+        "Jae-Ho Kim",
+        "Jalena Dinh",
+        "Kaylee Gentry",
+        "Emily Anderegg",
+        "Meghan Pinter",
+        "H. Hoffman",
+        "Alexis D. Franklin",
+        "Hannah C. Farnsworth",
+        "W. Renthal",
+        "H. Venkatesh"
+      ],
+      "venue": "bioRxiv",
+      "publication_date": "2026-12-16",
+      "doi": "10.64898/2026.12.10.773016",
+      "s2_paper_id": "332dc41a79ecbf9b8ece758aef6af212b3e9f6b3",
+      "openalex_id": "https://openalex.org/W7252542201",
+      "abstract": "Summary Small cell lung cancer (SCLC) is an aggressive malignancy whose neuroendocrine plasticity contributes to therapy resistance and disease progression, yet the microenvironmental cues that govern this cellular state remain poorly understood. SCLC is thought to arise from pulmonary neuroendocrine cells, sensory cells that reside in rare, specialized clusters called neuroepithelial bodies (NEBs) in close contact with peripheral nerves. Neural regulation of tumor biology has emerged across several malignancies, but whether specific nerve populations shape tumor cell state remains unknown. We previously demonstrated that unilateral vagotomy of a genetically engineered mouse model dramatically suppressed SCLC development, implicating the vagus nerve in tumor initiation. Here we define the role of cholinergic vagal signaling in maintenance of the neuroendocrine (NE) phenotype and early SCLC malignant transformation, using in vivo models together with in vitro co-culture systems. Co-culture with cholinergic neurons drove a pronounced shift toward an NE cell state in SCLC cells at the transcriptional, protein, electrical, and morphological levels, while disrupting this axis in vivo shifted tumors away from this state. Histological analysis demonstrated that cholinergic fibers were enriched in larger NEBs and in those that transformed into early SCLC lesions. Pharmacological blockade of nicotinic signaling disrupted NEB architecture and suppressed tumor progression, whereas inhaled nicotine, a non-mutagenic nicotinic agonist, was sufficient to accelerate the transition of genetically primed PNECs into SCLC. Together, these findings identify nicotinic cholinergic signaling as a regulator of neuroendocrine cell state, linking neural input to both tumorigenesis and the neuroendocrine programs that define this disease.",
+      "url": "https://www.semanticscholar.org/paper/332dc41a79ecbf9b8ece758aef6af212b3e9f6b3",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "cholinergic",
+        "nerve",
+        "neural",
+        "tumor",
+        "vagal",
+        "vagotomy",
+        "vagus"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Neural and neuroendocrine signaling in gynecologic cancers: sympathetic and sensory pathways",
+      "authors": [
+        "Xuan-Xuan Liu",
+        "Si-Yao Liu",
+        "Li Jing",
+        "Si-Cong Liu",
+        "Xiao-Yuan Lu"
+      ],
+      "venue": "Frontiers in Immunology",
+      "publication_date": "2026-12-11",
+      "doi": "10.3389/fimmu.2026.2038710",
+      "s2_paper_id": "5036e4a4613b4b77091b2e9af38f0763eeaab50d",
+      "openalex_id": "https://openalex.org/W7250407265",
+      "abstract": "Peripheral nerves are increasingly recognized as active components of the tumor microenvironment, where neurotransmitters, neuropeptides and neurotrophic signals influence malignant, stromal, vascular and immune cells. In gynecologic cancers, neural regulation is highly context dependent and differs across ovarian, cervical and endometrial malignancies. Ovarian cancer currently provides the strongest evidence for functional innervation and bidirectional tumor–nerve interactions, including adrenergic regulation of tumor progression, neurotrophic remodeling and sensory neural activity. Cervical cancer is increasingly characterized by tumor-driven neural remodeling, Schwann-cell plasticity and perineural invasion, with emerging links to molecular heterogeneity and immune context. In endometrial cancer, neuronal responsiveness has been demonstrated in coculture and receptor-based studies, although a fully defined in vivo neural circuit remains lacking. Direct neural control of antitumor immunity is less well established in gynecologic cancers than in other tumor models, and neural-associated signatures should not be interpreted as proof of neural causality. Clinical translation has focused primarily on β-adrenergic blockade, but current studies support feasibility rather than definitive therapeutic efficacy. Future work should define complete neural circuits by linking the neural source, mediator, receptor-expressing recipient cell and functional consequence, while incorporating spatial analysis and biomarker-based assessment of target engagement. These advances will be essential for determining whether tumor–nerve interactions represent clinically actionable vulnerabilities in gynecologic malignancies.",
+      "url": "https://www.semanticscholar.org/paper/5036e4a4613b4b77091b2e9af38f0763eeaab50d",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "adrenergic",
+        "cancer",
+        "nerve",
+        "neural",
+        "neuronal",
+        "perineural invasion",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Two histogenetically distinct primary pelvic cancers-cervical squamous cell carcinoma co-occurring with ovarian endometrioid-clear cell mixed carcinoma: a case report and literature review.",
+      "authors": [
+        "Xiang-Nan Zhang",
+        "Shuo Xu",
+        "Qian Du",
+        "Xin-Jun Li",
+        "Xiao-Yi Liu",
+        "Huan-Fen Zhao"
+      ],
+      "venue": "Frontiers in Medicine",
+      "publication_date": "2026-12-17",
+      "doi": "10.3389/fmed.2026.1993253",
+      "s2_paper_id": "f096456383ec4bfc14cd36729af63f2f54a05b59",
+      "openalex_id": "https://openalex.org/W7252731789",
+      "abstract": "Background\nMultiple primary cancer (MPC) is rare, accounting for only 1%-6% of gynecological malignancies; the coexistence of ovarian cancer and cervical cancer is extremely rare. Ovarian cancer can arise from endometriosis (EMs), predominantly as ovarian endometrioid carcinoma (OEC) and clear cell carcinoma (OCCC), but their mixed form is even rarer. We report a case of cervical squamous cell carcinoma (CSCC) with ovarian mixed carcinoma (OEC + OCCC). Based on complete clinical, imaging, pathological data and literature review, we discuss the pathogenesis, pathological differential diagnosis, treatment, and prognosis, aiming to improve recognition of synchronous dual-primary gynecological tumors and endometriosis-associated ovarian mixed carcinomas.\n\n\nCase presentation\nA 62-year-old postmenopausal female was admitted with lower abdominal pain, bloating, diarrhea, nausea and vomiting. Past history was unremarkable, with no family history. Laboratory tests revealed markedly elevated WBC(14.99 × 109/L), CA199 (>1,000 U/mL), CA125 (1,112 U/mL), and HE4 (1,418 pmol/L). Gynecological examination showed a 3 cm ulcerative lesion on the cervix and a palpated 8 cm mass in the left adnexa. Gynecological ultrasound, pelvic CT, and PET/CT all indicated a solid-cystic left adnexal mass suggestive of malignancy with intratumoral hemorrhage. Cervical biopsy confirmed CSCC. After the physician explained her condition and the necessity of the surgical treatment plan, she understood and consented to treatment; exploratory laparotomy was then performed. Exploratory laparotomy revealed a left adnexal mass extensively adherent to the appendix and a segment of the rectum. Radical resection of the uterus, bilateral adnexa, pelvic and para-aortic lymph nodes, omentum, appendix and involved rectal segment was performed. Postoperative pathology: 1. (Left ovary) Mixed carcinoma, 90%OEC+10% OCCC. 2. (Cervix) Moderately differentiated CSCC (maximum diameter approximately 3 cm), depth of invasion <1/3 of the cervical wall thickness, no definite lymphovascular tumor emboli or perineural invasion, no involvement of the left or right parametrial soft tissues or the vaginal wall margin. 3. No tumor metastasis in regional lymph nodes (0/23). 4. (Partial rectum and appendix) Well-differentiated glands and endometrioid-type stroma were identified on the serosa, suggestive of EMs, no carcinoma was detected. 5. No carcinoma was seen in the omental tissue. Postoperatively, the patient received albumin-bound paclitaxel, carboplatin, and bevacizumab. At 31-month follow-up, the patient remained well.\n\n\nConclusion\nThis case is highly unusual and clinically valuable, characterized by concurrent CSCC and ipsilateral ovarian EMs-derived mixed carcinoma (OEC + OCCC), a rare combination of synchronous dual-primary tumors with distinct pathogenic mechanisms, in which the ovarian neoplasm contains two histological subtypes. It demonstrates that HPV-driven oncogenesis and EMs-associated oxidative malignant transformation can independently coexist. Patient with a preoperative diagnosis of CSCC and markedly elevated tumor markers should be carefully evaluated to avoid misdiagnosing the ovarian lesion as cervical metastasis, which could modify surgical management and affect prognosis. This case provides valuable evidence for the pathological diagnosis, prognostic assessment, and individualized treatment of such synchronous dual-primary tumors.",
+      "url": "https://www.semanticscholar.org/paper/f096456383ec4bfc14cd36729af63f2f54a05b59",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "carcinoma",
+        "metastasis",
+        "neoplasm",
+        "perineural invasion",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Sympathetic Innervation Drives Osteosarcoma Progression via β-Adrenergic Pathways.",
+      "authors": [
+        "Zhen Wang",
+        "Cheng-Wei Cao",
+        "Ling-Feng Yu",
+        "Yu-Shu Zheng",
+        "Zi-Fu Huang",
+        "Xue-Lin Zhao",
+        "Yan-Hong Pei",
+        "Guo-Chao Zhou",
+        "Zhao-Hang Sun",
+        "Xin-Tong Ji",
+        "Nong Lin",
+        "Cheng-Xiong Xu",
+        "Meng Xu"
+      ],
+      "venue": "Cancer Letters",
+      "publication_date": "2026-12-16",
+      "doi": "10.1016/j.canlet.2026.219042",
+      "s2_paper_id": "7fb8674a85d013bc14dc9438e295dbfb313e49ab",
+      "openalex_id": "https://openalex.org/W7252608329",
+      "abstract": "Sympathetic innervation has emerged as a critical regulator of tumor progression, however, its role in osteosarcoma (OS) remains poorly defined. In this study, we demonstrate that intra-tumoral sympathetic nerve infiltration is a key driver of OS malignancy. Local sympathetic nerves denervation significantly attenuates tumor growth, bone destruction, and pulmonary metastasis. Mechanistically, norepinephrine (NE) released from sympathetic nerves terminals exerts dual pro-tumorigenic effects. In OS cells, NE promotes cancer stemness by activating the CREB-WNT2B-β-catenin axis via β2-adrenergic receptors (ADRB2). In macrophages, NE suppresses phagocytic capacity, migration and invasion while driving M2 polarization. In addition, NE upregulates CD24 expression in OS cells and SIGLEC10 expression in macrophages via ADRB2-CREB axis and ADRB1, respectively, thereby activating the immunosuppressive CD24-SIGLEC10 pathway. These findings establish a bidirectional neuro-immune regulatory circuit in which sympathetic nerves concurrently enhance cancer stemness and suppress macrophages-regulated immune responses, providing a mechanistic rationale for targeting β-adrenergic pathways as a therapeutic strategy for OS.",
+      "url": "https://www.semanticscholar.org/paper/7fb8674a85d013bc14dc9438e295dbfb313e49ab",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "adrenergic",
+        "cancer",
+        "denervation",
+        "metastasis",
+        "nerve",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Perineural invasion in colorectal cancer: clinical significance and tumor microenvironment",
+      "authors": [
+        "Ru Yang",
+        "Hai-Li Zhu",
+        "Chuang Qin",
+        "Yi-Chi Ping",
+        "Jing-Jing Wan"
+      ],
+      "venue": "BMC Gastroenterology",
+      "publication_date": "2026-12-14",
+      "doi": "10.1186/s12876-026-05711-7",
+      "s2_paper_id": "a8a5e0c6f9d9115a6f6b6a57baee27796b7c3990",
+      "openalex_id": "https://openalex.org/W7251927685",
+      "abstract": "Perineural invasion (PNI) is an established high-risk feature in colorectal cancer and is included in NCCN high-risk criteria. The primary aim of this study was to explore PNI-associated clinicopathological and tumor microenvironmental features using single-cell RNA sequencing; survival analyses were descriptive and not intended to re-evaluate the prognostic value of PNI. A retrospective analysis was performed on clinicopathological data from 231 colorectal cancer patients. Patients were stratified into PNI‑positive (PNI+) and PNI‑negative (PNI−) groups according to histological PNI status. Clinicopathological characteristics, overall survival (OS), and disease-free survival (DFS) were compared, and multivariable Cox regression was adjusted for available covariates. Single-cell RNA sequencing was performed on six surgical specimens (two PNI-positive and four PNI-negative); cell-type proportions were compared at the patient level, and all single-cell comparisons were exploratory. The incidence of PNI was 32.5% (75/231). Among patients with available data, PNI was associated with pathological T stage, overall clinical stage, tumor differentiation, and lymph node metastasis (all P < 0.05); however, pathological T stage was unknown in 30.7% of PNI-positive versus 8.3% of PNI-negative patients, and poorly differentiated tumors were more common in the PNI-negative group (69.2% vs. 50.7%). Univariable and multivariable Cox regression identified PNI as a risk factor for OS, and Kaplan–Meier survival analysis demonstrated significantly lower OS in the PNI‑positive group (log-rank P = 0.019). In exploratory single-cell analysis, B cells showed a nominally significant difference in PNI-positive tumors at the patient level (9.90% vs. 4.07%, P = 0.0015), whereas Schwann cells were numerically higher but not statistically significant (8.10% vs. 6.24%, P = 0.34). Neutrophils from PNI-negative tumors showed GO enrichment associations for terms related to phagocytosis and immune effector functions; however, these findings are descriptive and do not establish functional differences. PNI is closely associated with colorectal cancer progression and poor prognosis. Exploratory single-cell analyses suggested differences in neural-associated, stromal, and immune-cell composition in PNI-associated tumors, providing clues regarding potential tumor–nerve–immune interactions. The main incremental contribution of this study is the exploratory single-cell characterization of PNI-associated microenvironmental features. These findings are exploratory and hypothesis-generating and do not establish validated therapeutic targets or functional tumor–nerve–immune mechanisms.",
+      "url": "https://www.semanticscholar.org/paper/a8a5e0c6f9d9115a6f6b6a57baee27796b7c3990",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "metastasis",
+        "nerve",
+        "neural",
+        "perineural invasion",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Sub-chronic exposure to nano-Polystyrene induced alteration in neuro- transmission and neuropathy in rats: trials of restoration with Pumpkin oil",
+      "authors": [
+        "E. Abdellatif",
+        "D. Ahmed",
+        "E. Elsharkawy",
+        "M. F. Ali"
+      ],
+      "venue": "Assiut veterinary medical journal",
+      "publication_date": "2026-12-26",
+      "doi": "10.21608/avmj.2026.505444.2204",
+      "s2_paper_id": "c439136d8bc3142c45485c8b8d6434ccdb2413a5",
+      "openalex_id": "https://openalex.org/W7254780282",
+      "abstract": "The widespread environmental presence of nanoplastics has raised concern about their potential adverse effects on the nervous system. Among these contaminants, nano-polystyrene (NPS) particles can cross biological barriers, accumulate in neural tissues, and induce neurotoxicity through multiple molecular and cellular mechanisms. This study investigated the effects of subchronic NPS exposure on neurotransmission and neuropathological alterations in rats and evaluated the restorative role of pumpkin seed oil (PSO). Adult rats were divided into four groups: control, PSO-treated, NPS-exposed, and NPS plus PSO-treated. Over two months, animals received NPS at 30 mg/kg body weight, while PSO was administered at 4 mg/kg body weight. Neurotransmitters, acetylcholinesterase activity, tumor necrosis factor-alpha (TNF-α), and histopathological changes were assessed. NPS exposure significantly disturbed neurotransmitter homeostasis, including cholinergic and dopaminergic signaling, and markedly inhibited acetylcholinesterase activity. These neurochemical alterations were accompanied by increased oxidative stress, enhanced neuroinflammation, and structural brain damage, particularly in the hippocampus, as shown by neuronal degeneration, vascular congestion, and perivascular edema. PSO treatment markedly ameliorated these adverse effects by restoring antioxidant defenses, reducing lipid peroxidation, suppressing neuroinflammation, and preserving neuronal architecture. These protective effects may be attributed to the rich content of tocopherols, phenolic compounds, carotenoids, and unsaturated fatty acids in PSO. In conclusion, pumpkin seed oil shows promising restorative potential against NPS-induced neurotoxicity and may represent a valuable natural therapeutic strategy for mitigating nanoplastic-associated neurological damage.",
+      "url": "https://www.semanticscholar.org/paper/c439136d8bc3142c45485c8b8d6434ccdb2413a5",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cholinergic",
+        "neural",
+        "neuronal",
+        "neurotransmitter",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "A biomimetic mineralized nanomedicine disrupting neuroimmune crosstalk locally for enhanced immunotherapy and pain relief in hepatocellular carcinoma",
+      "authors": [
+        "Yong-Kang Xu",
+        "Jia-Yu Zeng",
+        "Ren-Jie Liang",
+        "Kan Liu",
+        "Chao Li",
+        "Shu-Min Fu",
+        "Bo-Yi Dai",
+        "Jia-Jia Xiang",
+        "Sheng-Lan Huang",
+        "Dan Li",
+        "Y. Mao",
+        "Kai Shang",
+        "Wen-Cheng Wu",
+        "Jian-Bing Wu"
+      ],
+      "venue": "Journal of Nanobiotechnology",
+      "publication_date": "2026-12-20",
+      "doi": "10.1186/s12951-026-05374-2",
+      "s2_paper_id": "2a82449c92ce01e21437102855870fcef2ef2153",
+      "openalex_id": "https://openalex.org/W7253198309",
+      "abstract": "Aberrant neural innervation and an immunosuppressive tumor microenvironment (TME) are hallmarks of hepatocellular carcinoma (HCC) that severely restrict immunotherapy efficacy and lead to intractable cancer pain. To address this, we developed a biomimetic mineralized nanomedicine, M-RTX@ZnCaP, consisting of the resiniferatoxin (RTX) payload and the ZnCaP mineral carrier, whose released Ca²⁺ and Zn²⁺ ions exert combined biological antitumor effects. This system targets both tumor cells and sensory nerve endings, triggering ICD driven by the combined actions of Ca²⁺ and Zn²⁺ and regulating TRPV1⁺ nociceptors. It thereby blocks CGRP-dependent neurogenic immunosuppression, reprograms TAMs from the M2 phenotype toward the M1 phenotype and enhances cytotoxic T-cell infiltration. When combined with anti-PD-L1 therapy, M-RTX@ZnCaP effectively inhibited tumor growth, prolonged survival, and alleviated cancer pain. Collectively, these findings suggest that this nanoplatform remodels the immunosuppressive TME while exerting durable analgesic effects, providing a promising strategy to enhance immunotherapy efficacy against HCC.",
+      "url": "https://www.semanticscholar.org/paper/2a82449c92ce01e21437102855870fcef2ef2153",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "carcinoma",
+        "nerve",
+        "neural",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "[PIEZO1 promotes perineural invasion of pancreatic cancer by activating ERK1/2 signaling].",
+      "authors": [
+        "Xiao-Fei Wang",
+        "Zhen-Chao Gao",
+        "Xin-Long Chen",
+        "W. Qian",
+        "Z. Wang",
+        "Si-Mei Zhang"
+      ],
+      "venue": "Nan fang yi ke da xue xue bao = Journal of Southern Medical University",
+      "publication_date": "2026-12-20",
+      "doi": "10.12122/j.issn.1673-4254.2026.12.18",
+      "s2_paper_id": "7a82ec622fb7900ba0885168fd937c618937b276",
+      "openalex_id": "https://openalex.org/W7254515557",
+      "abstract": "OBJECTIVES: To investigate the role of Piezo-type mechanosensitive ion channel component 1 (PIEZO1) in perineural invasion (PNI) of pancreatic cancer and its regulatory mechanism. METHODS: Human pancreatic cancer tissues were collected for detecting PIEZO1 expression using HE staining, immunohistochemistry, and multiplex immunofluorescence staining, and its correlation with nerve growth factor (NGF) expression was analyzed. Dorsal root ganglia from neonatal rats were co-cultured with PANC-1 cells, and the cell invasion index (α/γ) and nerve growth index (β/γ) were used to evaluate PNI. Oris migration assay and a nude mouse model of sciatic nerve injection of PANC-1 cells with or without PIEZO1 knockdown were used to explore the role of PIEZO1 in PNI of pancreatic cancer. RESULTS: PIEZO1 expression was significantly increased in pancreatic cancer tissues (n=70) compared with the adjacent tissues (n=20) and showed a significant positive correlation with NGF expression (P<0.0001) as confirmed by multiplex immunofluorescence staining (P=0.0015). In the co-culture system, PIEZO1 knockdown significantly attenuated growth of rat dorsal root ganglia and PANC-1 cell migration, while PIEZO1 activation enhanced both nerve growth and cancer cell migration. PIEZO1 knockdown obviously reduced ERK1/2 phosphorylation, while Yoda1 treatment significantly enhanced ERK1/2 phosphorylation, and this latter effect was partially reversed by the ERK1/2 inhibitor SCH772984. SCH772984 treatment significantly reduced nerve growth and cancer cell migration and partially reversed the effects of Yoda1 for enhancing nerve growth and cell invasion. In the nude mouse models, PIEZO1 knockdown or ERK inhibition significantly suppressed tumor growth along the nerves, reduced intratumoral vessels, and lowered NGF and p-ERK expressions in the tumor tissues. CONCLUSIONS: PIEZO1 promotes PNI of pancreatic cancer by activating the ERK1/2 signaling pathway.",
+      "url": "https://www.semanticscholar.org/paper/7a82ec622fb7900ba0885168fd937c618937b276",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "nerve",
+        "nerve growth factor",
+        "perineural invasion",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Microscale Intraoperative Electrocorticography and Tumor-Associated Epilepsy: Signatures of Hyperexcitability at the Infiltrative Margin of IDH-Mutant Gliomas",
+      "authors": [
+        "B. Hsueh",
+        "T. Nelson",
+        "P. Hadar",
+        "Roberto Ciordia",
+        "Ipsita Das",
+        "B. Coughlin",
+        "A. Bush",
+        "M. Vissani",
+        "Jasmine F. Zou",
+        "Daniel R. Cleary",
+        "Kelly Collins",
+        "A. Raslan",
+        "S. Dayeh",
+        "Sharona Ben-Haim",
+        "G. Cosgrove",
+        "A. Golby",
+        "O. Arnaout",
+        "Weny"
+      ],
+      "venue": "Stereotactic and Functional Neurosurgery",
+      "publication_date": "2026-12-16",
+      "doi": "10.1159/sfn/aeuag019.265",
+      "s2_paper_id": "bcc821e6a58044bb03484ab077cc9f51413c251d",
+      "openalex_id": "https://openalex.org/W7252623815",
+      "abstract": "\n \n \n Seizures are common clinical features of intra-axial brain tumors. Tumor associated epilepsy likely manifests distinct local circuit properties from other forms of lesional/non-lesional epilepsy, however the mechanisms of this distinction are not fully understood. Recent work in cancer neuroscience has revealed molecular mechanisms that link neuronal activity to tumor proliferation, and vice versa - that tumor class-specific mechanisms can modulate surrounding neural circuitry and give rise to hyperactivity and epileptogenesis.\n \n \n \n We performed high-resolution intraoperative electrophysiological recordings in over 100 patients across four major academic medical centers (MGH, BWH, UCSD, OHSU) using clinical monitoring strips (6-8 channels, 10mm spacing), meso-scale ECoG strips (64-128 channels, 3mm spacing), and high-density uECoG thin-film electrodes (1024 channels, 30-400µm spacing), including resection cases from epilepsy, IDH-mutant glioma, IDH-wildtype glioma, and metastases, as well as controls from DBS cases. Electrophysiological signatures, including spectral power analysis and interictal discharges, were measured and mapped to pre-op MRI in relation to the resection (seizure focus or tumor) using computer vision-based computational pipelines.\n \n \n \n There were no device-related adverse events. While clinical monitoring strips (6-8 channels, 10mm spacing) were insufficient to reliably discriminate regional differences in high gamma power, interictal discharges, or other electrophysiological features across multiple pathologies, use of meso-scale strips and high-resolution thin-film electrodes revealed increased high gamma power in the infiltrative margin of IDH-mutant gliomas which increased with distance away from the tumor.\n \n \n \n Meso- and microscale ECoG devices enabled significantly higher resolution sampling of perilesional physiology, which revealed spatially-variant changes in high gamma power and other spectral measures linked to hyperexcitation most prominently in the infiltrative margin of IDH-mutant gliomas. The IDH mutation, and the resulting oncometabolite 2-hydroxyglutarate, may represent a tumor-type specific mechanism of perilesional neuronal hyperexcitability.\n",
+      "url": "https://www.semanticscholar.org/paper/bcc821e6a58044bb03484ab077cc9f51413c251d",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "cancer neuroscience",
+        "neural",
+        "neuronal",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Multilevel remodeling of sensory and sympathetic nerves in cancer and neural regulation of the tumor immune microenvironment",
+      "authors": [
+        "Yuan-Zhen Yang",
+        "Chao-Yang Zhang",
+        "Yu Wang",
+        "Dan Liu",
+        "Ya-Jun Peng",
+        "Jia-Yue Zhao",
+        "N. Lamichhane",
+        "Gao-Yong Hu",
+        "Yi Guo",
+        "Zhi-Fang Xu"
+      ],
+      "venue": "Frontiers in Immunology",
+      "publication_date": "2026-12-15",
+      "doi": "10.3389/fimmu.2026.2024435",
+      "s2_paper_id": "fa7c802229dbee9a36a0206786a8127411d5c338",
+      "openalex_id": "https://openalex.org/W7252441426",
+      "abstract": "Bidirectional crosstalk between tumors and the nervous system is an important mechanism that shapes the tumor microenvironment by remodeling the structure and function of sensory and sympathetic nerves, while neural signals influence tumor progression by regulating immune cell infiltration, function, and spatial distribution. Previous studies have focused on individual nerve types, with limited integration of local sensory–sympathetic crosstalk, functional connections, and differences in immune regulation. Using a sensory–sympathetic coupling framework, this review summarizes tumor-induced structural and functional neural remodeling, examines local crosstalk and its consequences for tumor progression, compares the effects of sensory and sympathetic signaling on shared immune cell targets, and evaluates the therapeutic evidence for interventions targeting neural signaling. Both types of signaling can impair the function of cluster of differentiation 8-positive T cells, but their overall immune effects are model dependent, varying with cancer type, neuronal subset, receptor subtype, and target cell. Whether local sensory–sympathetic crosstalk mediates immune changes through altered neural activity and transmitter release remains to be established. Recently identified circuits linking sensory input, central integration, and sympathetic output in a mouse model of lung adenocarcinoma extend this framework to immune regulation through functionally interdependent neural pathways. This finding suggests that local tumor immunosuppression may also be sustained by upstream sensory inputs and centrally mediated sympathetic outputs. Early clinical studies have explored β-blockers in combination with immune checkpoint inhibitors, while the immune benefits of calcitonin gene-related peptide receptor antagonism and sensory nerve interventions are supported mainly by preclinical evidence. Future studies should distinguish local neural effects from systemic stress responses, establish shared and cancer-specific features of sensory–sympathetic coupling, and stratify patients according to cancer type and target pathway characteristics. These efforts should determine the added benefit of combining neural interventions with immunotherapy while preserving normal physiological functions and potentially protective neural effects.",
+      "url": "https://www.semanticscholar.org/paper/fa7c802229dbee9a36a0206786a8127411d5c338",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "nerve",
+        "neural",
+        "neuronal",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Aggressive metastatic squamous cell carcinoma in a thoroughbred mare during gestation and the postpartum period: case report",
+      "authors": [
+        "Juliana de Moura Alonso",
+        "Aline Cristine de Moraes Muhlbauer",
+        "G. C. Medeiros",
+        "A. T. Ramos",
+        "R. Piccoli",
+        "F. Zimermann",
+        "F. A. Costa",
+        "A. Goetten",
+        "Iggor Frederico Ortlieb",
+        "Igor Aristides de Souza",
+        "M. Barreta",
+        "L. Teixeira"
+      ],
+      "venue": "Veterinary research communications",
+      "publication_date": "2026-12-14",
+      "doi": "10.1007/s11259-026-11671-w",
+      "s2_paper_id": "e0f224937f8f70f9048e5ac1cdeafef41f613b29",
+      "openalex_id": "https://openalex.org/W7251740043",
+      "abstract": "Equine squamous cell carcinoma (SCC) is a prevalent cutaneous neoplasm capable of aggressive local invasion and regional or systemic metastasis. A 10-year-old Thoroughbred mare in late gestation (8 months) was presented with swelling in the right temporal and parotid regions. Eleven months earlier, the mare had undergone excision of the third eyelid of the right eye due to SCC. Physical examination revealed reactive submandibular lymph nodes and two firm, adherent nodules located in the right temporal (2.6 cm in diameter) and parotid regions (10.3 × 6.9 × 5.5 cm). Radiographic examination showed no associated bone lesions, while ultrasonography revealed heterogeneous and highly vascularized nodules. Hematological analysis showed erythrocytosis, thrombocytosis and neutrophilia, with no biochemical abnormalities detected. Fine-needle aspiration cytology was suggestive of SCC. Due to advanced pregnancy, clinical monitoring without surgical or chemotherapeutic intervention was chosen. After foaling, the mare returned with marked clinical deterioration, including weight loss, apathy, nasal discharge, severe dyspnea, and right facial nerve paralysis. Emergency tracheostomy and antimicrobial and anti-inflammatory therapy were instituted, allowing temporary clinical stabilization and nursing of the foal until one month of age. Given the severity of the condition and foal adaptation to solid feed, euthanasia was elected. Post-mortem examination revealed multiple nodules distributed throughout the body, including the right facial region, mandibular area, periocular tissue, trachea, esophagus, thoracic cavity, and cervical muscles. Histopathology confirmed a well-differentiated SCC. This report demonstrates the aggressive metastatic behavior of ocular adnexal SCC and highlights how the physiological, metabolic, and endocrine changes associated with late gestation and the postpartum period can dramatically accelerate tumor progression and systemic dissemination.",
+      "url": "https://www.semanticscholar.org/paper/e0f224937f8f70f9048e5ac1cdeafef41f613b29",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "carcinoma",
+        "metastasis",
+        "neoplasm",
+        "nerve",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Perineural invasion in rare cervical malignancies: clinicopathologic evidence and tumor–nerve biology",
+      "authors": [
+        "Dian-Chao Lin",
+        "Zhen Zheng",
+        "Hao-Yu Wang",
+        "Reyilanmu Maisaidi",
+        "Duan-Cheng Tian",
+        "Y. Xiang"
+      ],
+      "venue": "Frontiers in Oncology",
+      "publication_date": "2026-12-11",
+      "doi": "10.3389/fonc.2026.2034481",
+      "s2_paper_id": "59c6f94ef6ec0af9fec10f5ae831479a3ad3c38c",
+      "openalex_id": "https://openalex.org/W7250353207",
+      "abstract": "Perineural invasion (PNI) is a route of local tumor spread in which malignant cells enter, surround, or track along nerves. Evidence in cervical cancer is derived mainly from mixed cohorts dominated by squamous cell carcinoma, whereas uncommon histologic types are represented by small retrospective series and case reports. We conducted a narrative review with structured searches of PubMed/MEDLINE and Europe PMC, supplemented by backward citation searching, through 11 November 2026. Direct subtype-level evidence was found most consistently for gastric-type endocervical adenocarcinoma (GEA), high-grade neuroendocrine carcinoma of the cervix (HGNECC), clear cell carcinoma, mesonephric adenocarcinoma, and adenoid cystic carcinoma (ACC). GEA had the largest amount of subtype-resolved quantitative evidence, although estimates were heterogeneous: PNI occurred in 9/34 and 23/33 tumors in two surgical cohorts, while a four-center study recorded ‘nerve invasion’ in 26 of 94 patients with known status (27.7%); status was unknown in 30 of 124 patients. HGNECC data were discordant. A Fujian Cancer Hospital series reported PNI in 3 of 108 surgically treated cervical neuroendocrine tumors, without specifying the histology of the three positive tumors; a separate 98-patient HGNECC cohort reported an overall-survival hazard ratio of 5.21; and a 2026 study recorded ‘nerve invasion’ in 271/294 patients without defining the microscopic criterion. Clear cell carcinoma showed PNI in 2/16 cases, mesonephric adenocarcinoma remained case-based, and cervical ACC showed characteristic neurotropism without a quantified independent prognostic effect. Differences in sampling, terminology, and pathology review preclude pooled incidence estimates. Cervical cancer-wide models implicate Schwann-cell reprogramming, chemokine and neurotrophin signaling, and tumor-derived extracellular vesicles, but none has been validated in an individual rare histology. PNI should be reported consistently, but current evidence does not support transferring prognostic estimates from conventional cervical cancer to rare subtypes or using PNI alone to select treatment.",
+      "url": "https://www.semanticscholar.org/paper/59c6f94ef6ec0af9fec10f5ae831479a3ad3c38c",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "carcinoma",
+        "nerve",
+        "perineural invasion",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Rare Symptomatic Presentation of Pituitary Metastasis From Prostate Cancer.",
+      "authors": [
+        "Eva Mahajan",
+        "O. Appana",
+        "Lucas Yanes",
+        "Emmanuel Appiah-Kubi",
+        "Sumina Goel"
+      ],
+      "venue": "Clinical Nuclear Medicine",
+      "publication_date": "2026-12-29",
+      "doi": "10.1097/rlu.0000000000006903",
+      "s2_paper_id": "e1e34b7af0639515ccdceb9c2a16270d8a5c8683",
+      "openalex_id": "https://openalex.org/W7255223554",
+      "abstract": "Pituitary metastasis from prostate carcinoma is exceedingly rare and may mimic primary sellar pathology. We present a 74-year-old man with oligometastatic prostate cancer who developed headaches, visual disturbances, and left oculomotor nerve palsy. Prostate-specific membrane antigen (PSMA) PET/CT demonstrated intense focal uptake in the sellar region, with MRI revealing a corresponding sellar/suprasellar mass. Histopathologic examination confirmed metastatic prostate carcinoma. The patient underwent surgical debulking followed by fractionated stereotactic radiotherapy. This case highlights the importance of correlating atypical pituitary PSMA uptake with clinical findings, anatomic imaging, and histopathology to distinguish metastasis from benign sellar lesions.",
+      "url": "https://www.semanticscholar.org/paper/e1e34b7af0639515ccdceb9c2a16270d8a5c8683",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "carcinoma",
+        "metastasis",
+        "nerve"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Norepinephrinylation: A stress-responsive monoamine modification that rewires PP2A conformational selection to drive tumorigenesis.",
+      "authors": [
+        "Chun-Xiao Zhu",
+        "Yang Tang",
+        "Min-Quan Li",
+        "Zhang-Ting Zhao",
+        "Yan-Tao Duan",
+        "Jun-Ping Bai",
+        "Shan Zhang",
+        "Xin-Wen Chen",
+        "Xiao-Wei Wang",
+        "Hui Liu",
+        "Yan Meng",
+        "Zhi-Fa Cao",
+        "Mei-Hang Du",
+        "Meng-Jiao Ma",
+        "Yi Han",
+        "Lu-Yang Tian",
+        "Yi-Ming Zhang",
+        "Wen-Jia Wang",
+        "Wei Kang",
+        "S. Jiao",
+        "Chao Dong",
+        "Zhao-Cai Zhou",
+        "Li-Wei An"
+      ],
+      "venue": "Protein & Cell",
+      "publication_date": "2026-12-28",
+      "doi": "10.1093/procel/pwag094",
+      "s2_paper_id": "c2e13db889adc9d0f440a5682a2fd90c93246e82",
+      "openalex_id": "https://openalex.org/W7254921565",
+      "abstract": "Protein monoaminylation has emerged as a critical post-translational modification (PTM) linking neurotransmitter biology to cellular regulation. However, the full spectrum of endogenous monoamine-derived PTMs remains largely unexplored. Here, we identify norepinephrine (NE) as a bona fide monoamine substrate of transglutaminase 2 (TGM2), thereby characterizing a previously poorly understood monoaminylation event that we term norepinephrinylation (NEylation). NEylation competes with established monoaminylation marks, including dopaminylation and serotonylation, for a shared TGM2 pool, suggesting a coordinated regulatory landscape. Using a bioorthogonal clickable NE probe combined with endogenous site-level mapping, we define a tumor-enriched norepinephrinylome in gastric cancer (GC) that converges on oncogenic networks, with the PP2A scaffold subunit (PP2Aa) emerging as a central hub. Mechanistically, NEylation of PP2Aa at two conserved residues, Q288 and Q402, induces a conformational compaction of its HEAT-repeat solenoid. This remodeling selectively promotes assembly with the catalytic C subunit and the oncogenic STRN3 regulatory subunit while disfavoring the tumor-suppressive B55 subunit, thereby rewiring PP2A holoenzyme composition, enhancing phosphatase activity, and redirecting substrate specificity toward pro-tumorigenic signaling. Functionally, this NE-TGM2-PP2A NEylation axis drives GC cell proliferation, migration, and invasion in vitro and tumor growth in vivo. Collectively, our findings expand the monoaminylation repertoire and reveal that NE, beyond its classical neurotransmitter role, acts as a direct covalent modifier that remodels protein complexes. The PP2Aa NEylation axis represents a mechanistic link between adrenergic stress and tumor growth, offering a potential therapeutic vulnerability in GC.",
+      "url": "https://www.semanticscholar.org/paper/c2e13db889adc9d0f440a5682a2fd90c93246e82",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "adrenergic",
+        "cancer",
+        "neurotransmitter",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Emergency Versus Elective Surgery in Colorectal Adenocarcinoma: A Single-center Clinicopathological Cohort Study",
+      "authors": [
+        "Berkan Acar",
+        "A. Muhtaroğlu",
+        "T. Kesi̇ci̇oğlu",
+        "E. Yılmaz",
+        "M. Yıldız",
+        "Y. Çeki̇ç"
+      ],
+      "venue": "In Vivo",
+      "publication_date": "2026-12-28",
+      "doi": "10.21873/invivo.14474",
+      "s2_paper_id": "c4c05df17c245c4a666e39d0ddc72c327e7927e8",
+      "openalex_id": "https://openalex.org/W7254915861",
+      "abstract": "Background/Aim: Emergency colorectal cancer surgery is undertaken under time constraints, but its relationship with pathological tumor burden remains incompletely defined. We compared clinicopathological characteristics after emergency and elective resection for colorectal adenocarcinoma. Patients and Methods: This retrospective single-center cohort included 197 patients: 66 underwent emergency surgery and 131 elective resection. Categorical variables were compared using chi-square, Fisher’s exact or fixed-margin Monte Carlo tests, and continuous variables using the Mann-Whitney U-test. Univariable odds ratios were calculated. Parsimonious logistic regression models adjusted selected pathological outcomes for age, sex and tumor sidedness. Results: Age, sex, comorbidity and tumor sidedness were similar. Emergency surgery was associated with pT3-4 disease (97.0% vs. 78.6%; p<0.001), pT4 disease (21.2% vs. 5.3%; p<0.001), nodal metastasis (60.6% vs. 41.2%; p=0.010), pathological M1 disease (21.2% vs. 6.9%; p=0.003), and stage III-IV disease (66.7% vs. 43.5%; p=0.002). Poor differentiation, lymphovascular invasion and perineural invasion were also more frequent. After adjustment, emergency surgery remained associated with pT3-4 disease, pT4 disease, nodal metastasis, stage III-IV disease, lymphovascular invasion, and perineural invasion. Conclusion: Emergency surgery in colorectal cancer was associated with more advanced stage and adverse histopathological features at resection. Surgical urgency should alert the multidisciplinary team to the higher frequency of adverse pathological features and support timely postoperative multidisciplinary assessment, while recognizing that this retrospective study cannot establish causality.",
+      "url": "https://www.semanticscholar.org/paper/c4c05df17c245c4a666e39d0ddc72c327e7927e8",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "metastasis",
+        "perineural invasion",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Clinicopathological Characteristics of Parathyroid Neoplasms: Analysis of 179 Patients",
+      "authors": [
+        "Abdulwahid M. Salih",
+        "Mohammed Namiq Amin",
+        "A. Qadir",
+        "Shalaw A. Nasraldeen",
+        "H. Fatih",
+        "A. Hassan",
+        "Daroo A. Kareem",
+        "H. Abdalla",
+        "S. Jamal",
+        "M. Rifaat",
+        "Asan Fadhil Younis",
+        "Bashdar B. Mahmood"
+      ],
+      "venue": "Judi Clinical Journal",
+      "publication_date": "2026-12-26",
+      "doi": "10.70955/jcj.2026.12",
+      "s2_paper_id": "816d18e05aa5ed01bd5e6562c50fd846e8279d5c",
+      "openalex_id": "https://openalex.org/W7254773579",
+      "abstract": "Abstract\nIntroduction: Regional evidence on the clinical spectrum and surgical outcomes of parathyroid neoplasms remains limited. This study characterizes their clinicopathological features at a single center.\nMethods: Consecutive patients undergoing resection of histopathologically confirmed parathyroid neoplasms between September 2020 and February 2026 were identified through hospital registry and histopathology database searches. Records lacking confirmation or sufficient clinical information and duplicates were excluded.\nResults: Among 179 patients, mean age was 49.6 ± 13.7 years and 82.1% were female. Presentation was incidental in 52.0% and symptomatic in 48.0%. Conventional parathyroid adenomas accounted for 97.2% of lesions and atypical parathyroid tumors for 2.8%. Concomitant papillary thyroid carcinoma was identified in 29 of 179 patients (16.2%) overall and in 29 of 98 patients with available thyroid histology (29.6%). Parathyroid size correlated positively with preoperative parathyroid hormone (Spearman ρ = 0.528, 95% CI 0.380–0.651) and calcium (ρ = 0.334, 95% CI 0.160–0.482). Median parathyroid hormone decreased from 204.2 to 35.2 pg/mL and calcium from 11.0 to 9.4 mg/dL postoperatively (both p < 0.001). At last follow-up (median 8 months; range 0.1–61), 123 of 150 patients with postoperative calcium measurements (82.0%) were normocalcemic; only 95 of 157 (60.5%) had at least 6 months of follow-up.\nConclusion: Parathyroid neoplasms show diverse clinical presentations. Larger lesions may be associated with higher parathyroid hormone and calcium levels. Concomitant thyroid disease, including malignancy, should not be overlooked.\nIntroduction\nPrimary hyperparathyroidism is a common endocrine disorder of calcium metabolism characterized by hypercalcemia and elevated or inappropriately normal parathyroid hormone concentrations [1]. It results from autonomous hormone secretion by one or more parathyroid glands. An intrinsic parathyroid lesion is almost always responsible: a solitary benign adenoma accounts for approximately 85% of cases, multiglandular disease and hyperplasia account for most of the remainder, and carcinoma accounts for fewer than 1% [2]. The disorder is approximately three times more common in women than in men, and its incidence increases with age; most cases occur in postmenopausal women in the sixth decade of life [3,4]. The parathyroid glands were among the last human organs to be described. Since the first parathyroidectomy in 1925, understanding of primary hyperparathyroidism has advanced from a predominantly clinical concept to one defined biochemically and, more recently, molecularly [5]. A parathyroid adenoma is a monoclonal neoplasm. Somatic inactivation of MEN1 and overexpression of cyclin D1 are the most firmly established molecular drivers of sporadic disease, whereas CDC73 alterations are more strongly associated with parathyroid carcinoma and hereditary tumors [2,6]. A minority of cases occur in inherited syndromes, including multiple endocrine neoplasia and hyperparathyroidism-jaw tumor syndrome. External neck irradiation, long-term lithium exposure, and chronically low calcium intake have also been reported as acquired risk factors [3,7]. The recognized clinical spectrum of primary hyperparathyroidism has broadened in recent decades. In settings where serum calcium is measured routinely, the disease is now often mild and detected incidentally; overt symptomatic disease remains more common where biochemical screening is less widely available [8,9]. The histopathologic spectrum extends from conventional parathyroid adenoma to atypical parathyroid tumor of uncertain malignant potential and overt parathyroid carcinoma [7,10]. Despite the frequency of primary hyperparathyroidism, large cohorts describing its clinical, biochemical, and pathologic features have been reported predominantly from high-income Western centers. Comparatively few data are available from settings where symptomatic disease remains common, and localization practices may differ [8,9]. This study therefore evaluated the clinicopathological characteristics and outcomes of parathyroid neoplasms in a single center to contribute regional evidence on disease presentation and outcome. For manuscript preparation, candidate references were also screened against non-recommended journal lists, and sources appearing on those lists were excluded from citation [11].\nMethods\nStudy Design and Setting\nThis retrospective cohort study included consecutive patients treated at the Head and Neck Surgery Department of Smart Health Tower. All patients who underwent parathyroid or thyroid surgery or had an incidental finding of a parathyroid neoplasm between September 2020 and February 2026 were considered for inclusion.\nData Sources\nTwo institutional data sources were searched: the hospital registry and the histopathology department database. Both sources were searched systematically for the entire study period using procedure codes and pathology terms related to parathyroidectomy and parathyroid neoplasms, including combined thyroid-parathyroid procedures. This dual-source strategy was used because reliance on operative coding alone could omit cases in which a parathyroid lesion was identified only on final histopathologic examination. Records retrieved from either source were merged and screened for duplicate patient identifiers.\nInclusion Criteria\nPatients were eligible for inclusion if they met both of the following criteria: A) They underwent surgical resection of a parathyroid lesion at the study institution during the defined study period. B) A parathyroid neoplasm was confirmed by histopathologic examination of the resected thyroid or parathyroid specimen.\nExclusion Criteria\nPatients or records were excluded if any of the following conditions applied: A) The clinical record was incomplete to an extent that precluded extraction of the predefined core study variables. B) Histopathologic confirmation of a parathyroid lesion was absent or inconclusive.\nStudy Selection Process\nThe initial dataset comprised 191 eligible records. Duplicate entries represented 12 patient identifiers. To ensure that each patient contributed only once and to avoid propagating unverified discrepancies, all records associated with these 12 identifiers were excluded, yielding a final analytic cohort of 179 patients.\nData Items\nA structured, de-identified data collection form was used to abstract the following variables from each record: demographic variables (age at operation and sex), clinical presentation, classified a priori as incidental (detected through biochemical or radiologic evaluation performed for an unrelated indication or unexpectedly identified on postoperative histopathologic examination of thyroidectomy specimens) or symptomatic. The 18 patients whose parathyroid lesions were identified exclusively through thyroid histopathology were classified as incidental. Presenting complaints were recorded verbatim and subsequently grouped as cervical (neck swelling, neck pain, or voice change), musculoskeletal (generalized body aches), renal (flank pain or urolithiasis), and constitutional (weight loss or fatigue). Symptom duration before presentation was converted to months. Medical background included medical history, family history of endocrine disease, and smoking status. Biochemical variables were serum parathyroid hormone and total serum calcium concentrations measured preoperatively and during postoperative follow-up. Imaging variables included findings from high-resolution cervical ultrasonography of the parathyroid and thyroid glands, thyroid nodule characteristics and Thyroid Imaging Reporting and Data System (TI-RADS) category, and nodule dimensions. The thyroid nodules were categorized according to the American College of Radiology TI-RADS. All examinations were performed by a dedicated specialist with more than 15 years of experience in cervical ultrasonography to reduce operator-related variability. Operative data consisted of the procedure performed, categorized as parathyroidectomy alone, parathyroidectomy with thyroid lobectomy, parathyroidectomy with total thyroidectomy, or thyroidectomy alone. Histopathologic data included histologic diagnosis; number, laterality, and anatomic location of the resected gland, including ectopic sites; focality; greatest tumor dimension; and individual atypical features, including capsular invasion, vascular invasion, coagulative necrosis, cytologic atypia, and mitotic count. When concomitant thyroid malignancy was identified, histologic subtype, focality, size, lymphovascular and perineural invasion, extrathyroidal extension, capsule status, and regional lymph node status were also recorded. Postoperative variables were reported as postoperative pharmacologic management including oral calcium and active vitamin D analog supplementation, duration of follow-up, and status at the final follow-up visit.\nPreoperative Diagnostic Assessment\nPatients were included on the basis of histopathologic confirmation of a parathyroid neoplasm rather than uniform preoperative biochemical confirmation of primary hyperparathyroidism. For patients evaluated preoperatively for suspected parathyroid disease, the clinical diagnosis was considered as documented in the medical records. In 18 patients, the parathyroid lesion was identified only on histopathologic examination of a thyroid specimen (2 after thyroid lobectomy and 16 after total thyroidectomy); these patients had no preoperative biochemical diagnosis of primary hyperparathyroidism. Preoperative parathyroid hormone measurements were unavailable in 48 patients (26.8%), and preoperative total calcium measurements were unavailable in 31 patients (17.3%). Consequently, biochemical confirmation of primary hyperparathyroidism and exclusion of secondary causes of parathyroid hormone elevation could not be independently verified in all patients.\nBiochemical Asses",
+      "url": "https://www.semanticscholar.org/paper/816d18e05aa5ed01bd5e6562c50fd846e8279d5c",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "carcinoma",
+        "neoplasm",
+        "perineural invasion",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "[Association of the endoscopic obstruction phenotype with severe gastrointestinal events during neoadjuvant therapy and long-term outcomes in non-metastatic mid-low rectal cancer: a single-center retrospective study].",
+      "authors": [
+        "Wenjun Jiang",
+        "S.-H. Li",
+        "S.-Y. Li",
+        "L. Ji",
+        "C. Xin",
+        "Chia-Ming Zhang",
+        "Shen-Ying Zheng",
+        "W. Zhang",
+        "Z. Lou"
+      ],
+      "venue": "Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery",
+      "publication_date": "2026-12-25",
+      "doi": "10.3760/cma.j.cn441530-20260121-00051",
+      "s2_paper_id": "97c23ff57ef54f14d0718df3d9f97abe69d7aef8",
+      "openalex_id": "https://openalex.org/W7254357483",
+      "abstract": "Objective: To investigate the associations of the endoscopic obstruction (eOB) phenotype with clinicopathological characteristics, severe gastrointestinal events during neoadjuvant therapy (NAT), and long-term outcomes in patients with mid-low rectal cancer without distant metastasis at initial diagnosis. Methods: This was a single-center retrospective cohort study. The clinicopathological and follow-up data of 179 patients with mid-low rectal adenocarcinoma were collected; all patients were newly diagnosed at the First Affiliated Hospital of Naval Medical University between January 2019 and March 2020, had an inferior tumor margin ≤10 cm from the anal verge, received NAT, and had no distant metastasis. According to whether a standard adult colonoscope could pass through the tumor stricture to reach the proximal bowel lumen, patients were divided into the eOB group (46 cases) and the non-eOB group (133 cases). The primary outcome was severe gastrointestinal events during NAT, defined as severe gastrointestinal events that were related to the primary tumor and required unplanned emergency hospitalization treatment, emergency surgery, or interventional management, occurring after the initiation of any NAT and before the completion or premature discontinuation of planned NAT. Secondary outcomes were long-term prognosis, including overall survival and event-free survival. Results: The proportions of patients with baseline carcinoembryonic antigen ≥5 μg/L [67.4% (31/46) vs. 33.8% (45/133)], short-course neoadjuvant radiotherapy [30.8% (8/26) vs. 4.0% (4/100)], positive pathological circumferential resection margin [12.1% (4/33) vs. 2.7% (3/110)] and positive perineural invasion [42.4% (14/33) vs. 20.9% (23/110)] were all higher in the eOB group than in the non-eOB group, whereas the proportion of patients with tumor regression grade 0/1 was lower in the eOB group [18.2% (6/33) vs. 40.9% (45/110)]; all these differences were statistically significant (all P<0.05). Compared with the non-eOB group, the eOB group had a higher incidence of severe gastrointestinal events [23.9% (11/46) vs. 3.8% (5/133), P<0.001] and of gastrointestinal adverse events [32.6% (15/46) vs. 10.5% (14/133), P<0.001]; both differences were statistically significant. The incidences of hematological adverse events and postoperative complications did not differ significantly between the two groups (all P>0.05). After adjustment for age, sex and American Society of Anesthesiologists classification, eOB was significantly associated with severe gastrointestinal events (OR=7.333, 95%CI: 2.569-23.454, P<0.001). The median follow-up duration of the whole cohort was 64.7 months (95%CI: 64.1-66.0). The 5-year overall survival rate was lower in the eOB group than in the non-eOB group (76.1% vs. 83.1%, P=0.032), and the difference was statistically significant. The 5-year event-free survival rates were 63.0% and 76.9% in the two groups, respectively, with no statistically significant difference (P=0.138). Conclusion: eOB is an operational endoscopic phenotype that reflects a high local tumor burden and aggressive biological features of mid-low rectal cancer, and is significantly associated with the risk of severe gastrointestinal events during NAT. It may serve as a reference indicator for identifying, before treatment, high-risk patients who require intensified perioperative surveillance.",
+      "url": "https://www.semanticscholar.org/paper/97c23ff57ef54f14d0718df3d9f97abe69d7aef8",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "metastasis",
+        "perineural invasion",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Exophytic Mucoepidermoid Carcinoma of the Superficial Parotid Lobe: A Rare Clinical Presentation of Low-Grade Malignancy",
+      "authors": [
+        "Shradha Saindani",
+        "Sachin Gandhi",
+        "Sunil Kumar",
+        "S. Agarwal"
+      ],
+      "venue": "Acta Scientific Otolaryngology",
+      "publication_date": "2026-12-24",
+      "doi": "10.31080/asol.2027.090002",
+      "s2_paper_id": "287a77a82bd73b86f5ec3f865985e73d00414cfe",
+      "openalex_id": "https://openalex.org/W7255096545",
+      "abstract": "Introduction: Mucoepidermoid carcinoma (MEC) is a salivary gland neoplasm, most frequently involving the parotid gland. Although its presentation ranges from an indolent, cystic mass to an infiltrative aggressive tumor, a predominantly exophytic growth pattern may create diagnostic and surgical challenges. We report an unusual superficial-lobe parotid MEC presenting as a rare postauricular exophytic swelling.\n Case Report: A 47-year-old woman presented with a slowly progressive right parotid swelling for one year, without facial nerve weakness or cervical lymphadenopathy. Imaging demonstrated a well-defined solid-cystic lesion arising from the superficial parotid lobe with exophytic retroauricular extension. FNAC was inconclusive. Superficial parotidectomy was performed through a modified Blair incision with facial nerve monitoring. Histopathology confirmed low-grade mucoepidermoid carcinoma with negative margins and no perineural or lymphovascular involvement.\n Discussion: Exophytic growth can obscure the true site of origin and mimic a benign cystic lesion. Recognition of characteristic clinical, radiological, and histopathological features, combined with appropriate surgical planning, is essential for oncologic and functional outcomes.",
+      "url": "https://www.semanticscholar.org/paper/287a77a82bd73b86f5ec3f865985e73d00414cfe",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "carcinoma",
+        "neoplasm",
+        "nerve",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Development and validation of a machine learning model for predicting metastasis to the lymph nodes posterior to the right recurrent laryngeal nerve in papillary thyroid carcinoma",
+      "authors": [
+        "Yong-Yi Guan",
+        "Zhen-Hua Sun",
+        "Lin Wang"
+      ],
+      "venue": "Frontiers in Endocrinology",
+      "publication_date": "2026-12-24",
+      "doi": "10.3389/fendo.2026.2032815",
+      "s2_paper_id": "5f1b6258c92eef75fb1ded58fe341732ead9bf68",
+      "openalex_id": "https://openalex.org/W7254244734",
+      "abstract": "\n \n To develop and validate machine learning models for predicting metastasis to the lymph nodes posterior to the right recurrent laryngeal nerve (LN-prRLN) in papillary thyroid carcinoma (PTC), to support intraoperative decisions on the extent of central compartment dissection.\n \n \n \n We retrospectively reviewed 1,011 patients with PTC who underwent initial thyroid surgery at the Affiliated Hospital of Jiangsu University between January 2021 and December 2025. After applying the inclusion and exclusion criteria, 764 patients were randomly divided into a training set (n = 536) and a validation set (n = 228) at a 7:3 ratio. Feature selection used LASSO regression and the Boruta algorithm. Seven algorithms were then used to construct prediction models: logistic regression, decision tree, random forest, XGBoost, LightGBM, support vector machine (SVM) and artificial neural network (ANN). Hyperparameters were tuned by five-fold cross-validation, and performance was assessed in the validation set by the area under the receiver operating characteristic curve (AUC), accuracy, sensitivity, specificity, positive and negative predictive values (PPV, NPV) and F1 score. Shapley additive explanations (SHAP) were used to interpret the models.\n \n \n \n LN-prRLN metastasis was present in 162 of 764 patients (21.20%). Boruta retained more variables than LASSO regression; the four predictors at their intersection were VIa lymph node metastasis, multifocality, ill-defined margin and extrathyroidal extension. Discrimination was comparable across the seven algorithms: AUCs were 0.900–0.936 in the training and 0.914–0.934 in the validation set, with no significant pairwise difference after correction for multiple comparisons (all P ≥ 0.648). ANN (0.934), LightGBM (0.933) and decision tree (0.931) had the numerically highest validation AUCs, and XGBoost the highest F1 score (0.826). SHAP ranked the predictors as VIa lymph node metastasis > multifocality > ill-defined margin > extrathyroidal extension. VIa metastasis was present in 85.19% of patients with LN-prRLN metastasis versus 27.41% of those without.\n \n \n \n A model based on four routinely assessed clinicopathological features showed moderate discrimination for LN-prRLN metastasis in PTC and may help surgeons identify high-risk patients and individualise the extent of right central compartment dissection. VIa lymph node status was the most important and most clinically actionable predictor.\n",
+      "url": "https://www.semanticscholar.org/paper/5f1b6258c92eef75fb1ded58fe341732ead9bf68",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "carcinoma",
+        "metastasis",
+        "nerve",
+        "neural"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Editorial: Molecular crossroads of neural regeneration and disease: mechanisms linking repair, degeneration, and tumorigenesis",
+      "authors": [
+        "Hao-Tian Qin",
+        "Qi-Rui Lin",
+        "Jian Weng",
+        "Fei Yu"
+      ],
+      "venue": "Frontiers in Molecular Neuroscience",
+      "publication_date": "2026-12-23",
+      "doi": "10.3389/fnmol.2026.2085224",
+      "s2_paper_id": "3e8d7cca9ac26f4049508b2037a958f48df53ab9",
+      "openalex_id": "https://openalex.org/W7254196553",
+      "abstract": "The nervous system must maintain specialized cellular identities while retaining sufficient plasticity to respond to injury, environmental changes, and physiological stress. Neural regeneration, neurodegeneration, and tumorigenesis are often considered distinct biological processes, yet they share important molecular regulators, including developmental transcription factors, metabolic pathways, epigenetic modifications, programmed cell death, and neuroimmune signaling. Although the adult mammalian central nervous system has limited regenerative capacity, understanding the mechanisms underlying neuronal survival and cellular plasticity remains essential for developing effective restorative therapies [1]. Importantly, pathways that support tissue adaptation and repair may also be dysregulated during neurodegeneration or exploited by malignant cells. This Research Topic, \"Molecular Crossroads of Neural Regeneration and Disease: Mechanisms Linking Repair, Degeneration, and Tumorigenesis,\" brings together six contributions that explore these biological intersections.A first theme concerns the molecular regulation of neuronal differentiation and survival. Kurishev cell death networks: new therapeutic targets for neurological disorders). These interconnected mechanisms provide potential therapeutic opportunities, although their effects may differ according to cell type and disease stage. The broader role of ferroptosis as a regulated cell-death process linking metabolism and redox biology further illustrates the importance of contextdependent cell-death regulation [9]. In an in vivo tauopathy model, Soliman et al. investigated EFhd2 deletion and its effects on tau pathology. Their findings revealed region-and tau-speciesdependent changes, suggesting that EFhd2 may modulate tau pathology within a broader proteininteraction network rather than functioning as a uniformly protective or pathogenic factor (Investigating the role of EFhd2 protein in modulating tau pathology in a tauopathy mouse model).A third theme focuses on the molecular adaptation of glioma and its interaction with the neural Collectively, the six contributions emphasize that the biological consequences of molecular signaling depend on cellular identity, tissue environment, and disease stage. Glioma provides a particularly important example of this convergence. Malignant cells can adopt adaptable cellular states and interact with neuronal circuits, while microglia and macrophages contribute to tumor maintenance and progression [2][3][4]. Thus, developmental and adaptive programs that normally support neural function may be redirected toward malignant growth. Related investigations from our research have also examined how metabolic regulation, RNA modifications, and programmed cell death intersect with tumor progression and immune remodeling. In glioma, our collaborative study of lysine-crotonylation-related lncRNAs identified molecular signatures associated with immunosuppressive features and therapeutic response, with functional validation of POLR2J4 [5]. In sarcoma, we previously demonstrated associations between disulfidptosis-related molecular signatures, immune infiltration, and immunotherapy responsiveness [6]. More recently, our studies identified a PDHA1-E2F1-PD-L1 regulatory axis associated with cuproptosis-related biology and immune evasion [7], as well as an EXT2-AKT/c-Myc-PD-L1 signaling axis associated with tumor progression and an immune-excluded microenvironment [8]. Although these studies were conducted in cancer models rather than neural injury models, they provide complementary evidence that metabolic, transcriptional, and cell-death programs can influence malignant cellular states and their surrounding immune environments. Several priorities emerge from these findings. First, future studies should move beyond descriptive molecular signatures toward causal validation through genetic perturbation, rescue experiments, and direct biochemical measurements. Second, single-cell and spatial transcriptomic approaches, combined with longitudinal disease models, may clarify how neurons, glial cells, vascular components, and immune populations communicate during tissue repair and pathological transformation. Third, therapeutic development should consider the possibility that interventions supporting neuronal survival or regenerative signaling may also affect tumor-associated pathways. Finally, greater emphasis should be placed on functional endpoints, including axonal regeneration, synaptic reconstruction, and neurological recovery, rather than relying exclusively on molecular or histological markers. In conclusion, this Research Topic highlights the interconnected molecular mechanisms underlying neuronal differentiation, neuroprotection, neurodegeneration, and glioma progression. Understanding how shared signaling and cellular regulatory programs produce different biological outcomes may provide new opportunities for therapies that promote neural resilience and repair while preventing pathological adaptation and tumorigenesis.",
+      "url": "https://www.semanticscholar.org/paper/3e8d7cca9ac26f4049508b2037a958f48df53ab9",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "neural",
+        "neuronal",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Fascial plane blocks and immune homeostasis in cancer surgery: a narrative review of ESPB and QLB",
+      "authors": [
+        "Pei-Lin Lei",
+        "Lei Li",
+        "Long-Ze Xiao",
+        "Shuo Zhang",
+        "Feng Han",
+        "Xi-Hua Lu",
+        "Hao Zhuang"
+      ],
+      "venue": "Frontiers in Anesthesiology",
+      "publication_date": "2026-12-23",
+      "doi": "10.3389/fanes.2026.1934497",
+      "s2_paper_id": "84a1ec57895e171ffac2e4bbfd25e41ce13a6643",
+      "openalex_id": "https://openalex.org/W7254212772",
+      "abstract": "\n \n \n Surgery triggers a stress response that briefly weakens the immune system. This may reduce clearance of circulating tumor cells (tumor cells shed into the blood during surgery). Stress hormones activate the\n β\n 2\n -adrenergic receptor–cAMP–PKA pathway, which lowers the killing activity of natural killer (NK) cells. We hypothesize that this dip overlaps with peak tumor-cell release, forming a possible postoperative ‘immunosuppressive permissive window.’ The erector spinae plane block (ESPB) and quadratus lumborum block (QLB) relieve pain well, but their effect on long-term cancer outcomes is unclear.\n \n \n \n \n In this narrative review, we searched PubMed, Embase, Web of Science, and the Cochrane Library (inception to 15 April 2026) for studies of ESPB or QLB in cancer surgery reporting immune markers, drug levels, or long-term outcomes, and we manually searched reference lists.\n \n \n \n \n The spread of ESPB and QLB varies widely, so visceral-nerve coverage is inconsistent. Reported\n in-vitro\n anti-tumor concentrations span a wide range (about 20 μM to 2 mM). The measured free (active) plasma concentration of local anesthetic (tens of nanomolar) is roughly two to four orders of magnitude below this range; even total plasma levels (about 4–10 μM) sit below its lower end. A single-shot block is also short-lived relative to the proposed window of vulnerability. Some trials now report cellular immune markers, but functional assays and long-term outcome data remain limited, and outcome trials are mostly negative.\n \n \n \n \n We propose that the value of ESPB and QLB is likely ‘passive’ immune protection — through lower stress and less opioid use — rather than a direct anti-tumor effect. Paravertebral and epidural techniques block sympathetic input more reliably than fascial plane blocks but have not improved oncological outcomes in large trials. Thus, current evidence does not confirm the hypothesis of passive immune protection. We present these ideas as hypotheses and suggest approach-specific trials to test them.\n",
+      "url": "https://www.semanticscholar.org/paper/84a1ec57895e171ffac2e4bbfd25e41ce13a6643",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "adrenergic",
+        "cancer",
+        "nerve",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "The neuro-stromal axis: bidirectional crosstalk between tumor innervation and cancer-associated fibroblasts",
+      "authors": [
+        "Bing-Hong Li",
+        "Yan-Hua Xuan"
+      ],
+      "venue": "Frontiers in Immunology",
+      "publication_date": "2026-12-23",
+      "doi": "10.3389/fimmu.2026.2047960",
+      "s2_paper_id": "b79ae01ad08be3415b7c757b03ff51ae89ecc976",
+      "openalex_id": "https://openalex.org/W7254146555",
+      "abstract": "Intratumoral innervation and cancer-associated fibroblasts (CAFs) are increasingly recognized not as independent microenvironmental components, but as a highly integrated neuro-stromal axis driving tumor progression. Intratumorally infiltrating sympathetic, parasympathetic, and sensory nerve fibers release neurotransmitters and neuropeptides such as norepinephrine, acetylcholine, calcitonin gene-related peptide (CGRP), and substance P, which polarize and reprogram CAFs through the corresponding receptors. In turn, CAFs secrete neurotrophic factors such as nerve growth factor (NGF), brain-derived neurotrophic factor (BDNF), and glial cell line-derived neurotrophic factor (GDNF) and axon guidance molecules, and further remodel the extracellular matrix into permissive tracks that recruit, guide, and maintain newly formed nerve fibers. This reciprocal crosstalk promotes tumor proliferation, stemness, invasion, and immune evasion. In this review, we summarize the origins and classification of tumor innervation and CAF subclusters, detail the molecular underpinnings of their reciprocal signaling, and evaluate the prognostic and therapeutic opportunities emerging from this neuro-stromal axis.",
+      "url": "https://www.semanticscholar.org/paper/b79ae01ad08be3415b7c757b03ff51ae89ecc976",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "nerve",
+        "nerve growth factor",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Specialty grand challenge in the extracellular matrix and cell-derived biomaterials",
+      "authors": [
+        "D. Zeugolis"
+      ],
+      "venue": "Frontiers in Biomaterials Science",
+      "publication_date": "2026-12-23",
+      "doi": "10.3389/fbiom.2026.2048130",
+      "s2_paper_id": "d264d7b2e02fdd6e05867f70fcdb1fb97463be5a",
+      "openalex_id": "https://openalex.org/W7254193004",
+      "abstract": "Extracellular matrix (ECM) has been the subject of many papers [1][2][3][4][5]. To define ECM in detail, one needs to answer several questions (Table 1). As short, yet descriptive, definition, one can use the following: a three-dimensional multimolecular network that provides structural support and instructive signals to cells and, by existing in a cause-and-effect dynamic state with the environment and the cells, exhibits a multifaceted function in health and disease. Indeed, this dynamic reciprocity [6] drives various physiological (e.g. tissue development, morphogenesis, homeostasis and ageing) and pathophysiological (e.g. disease manifestation, progression and resolution) processes, as well as tissue response to injury (e.g. tissue haemostasis, inflammation, proliferation, remodelling and healing or scarring). It is not surprising that with such diverse repertoire of roles in animals (and plants), ECM is at the epicentre of scientific research and technological innovation, especially in the lucrative fields of reparative medicine [7][8][9], drug discovery [10][11][12] and meat products [13][14][15]. In the medical devices (is forecasted to reach US$ 1,032.66 billion in 2034 [16]) and regenerative medicine (is forecasted to reach US$ 360.84 billion in 2034 [17]) sectors, ECMs are used as implantable devices [18,19], as molecular [20,21] or cell [22,23] delivery devices and as materials to control the function of healthy cells in culture [24,25]. In the field of drug discovery (is forecasted to reach US$ 187.50 billion in 2034 [26]), ECMs are used to develop in vitro [27,28] and in vivo [29,30] disease models and to effectively expand diseased cells [31,32], all for drug screening purposes. In meat products sector (is forecasted to reach US$ 2,656.77 billion by 2034 [33]), ECMs are responsible for the mechanical and sensory properties of meat products [34,35] and are also used to maintain healthy cell phenotype and function in culture for the subsequent development of cellular agriculture purposes [36,37]. Here, an overview of the different forms of ECMs is provided, along with major achievements since 2020 and an outlook for the second quarter of the 21 st century. Table 1: Indicative questions and respective answers in an attempt to accurately define ECM.A large network of molecules outside cells. Traditionally, cells make it and secrete it.ECM mimetics or ECM-like moieties can be now artificially or chemically synthesised. Largely, the composition is similar, but never identical between different tissues (or even for a given tissue of a given individual as a function of aging, state, etc.). Proteins (e.g. collagen, elastin), glycosaminoglycans, (e.g. hyaluronan, chondroitin sulphate) proteoglycans (e.g. aggrecan, decorin) and glycoproteins (e.g. fibronectin, laminin) are the main ECM representatives. In the microcosmos, ECM is involved in tissue development, morphogenesis, homeostasis and ageing; in disease initiation, progression and resolution; in haemostasis, inflammation, proliferation, remodelling and healing or scarring post injury. In the macrocosmos, ECM determines our physical appearance, posture and gait and protects us against external physical, biological and chemical threats.A dynamic reciprocity between the environment, the ECM and the cells.ECM most frequently appears as a fibrous structure. It is also found as a porous structure or a dense sheet or an amorphous gel. Allogeneic or xenogeneic tissue grafts, in the form of micronised powders or continuous sheets, are used extensively as implantable devices, with numerous reported positive patient therapeutic outcomes. As indicative examples, an injectable porcine micronised dermal matrix in a clinical study of nasolabial folds showed higher than the control group (injectable porcine dermal pepsin extracted collagen) early (in the first month) incidents of mild to moderate local reactions (swelling and pain) that were resolved within one week and comparable to the control outcomes for correcting moderateto-severe nasolabial folds after 6 months, but with less product volume and fewer supplemental injections [38]. An injectable human micronised dermal matrix in a clinical study as facial skin booster in adults with moderate cheek roughness showed improved, over the control group (an injectable hyaluronic acid / lidocaine system), skin density, volume, elasticity, wrinkle depth, pore area, hydration and barrier-related parameters (note: the test product was delivered using the control product as delivery system) [39]. A porcine dermal matrix in a clinical investigation for anterior maxillary soft-tissue augmentation although demonstrated soft-tissue shrinkage, it enhanced the thickness of postoperative keratinised gingiva, exhibited favourable aesthetics, reduced patient discomfort and overall offered an acceptable long-term tissue stability and patient tolerance [40]. Human allogeneic dermal matrices from different suppliers demonstrated similar safety, clinical performance and patient reported outcomes in in prepectoral and subpectoral immediate prosthetic breast reconstruction [41]. It should be noted that allogeneic dermal matrices have even shown superior to standard care clinical and anatomical results in long-term follow up clinical study of arthroscopic repair of large rotator cuff tears [42]. Human diseased cellular ECMs (patient derived xenografts) are used extensively for the development of orthotopic pathophysiology models in immunocompromised non-human animals to study diseases and to discover new therapies (e.g. endometrial cancer [43], oral squamous carcinoma [44], breast cancer [45], melanoma [46]). Non-human animal derived diseased acellular ECMs (e.g. Matrigel®, Corning®; Cultrex BME, R&D Systems; Mogengel Matrix, ACRO Biosystems; Geltrexä, Gibco), alone or with other materials, have found many uses in biomedicine, including development of high throughput, high tissue mimetic and high predictive capacity tumour [47], intestinal [48], neuroblastoma [49], glioblastoma [50], etc. organoids / models and fabrication of physiologically relevant culture systems for murine astrocytes [51], human hepatocyte [52], human mature corneal epithelial and limbal niche cells [53], human gingival mesenchymal stem cells [54], etc., as indicative examples. However, the reader should note that such systems (i.e. laboratory animal derived ECM products and the use of laboratory animals in drug safety evaluation and for research purposes in general) may phase out or significantly reduced / limited / restricted in the years to come, in alignment with the introduction of New Approach Methodologies, driven by both United States's Food & Drug Administration and Europe's European Medicines Agency. Primarily extracted from non-human animals ECM proteins come in many physical forms (e.g. fibres, hydrogels, powders, freeze dried sponges, casted films, inks, etc.) and have found diverse applications in food, cosmetic, reparative medicine, cell culture technologies and drug discovery sectors. Taking as example collagen, the most abundant ECM protein [55], in food sector, it is used as sausage casing and nutritional supplement. It is interesting to note that collagen casings have been shown to improve quality characterises of meat products [56] and to even outperform natural casings in sensory analysis [57]. In randomised, double-blind, placebo-controlled clinical investigations, bioactive collagen peptides, in the form of hydrolysed collagen, after 12 weeks of oral supplementation and 4 weeks of washout period, resulted in improved skin hydration, firmness and dermal structure [58] and 6 months supplementation of native collagen type II was argued to improve joint function and to positively impact life quality [59]. In reparative medicine, a collagen scaffold has been shown to improve healing and quality of life of patients, as judged by reduced severity of physical complaints, pain and skin symptoms, with venous leg ulcers [60]. Combination therapies have also shown excellent clinical outcomes; a collagen scaffold / growth factor treatment in maxillofacial degree II acute skin contusions decreased the levels of proinflammatory cytokines and increased the levels of antiinflammatory cytokines and factors that promote angiogenesis, wound healing and remodelling [61]. In cell culture technologies sector, ECM proteins are used for effective cell adherence and propagation. For example, collagen type I has been shown to increase proliferation and metabolic activity in human tendon fibroblast [62], human dermal fibroblast [63] and human bone marrow mesenchymal stromal cell [64] cultures and to even attenuate murine hippocampal neuronal cell senescence [65]. It should be noted that different cells have preferential ECM molecule behaviour. For example, collagen type IV comprehensively outperformed collagen type I, laminin, poly-D-lysine and poly-L-lysine in % of neuroscreen-1 cell (PC12 variant) spread morphology [66]. Collagen type IV has also been shown to outperform poly-L-ornithine, laminin, poly-L-ornithine/laminin and Matrigelâ as coating of indium tin oxide for human neural progenitor cell culture [67]. Collagen and laminin supported longer term cultures of blood cells from the colonial ascidian Botryllus schlosseri than poly-D-lysine and poly-L-lysine [68]. In drug discovery sector, non-human animal extracted collagen constitutes the building block of very many in vitro disease models for molecular screening, including breast cancer [69], pancreatic cancer, [70], osteosarcoma [71], liver toxicity [72], etc. Ethical issues associated with the use of non-human animals in biomedicine have triggered investigations into ECM-mimetics technologies, based on recombinant proteins and peptide materials. Human recombinant proteins are primarily used for cosmetic and reparative medicine applications; although in cosmetics the results are considered favourable, in reparativ",
+      "url": "https://www.semanticscholar.org/paper/d264d7b2e02fdd6e05867f70fcdb1fb97463be5a",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "carcinoma",
+        "neural",
+        "neuronal"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Developmental heterogeneity and leptomeningeal niche interactions in medulloblastoma: Links to spatial organization and chemotherapy response",
+      "authors": [
+        "L. Jimenez Garcia",
+        "Amy C. Gross",
+        "L. Ryan",
+        "Krishna Patel",
+        "Annika M. Albrecht",
+        "Resham R. Gholap",
+        "M. Cannon",
+        "R. Roberts",
+        "J. Reinecke"
+      ],
+      "venue": "bioRxiv",
+      "publication_date": "2026-12-23",
+      "doi": "10.64898/2026.12.15.773993",
+      "s2_paper_id": "ea90a8be589013c481e1978f45c9c5aac34994cf",
+      "openalex_id": "https://openalex.org/W7255256547",
+      "abstract": "Background Leptomeningeal dissemination is a high-risk feature at medulloblastoma diagnosis, and long-term survival after disseminated relapse is uncommon in patients previously treated with craniospinal irradiation. Primary Group 3 and Group 4 tumors span a continuum of rhombic lip–associated developmental states, but it remains unclear whether this diversity is reflected in how tumor cells interact with the meninges and organize into metastatic lesions. We examined how developmental programs respond to meningeal cues and whether the spatial organization of tumor cells within this niche is associated with acute chemotherapy response. Methods We profiled four Group 3/Group 4 medulloblastoma models by single-cell RNA sequencing in monoculture and after co-culture with human meningeal cells. We combined developmental-reference scoring and pathway analysis with defined extracellular-matrix (ECM) assays, spatial immunofluorescence, and acute chemotherapy experiments. Results Models occupied distinct but overlapping positions along Group 3/Group 4 transcriptional and developmental continua. Meningeal co-culture was associated with model-dependent shifts in developmental-program enrichment. Developmental cell states were spatially organized with cells adherent to meningeal ECM demonstrating decreased expression of neuronal protein synaptophysin in vitro and in vivo. After cisplatin exposure in vitro, ECM-associated cells demonstrated less cleaved caspase-3 positivity than nodular cells. In mice, tumor cells closely approximated to pial ECM remained after chemotherapy. Conclusions In preclinical medulloblastoma models, metastatic architecture reflects the spatial organization of developmental states within the leptomeningeal niche relative to the meningeal ECM. Cells associated with ECM demonstrated reduced expression of neuronal proteins and altered acute chemotherapy response. Key points Group 3 and Group 4 models span an overlapping developmental continuum. Developmental responses to meningeal cues vary across models. Spatial organization is linked to neuronal features and acute chemotherapy response. Importance of the Study Developmental heterogeneity is well described in primary medulloblastoma, but how it is reflected in leptomeningeal metastases is less clear. Across preclinical Group 3 and Group 4 models, developmental programs responded differently to meningeal co-culture. Within individual models, matrix-associated and nodular regions differed in neuronal-marker expression, and acute apoptosis after cisplatin varied with local tumor-cell organization. These findings connect the developmental biology of medulloblastoma to how tumor cells grow in the leptomeningeal niche. They also motivate assessing where residual tumor cells are located, alongside how much disease remains, when evaluating treatments for leptomeningeal metastasis. Lay summary Medulloblastoma is a brain tumor that mainly affects children and young adults. It is harder to treat when it spreads to the lining around the brain and spinal cord. In laboratory models, tumor cells showed a range of features seen during brain development. These features changed in different ways when tumor cells grew alongside cells from that lining. Tumor cells growing in thin layers showed fewer nerve-cell features. After chemotherapy, loosely arranged cells showed fewer early signs of dying than cells in tight clusters. How tumor cells grow after spreading may help explain differences in treatment response.",
+      "url": "https://www.semanticscholar.org/paper/ea90a8be589013c481e1978f45c9c5aac34994cf",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "metastasis",
+        "nerve",
+        "neuronal",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Suspected Paraneoplastic Neurological Syndrome Associated with Radiographically Subtle High-Grade Serous Carcinoma of Presumed Ovarian Origin Diagnosed by Laparoscopy: A Case Report",
+      "authors": [
+        "Takato Goto",
+        "Shino Ogawa",
+        "R. Kojima",
+        "Shoko Mase",
+        "Ryutaro Nishikawa",
+        "K. Nakayama"
+      ],
+      "venue": "Reports",
+      "publication_date": "2026-12-22",
+      "doi": "10.3390/reports0004757763",
+      "s2_paper_id": "9f68456f3970ecc3d238016a5f03ca69c83daeee",
+      "openalex_id": "https://openalex.org/W7253955630",
+      "abstract": "Background and Clinical Significance: Paraneoplastic neurological syndromes (PNSs) may precede malignancy detection. Diagnosis is challenging with atypical neurological manifestations, negative neuronal antibody testing, and subtle imaging findings. We describe a patient with suspected PNSs in whom high-grade serous carcinoma (HGSC) was diagnosed by laparoscopy and subsequently presumed to be ovarian in origin. Tumor-directed therapy was followed by substantial neurological recovery. Case Presentation: A 70-year-old woman developed progressive tremor, myoclonus-like movements, dystonia, vocal tremor, and dysphagia over three months. Neurological investigations revealed no explanatory abnormalities, and the tested onconeural antibodies were negative. Computed tomography and gallium scintigraphy showed no definite malignancy. Pelvic magnetic resonance imaging revealed small bilateral adnexal lesions, and CA-125 was elevated. Diagnostic laparoscopy identified miliary peritoneal implants, including extrapelvic involvement, and pelvic peritoneal biopsy confirmed HGSC. FIGO stage IIIB was assigned based on the operative findings. Despite severe neurological impairment requiring tracheostomy and sedation, paclitaxel–carboplatin chemotherapy was initiated. Responsiveness improved within two days, followed by reduced involuntary movements. After six cycles, interval debulking surgery achieved no gross residual disease, with microscopic residual carcinoma confined to the left ovary. A suspected brain metastasis was treated with Gamma Knife radiosurgery. At 48 months after chemotherapy completion, no other evidence of recurrence or relapse of the initial neurological symptoms was observed. Conclusions: In selected patients with suspected PNSs and inconclusive imaging, diagnostic laparoscopy may enable timely histological diagnosis. Severe neurological impairment should not necessarily preclude tumor-directed treatment; however, temporal association with neurological recovery does not establish causality.",
+      "url": "https://www.semanticscholar.org/paper/9f68456f3970ecc3d238016a5f03ca69c83daeee",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "carcinoma",
+        "metastasis",
+        "neuronal",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "CMTM6 Promotes Pancreatic Cancer Metastasis via PI3K/AKT Pathway in SEMA7A K11-Linked Ubiquitination Dependent Manner.",
+      "authors": [
+        "Ye-Ting Lu",
+        "Qin Zhang",
+        "Yi-Nong Yu",
+        "Xue-Ming Zhang",
+        "Gong Cheng",
+        "Jing Zhang",
+        "Xin-Hua Zhou",
+        "Ze-Ming Weng"
+      ],
+      "venue": "Cancer Investigation",
+      "publication_date": "2026-12-22",
+      "doi": "10.1080/07357907.2026.2778758",
+      "s2_paper_id": "d9208a0d6aa2d071344fb4d87b0f3a4c632368d3",
+      "openalex_id": "https://openalex.org/W7253977856",
+      "abstract": "Pancreatic cancer (PC) is a highly aggressive malignancy with dismal prognosis, where distant metastasis and invasive growth severely limit patient survival. Chemokine-like factor (CKLF)-like marvel transmembrane domain-containing 6 (CMTM6) acts as a critical modulator of tumor progression, this study explored the regulatory role of CMTM6 in PC progression. CMTM6 expression in PC and paired adjacent normal tissues was assessed via qRT-PCR, Western blot and immunohistochemistry. Transwell, 3D invasion, tube formation, aortic ring assays and in-vivo metastasis models were applied to characterize its biological functions in PC. Co-immunoprecipitation and ubiquitination assays validated CMTM6-SEMA7A interaction, and subsequent PI3K/AKT pathway activation. CMTM6 was markedly elevated in PC tissues, and its high expression correlated with nerve invasion, postoperative metastasis and unfavorable patient prognosis. Functional assays revealed CMTM6 overexpression promoted PC cell invasion and metastasis, whereas CMTM6 knockdown had reverse effects. Mechanistically, CMTM6 expression was associated with reduced K11-linked polyubiquitination and proteasomal degradation of SEMA7A, thereby stabilizing SEMA7A protein and activating PI3K/AKT signaling to drive PC cell motility and metastasis. Collectively, these results indicate CMTM6 promotes PC invasive and metastatic phenotypes by restraining SEMA7A ubiquitination and activating PI3K/AKT signaling, identifying a previously unreported CMTM6-SEMA7A-PI3K/AKT axis and offering a candidate therapeutic target for metastatic pancreatic cancer.",
+      "url": "https://www.semanticscholar.org/paper/d9208a0d6aa2d071344fb4d87b0f3a4c632368d3",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "metastasis",
+        "nerve",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "NAT10-dependent acetylation of lncRNA01103 promotes bone metastasis-induced pain by enhancing FGF13- and Nav1.7-mediated nociception.",
+      "authors": [
+        "Li-Ping Chen",
+        "Chao-Bo Ni",
+        "Lei Yang",
+        "Shu-Yao Zhang",
+        "Da-Shan Lu",
+        "Jia-Yu Yue",
+        "Bo-Han Hua",
+        "Wen-Bo Gao",
+        "Fan Bu",
+        "Qin-Li Feng",
+        "Ming Yao",
+        "Long-Sheng Xu"
+      ],
+      "venue": "Science Signaling",
+      "publication_date": "2026-12-22",
+      "doi": "10.1126/scisignal.aeb3675",
+      "s2_paper_id": "ff701f3de3c7c19037f450805dcff3babb315193",
+      "openalex_id": "https://openalex.org/W4402196405",
+      "abstract": "The posttranscriptional modification of RNAs by the acetyltransferase NAT10, which converts cytidine to acetylcytidine (ac4C), increases RNA stability. We previously reported that NAT10 and ac4C-modified RNAs increase in sensory neurons in a rat model of bone cancer pain. Here, we investigated the role of ac4C modification of the long noncoding RNA lncRNA01103 in female rats with bone lesions induced by rat mammary carcinoma cells, which models breast cancer metastasis to bone. NAT10-mediated ac4C modification enhanced lncRNA01103 stability in spinal dorsal horn (SDH) neurons, where lncRNA01103 was predominantly localized to the cytoplasm. In the SDH, lncRNA01103 interacted with Fgf13 transcripts and increased the abundance of the protein that it encodes, fibroblast growth factor 13 (FGF13), an intracellular protein that enhances Na+ channel function and nociceptive signaling. Knockdown of FGF13 in the spinal cord attenuated bone lesion-associated hypersensitivity and reduced the abundance of Nav1.7, a voltage-gated Na+ channel that contributes to the activation of nociceptive neurons. Knockdown of lncRNA01103 reduced bone lesion-associated nociceptive behaviors and the abundance of both FGF13 and the neuronal activity marker c-Fos in the SDH. These findings identify NAT10-dependent ac4C modification of lncRNA01103 as a potential driver of neuronal sensitization in bone metastasis-induced pain.",
+      "url": "https://www.semanticscholar.org/paper/ff701f3de3c7c19037f450805dcff3babb315193",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "carcinoma",
+        "metastasis",
+        "neuronal"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "miR-27b-5p is associated with better overall survival and a less aggressive character of HNSCC",
+      "authors": [
+        "Joanna Kozłowska-Masłoń",
+        "T. Kolenda",
+        "K. Guglas",
+        "S. Koczot",
+        "Marta Łukomska",
+        "K. Kiwerska",
+        "Ewelina Kowal-Wiśniewska",
+        "M. Jarmuż-Szymczak",
+        "M. Wierzbicka",
+        "W. Golusiński",
+        "K. Lamperska",
+        "I. Makałowska"
+      ],
+      "venue": "BMC Cancer",
+      "publication_date": "2026-12-21",
+      "doi": "10.1186/s12885-026-17471-4",
+      "s2_paper_id": "1b0d58b17764f0203a0fad6892e6277d6e618441",
+      "openalex_id": "https://openalex.org/W7253843505",
+      "abstract": "Head and neck squamous cell carcinoma (HNSCC) is one of the most common, heterogeneous, and fatal cancers worldwide. Recently, non-coding RNAs were described as crucial regulatory molecules with therapeutic or diagnostic potential in different malignancies, including HNSCC. One of them, miR-27b-5p , is a mature strand of miR-27b , a well-known aberrantly expressed microRNA (miRNA) associated with tumor development in many cancers. Expression and clinicopathological data were downloaded from the UCSC and the cBioPortal databases. The expression level of miR-27b mature strands, survival curves, patients’ immune profiles, and gene enrichment were studied. The potential targets of said miRNAs were investigated using the Reactome and IntaRNA tools. Next, RNA was isolated from the tumor and normal margin samples, and the expression levels of both miR-27b strands with potential targets of miR-27b-5p were assessed via qRT-PCR. In TCGA patients, higher expression of both strands was linked with HPV-positive status, an increased miR-27b-5p level was associated with absent perineural invasion as well as better overall survival, and elevated miR-27b-3p with younger age. The ESTIMATE analysis indicated differences in tumor infiltration degree and a higher importance of the 5’ strand in the immune response. A comparison of patients’ transcriptomes determined that miR-27b-5p differentiates patients by molecular phenotype, and its low levels were associated with the overexpression of genes linked with processes promoting cancer growth. In extracted material, the expression levels of both miR-27b mature strands were lower in the tumor compared to the normal margin samples. Finally, a negative correlations between miR-27b-5p levels and MMP2 , TGFBI , and VIM were detected. In both analyzed cohorts of patient samples, the 3’ strand manifested fair diagnostic performance. Based on the above data, we emphasize the complex and pivotal impact of miR-27b-5p on HNSCC biology, especially through its potential regulatory role in the epithelial-to-mesenchymal transition and extracellular matrix organization processes.",
+      "url": "https://www.semanticscholar.org/paper/1b0d58b17764f0203a0fad6892e6277d6e618441",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "carcinoma",
+        "perineural invasion",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Schwann cell PIEZO1 mediates pain from tumor perineural invasion through neuronal FGF receptor signaling.",
+      "authors": [
+        "Matilde Marini",
+        "Elisa Bellantoni",
+        "M. Chieca",
+        "Alessandra Mastricci",
+        "L. Landini",
+        "Elena Battirossi",
+        "G. Villa",
+        "T. Foggi Viligiardi",
+        "E. Ricci",
+        "Lorenzo Bonacchi",
+        "P. Bianco",
+        "B. Pulli",
+        "G. Spinelli",
+        "Irene Scuffi",
+        "S. Tripodi",
+        "L. Mundo",
+        "G. Roviello",
+        "I. Kondova",
+        "M. Langelaar",
+        "Libero Antonio De Nicola",
+        "C. Supuran",
+        "Martina Tesi",
+        "Daniel Souza Monteiro de Araújo",
+        "G. De Siena",
+        "Lucrezia Timotei",
+        "E. Coppi",
+        "V. Ricca",
+        "Livio Tarchi",
+        "G. Castellini",
+        "F. De Logu",
+        "R. Nassini"
+      ],
+      "venue": "Nature Neuroscience",
+      "publication_date": "2026-12-21",
+      "doi": "10.1038/s41593-026-02532-5",
+      "s2_paper_id": "c668b3ce00b09ca5944f8ea2798e955e5f128a67",
+      "openalex_id": "https://openalex.org/W7253846042",
+      "abstract": "Pain associated with perineural invasion (PNI) is a major complication of pancreatic ductal adenocarcinoma (PDAC), yet the underlying cellular contributions remain poorly defined. Using a mouse model of PNI induced by intraneural PDAC cell injection, we show that Schwann cell membrane stretching triggers mechanical allodynia through PIEZO1 activation. PIEZO1 activation in mouse and human Schwann cells elicits intracellular calcium influx, while selective PIEZO1 silencing and genetic deletion prevent allodynia. RNA sequencing revealed that PIEZO1 activation induces fibroblast growth factor 9 (FGF9) upregulation. In human pancreatic cancer samples, FGF9 levels are higher in invaded nerves compared to non-invaded nerves, and tumor FGF9 expression correlates with pain intensity. Transcriptomic analysis of sensory neurons further indicated that FGF9-FGF receptor signaling induces carbonic anhydrase upregulation, disrupting pH homeostasis and promoting proton-dependent neuronal hyperexcitability through transient receptor potential vanilloid 1 and acid-sensing ion channels to signal pain. These findings identify a Schwann cell-sensory neuron axis driving PNI-associated pain and highlight PIEZO1-FGF9 signaling as a potential therapeutic target in PDAC.",
+      "url": "https://www.semanticscholar.org/paper/c668b3ce00b09ca5944f8ea2798e955e5f128a67",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "neuronal",
+        "perineural invasion",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Development and internal validation of a preoperative model for occult pathological lymph node metastasis in clinically node-negative rectal cancer and analysis of aggressive pathological features",
+      "authors": [
+        "Jun-Lin Chen",
+        "Jia-Run Liu",
+        "Qi-Chao Liu",
+        "Xi'e Hu",
+        "Cheng Zhang"
+      ],
+      "venue": "World Journal of Surgical Oncology",
+      "publication_date": "2026-12-18",
+      "doi": "10.1186/s12957-026-04707-7",
+      "s2_paper_id": "0ea3a5d127d50eb55017d8e662a1194528d7a570",
+      "openalex_id": "https://openalex.org/W7252950640",
+      "abstract": "Patients with clinically node-negative (cN0) rectal cancer may have occult pathological lymph node metastasis. We developed a preoperative risk prediction model and explored the incremental value of routine preoperative measures beyond imaging-based nodal staging. This single-center retrospective cohort included 1,005 patients with cN0 rectal cancer from January 2020 through December 2025, divided into training (703 patients) and internal validation (302 patients) sets. We modeled postoperative pathological nodal status by logistic regression using maximum tumor diameter, carcinoembryonic antigen, the neutrophil-to-lymphocyte ratio, and the hemoglobin, albumin, lymphocyte, and platelet score. We assessed discrimination, calibration, and decision curve net benefit and compared postoperative pathological features by nodal status. In an expanded cohort of cN0 and cN+ patients, paired DeLong tests compared imaging-based staging alone, the four-variable model, and their combination in the same validation population. Of the 1,005 cN0 patients, 292 (29.1%) had pathological lymph node metastasis. The four-variable model yielded areas under the curve (AUCs) of 0.745 (95% confidence interval: 0.705–0.785) in training and 0.721 (0.653–0.779) in internal validation. The validation Brier score was 0.178 and the calibration slope was 0.847. Poor differentiation, lymphovascular invasion, perineural invasion, and tumor deposits were more frequent in pathologically node-positive patients. In the validation population of the 1,882-patient expanded cohort, the combined imaging and four-variable model yielded an AUC of 0.807 compared with 0.710 for imaging alone (difference, 0.098, 95% confidence interval: 0.070–0.125, P < 0.001). The four-variable model showed moderate discrimination for occult pathological lymph node metastasis in cN0 rectal cancer. In the exploratory expanded-cohort analysis, routine preoperative measures improved the discrimination of imaging-based staging. The model may supplement preoperative risk assessment and requires independent external validation and calibration assessment before clinical use.",
+      "url": "https://www.semanticscholar.org/paper/0ea3a5d127d50eb55017d8e662a1194528d7a570",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "metastasis",
+        "perineural invasion",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Cancer neuroscience: progress and perspectives in medical imaging",
+      "authors": [
+        "Xiao-Yu Zhou",
+        "Dai-Hong Liu",
+        "Jiu-Quan Zhang"
+      ],
+      "venue": "Holistic Integrative Oncology",
+      "publication_date": "2026-12-17",
+      "doi": "10.1007/s44178-026-00322-4",
+      "s2_paper_id": "61281d974cd953266c925704d16381d97972098c",
+      "openalex_id": "https://openalex.org/W7252728370",
+      "abstract": "\n The nervous system and cancer engage in bidirectional interactions that influence tumor development, progression, and treatment-related outcomes, giving rise to the emerging interdisciplinary field of Cancer Neuroscience. Increasing evidence indicates that neural signaling regulates tumor biology through neurotransmitters, neuropeptides, synaptic communication, and neurotrophic factors, while cancer and its treatments can induce structural, functional, and metabolic alterations in the nervous system. Medical imaging provides a noninvasive approach to investigating these complex interactions in vivo by capturing complementary information on tissue structure, microstructure, neural activity, metabolism, and perfusion. This review summarizes current pathophysiological and imaging evidence in Cancer Neuroscience from four perspectives: interactions between the central nervous system and tumors, interactions between the peripheral nervous system and tumors, immune involvement in systemic cancer-related neural effects, and the effects of cancer treatments on the nervous system. For each theme, we discuss the underlying biological mechanisms, corresponding imaging targets, available imaging modalities, and representative findings. Particular attention is given to the potential of structural and functional magnetic resonance imaging, diffusion-based techniques, magnetic resonance spectroscopy, and positron emission tomography to characterize neural alterations and identify candidate imaging biomarkers. This review provides an imaging-oriented framework for investigating cancer-neural interactions and highlights opportunities for advancing Cancer Neuroscience research.",
+      "url": "https://www.semanticscholar.org/paper/61281d974cd953266c925704d16381d97972098c",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "cancer neuroscience",
+        "neural",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Fibronectin 1+ fibroblast-derived small extracellular vesicles induce macrophage M2 polarization through CXCL2/CXCR2/JAK2/STAT3 signaling.",
+      "authors": [
+        "Wan-Qi Lv",
+        "Kai-Run Zhang",
+        "Yan-Jin Wang",
+        "Hui-Bing Li",
+        "Min-Hao Gu",
+        "Xue Liu"
+      ],
+      "venue": "Frontiers in Immunology",
+      "publication_date": "2026-12-17",
+      "doi": "10.3389/fimmu.2026.2026044",
+      "s2_paper_id": "a5b0683f6aee95770d771f25f4fe15e00ea2dcff",
+      "openalex_id": "https://openalex.org/W7252712391",
+      "abstract": "Background\nCarcinoma-associated fibroblasts (CAFs) are highly heterogeneous and closely associated with immune checkpoint blockade (ICB) resistance in head and neck squamous cell carcinoma (HNSCC). However, the specific subtypes and underlying mechanisms remain elusive.\n\n\nMethods\nAnalysis of the single-cell RNA sequencing (scRNA-seq) dataset GSE198315 revealed close crosstalk between tumor core (TC)-derived fibroblasts and myeloid cells. Fibroblasts were further subclustered into four subsets, including POSTN+ myofibroblastic CAFs (myCAFs), GJA4+ vascular CAFs (vCAFs), CFD+ inflammatory CAFs (iCAFs) and S100B+ peripheral nerve CAFs (pNCAFs). POSTN+ myCAFs were further categorized into Fibronectin 1 (FN1)+ and FN1⁻ subtypes on the basis of FN1 expression.\n\n\nResults\nIn the Cancer Genome Atlas (TCGA)-HNSCC cohort and single-sample gene set enrichment analysis (ssGSEA) analysis, FN1 expression correlated positively with macrophage infiltration and was predictive of ICB resistance. Mechanistically, immunogold labeling confirmed FN1 enrichment on the surface of CAF-derived small extracellular vesicles (sEVs) via binding to heparan sulfate proteoglycans (HSPGs), and these FN1+ sEVs induced M2 polarization of THP-1-derived macrophages. Importantly, FN1-knockdown CAF sEVs decreased C-X-C motif chemokine ligand 2 (CXCL2) secretion from macrophages, thereby inhibiting M2 polarization via the C-X-C motif chemokine receptor 2 (CXCR2)/JAK2/STAT3 signaling pathway.\n\n\nConclusion\nOverall, these data indicate that FN1+ fibroblasts promote an immunosuppressive tumor microenvironment (TME) by sEV-mediated macrophage polarization, suggesting that targeting FN1 may serve as a potential therapeutic strategy to enhance the efficacy of ICB in HNSCC.",
+      "url": "https://www.semanticscholar.org/paper/a5b0683f6aee95770d771f25f4fe15e00ea2dcff",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "carcinoma",
+        "nerve",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "BQDL: uterine cancer grade analysis using blockchain-enabled secure medical image retrieval and quantum-inspired deep learning",
+      "authors": [
+        "Vendra Durga Ratna Kumar",
+        "Priyanka Singh"
+      ],
+      "venue": "Frontiers of Computer Science",
+      "publication_date": "2026-12-16",
+      "doi": "10.3389/fcomp.2026.2000211",
+      "s2_paper_id": "ea576f2889a221e4edfa5ce521bda15c2446d7fe",
+      "openalex_id": "https://openalex.org/W7252628081",
+      "abstract": "\n \n Grading uterine cancer from computed tomography (CT) and positron emission tomography (PET) images is challenging because of image noise, heterogeneous tumor characteristics, complex multimodal relationships, and the need for secure medical image management. This study proposes a uterine cancer grade analysis framework that combines blockchain-enabled secure medical image retrieval with quantum-inspired deep learning.\n \n \n \n \n Adaptive Mean Phase Filtering (AMPF) is first applied to reduce noise while preserving important tumor structures and boundaries. A convolutional neural network (CNN)-Transformer-based HashFormerNet and a Pyramid Swin Transformer then learn local, global, and multi-scale representations from the enhanced CT/PET images. The extracted multimodal features are processed by the Hybrid Quantum Entanglement Deep Model (HQEDM), which captures complementary relationships between anatomical CT and functional PET information to classify tumors as Grade 1, Grade 2, Grade 3, or High Grade. For secure image management, Neuro-Perceptual Secure Hashing (NPSH), Secure Diffusion Dynamic Generative Encryption (SD\n 2\n GE), and an Enhanced Ancestor Merkle Tree (EAMT) are integrated with InterPlanetary File System (IPFS) storage and blockchain-based integrity verification. The framework was evaluated on The Cancer Genome Atlas Uterine Corpus Endometrial Carcinoma (TCGA-UCEC) dataset using patient-separated 5-fold cross-validation and externally validated on the CPTAC-UCEC dataset.\n \n \n \n \n The framework achieved an overall classification accuracy of 98.91%, precision of 98.16%, recall of 98.70%, and F1-score of 98.66%. In 5-fold cross-validation, it achieved a mean accuracy of 97.89% ± 0.33%, precision of 97.53% ± 0.51%, recall of 97.72% ± 0.40%, and F1-score of 97.40% ± 0.45%, demonstrating consistent performance across data partitions, and an accuracy of 94.45% on the external CPTAC-UCEC cohort.\n \n \n \n The proposed system integrates multimodal learning, cancer grading, efficient image retrieval, privacy protection, and tamper-proofing into a single framework, improving classification accuracy, feature discriminative power, data integrity, and the management of uterine cancer images.\n",
+      "url": "https://www.semanticscholar.org/paper/ea576f2889a221e4edfa5ce521bda15c2446d7fe",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "carcinoma",
+        "neural",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Stress and Ovarian Cancer Survival",
+      "authors": [
+        "V. Jaggi",
+        "Pallavi Agarwal",
+        "Bhudev Chandra Dass"
+      ],
+      "venue": "Journal of the Indian Medical Association",
+      "publication_date": "2026-12-15",
+      "doi": "10.5005/jima-11070-0172",
+      "s2_paper_id": "248e963cfea91f94471a98c452fd9d3310088a39",
+      "openalex_id": "https://openalex.org/W7252911501",
+      "abstract": "signaling, and the β₂-adrenergic receptor (ADRB2). Eligible publications included preclinical experiments, cohort and casecontrol studies, systematic reviews, and pharmacoepidemiologic analyses of β-blocker use published in English. Where available, pooled odds ratios (ORs) reported in meta-analyses were considered. ObservatiOns Preclinical Evidence Experimental models of restraint stress in mice have demonstrated increases in tumor norepinephrine, angiogenesis, and tumor burden. 1 Norepinephrine has been associated with increased expression of vascular endothelial growth factor (VEGF) and intrOductiOn Diagnosis and treatment of cancer are usually associated with considerable psychological and physiological stress. Ovarian cancer remains an important cause of gynecologic cancer mortality. Despite advances in surgery, platinum-based chemotherapy, targeted treatment, and immunotherapy, delayed diagnosis, recurrence, and treatment resistance continue to affect outcomes. Survivorship has some challenges, and these negatively affect the course of the disease. Recent evidence suggests that chronic psychological and physiological stress may act as modifiers of tumor biology and treatment response. Chronic stress activates the sympathetic nervous system (SNS) and the hypothalamic-pituitary-adrenal (HPA) axis. This activation results in the release of the catecholamines norepinephrine and epinephrine and the glucocorticoid cortisol. These mediators influence angiogenesis, inflammation, metastasis, and immune function. The objective of this mini-review was to examine the possible role of stress and stressful conditions in ovarian cancer and to consider how behavioral and therapeutic approaches aimed at these pathways may affect patient well-being and clinical outcomes. Materials a n d MethOds A structured literature search was performed in PubMed, Scopus, and Web of Science on October 11, 2025. Search terms combined stress-related terms such as \"stress,\" \"psychological stress,\" and \"chronic stress\" with \"ovarian cancer\" or \"epithelial ovarian cancer.\" Additional searches addressed norepinephrine, β-adrenergic",
+      "url": "https://www.semanticscholar.org/paper/248e963cfea91f94471a98c452fd9d3310088a39",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "adrenergic",
+        "cancer",
+        "metastasis",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "SERUM N-CADHERIN IN THE DIAGNOSIS OF OVARIAN TUMORS",
+      "authors": [
+        "D. Kushlinskiy",
+        "S. Nezhdanova",
+        "A. Lavruk",
+        "I. Krupatkin",
+        "E. Karamysheva",
+        "R. Knyazev"
+      ],
+      "venue": "Problems of Biological Medical and Pharmaceutical Chemistry",
+      "publication_date": "2026-12-15",
+      "doi": "10.29296/25877313-2026-12-17",
+      "s2_paper_id": "2fa2cda16dc6ea09804dbda5f1ec9100a43ef285",
+      "openalex_id": "https://openalex.org/W7254909139",
+      "abstract": "Introduction. Cadherins are transmembrane glycoproteins responsible for cell-cell adhesion, tissue morphogenesis, differentiation, and carcinogene-sis. Aberrant cadherin production contributes to the progression of malignant tumors. Additional signaling pathways—such as receptor tyrosine kinase (RTK), Rho GTPases, phosphoinositide 3-kinase (PI3K), and Hippo—modulate cadherin-mediated cell-cell adhesion and also facilitate tumor progression and metastasis. Classical cadherins are of particular clinical interest; these include epithelial, placental, neuronal, and vascular endothelial cadherins (E-, P-, N-, and VE-cadherin, respectively). Аim. To conduct a comparative analysis of baseline serum levels of neuronal N-cadherin in healthy women and patients with various ovarian neo-plasms, evaluating its diagnostic utility in the context of the disease's clinical and morphological characteristics. Material and Methods. We examined 21 healthy women (control group) and 136 patients with various morphological types of ovarian tumors at dif-ferent stages of the disease. Serum N-cadherin concentrations in both healthy women and patients were determined using the Human N-Cadherin Quantikine ELISA Kit (R&D Systems Inc., USA) in accordance with the manufacturer's instructions. Results. The detection rate of N-cadherin was similar among healthy women (90.5%) and patients with benign (82.4%), borderline (72.7%), and ma-lignant (79.4%) ovarian tumors. No statistically significant differences were found in baseline serum N-cadherin levels (prior to specific treatment) be-tween patients with ovarian neoplasms and healthy women. N-cadherin concentrations did not correlate with key clinical or morphological characteris-tics of ovarian cancer. We conclude that serum N-cadherin should not be used for the diagnosis of ovarian neoplasms due to the test's insufficient sensitivity and specificity, as confirmed by ROC analysis. Conclusions. Serum N-cadherin should not be used for the diagnosis of ovarian neoplasms due to the insufficient sensitivity and specificity of the en-zyme immunoassay employed",
+      "url": "https://www.semanticscholar.org/paper/2fa2cda16dc6ea09804dbda5f1ec9100a43ef285",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "metastasis",
+        "neuronal",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Diagnostic and Prognostic Utility of Immunohistochemical Markers in Prostatic Adenocarcinoma: A Core Needle Biopsy-Based Study",
+      "authors": [
+        "Mohammed Alsaweed",
+        "Hafiza Sobia Ramzan"
+      ],
+      "venue": "Journal of Pioneering Medical Sciences",
+      "publication_date": "2026-12-15",
+      "doi": "10.47310/jpms202615s0224",
+      "s2_paper_id": "e455fc23adb5797b0b198c34d9605adf3eb62d56",
+      "openalex_id": "https://openalex.org/W7252617048",
+      "abstract": "Background: Prostate Cancer (PC) is of great diagnosis and prognosis challenge because of the large biological heterogeneity. Core needle biopsies are the gold standard of diagnosis, but limited sampling and overlap of morphological features with benign mimickers can lead to diagnostic uncertainty, especially in Atypical Small Acinar Proliferation (ASAP). Also, at the stage of the first biopsy, it is still hard to predict how aggressive the tumors are. Immunohistochemical (IHC) markers may increase diagnostic accuracy and early risk stratification. Objectives: To assess the diagnostic utility of a combined AMACR and p63 immunohistochemistry in resolving cases of atypical prostate biopsy. To assess the prognostic significance of PTEN, Androgen Receptor (AR) and NF-κB expression in prostatic adenocarcinoma by correlating these markers with clinicopathological parameters. Methods: This is a prospective descriptive observational study conducted over a period of 8 months in a tertiary care centre Lahore, Pakistan. The present study included 235 cases of Transrectal Ultrasound (TRUS)-guided 12-core prostate biopsy. Histopathological evaluation was performed, with cases classified as benign, ASAP, HGPIN or adenocarcinoma. IHC staining for AMACR and p63 was performed in atypical and equivocal cases, while PTEN, AR and NF-κB were assessed in confirmed carcinoma cases. Statistical analysis was done using GraphPad Prism Version 10.0 and a p value of <0.05 was considered significant. Results: In cases of ASAP, dual staining using AMACR and p63 increased diagnostic resolution by confirming malignant transformation or ruling out carcinoma in equivocal biopsies. Loss of PTEN and high expression of AR and NF-κB were significantly associated with higher Gleason scores, higher tumor burden, perineural invasion, and presentation with metastases at diagnosis. Conclusion: Immunohistochemical profiling of atypical prostate biopsies in combination with standard histopathological assessment improves diagnostic accuracy and provides early prognostic information. Assessing biomarkers at the level of the biopsy may enable management approaches in prostate cancer that are more accurate and biologically relevant.",
+      "url": "https://www.semanticscholar.org/paper/e455fc23adb5797b0b198c34d9605adf3eb62d56",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "carcinoma",
+        "perineural invasion",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Reversible kilohertz-frequency nerve block slows tumor growth in a mouse model of pancreatic cancer",
+      "authors": [
+        "E. Brunton",
+        "Aeson Chang",
+        "Laura Mediavilla",
+        "Sagnik Middya",
+        "R. Gillis",
+        "Evelyn Tai",
+        "L. Coles",
+        "Tanmay Burde",
+        "Dominika Kazieczko",
+        "Ben J. Woodington",
+        "R. Sanaei",
+        "J. Stroud",
+        "Jason A. Miranda",
+        "Sophie C. Payne",
+        "Elise P. W. Jenkins",
+        "E. Sloan"
+      ],
+      "venue": "bioRxiv",
+      "publication_date": "2026-12-14",
+      "doi": "10.64898/2026.12.11.773207",
+      "s2_paper_id": "4ad20e7b3dd616bbb763189950997baee4ce914a",
+      "openalex_id": "https://openalex.org/W7251620822",
+      "abstract": "Pancreatic ductal adenocarcinoma (PDAC) remains difficult to treat with a 5-year survival rate of 12%, highlighting the need for new therapeutic approaches. The sympathetic nervous system promotes pancreatic cancer progression, but whether this neural pathway can be targeted using bioelectronic interventions remains unknown. Here, we investigated whether kilohertz-frequency alternating current (KHFAC) could block conduction of evoked compound action potentials in the pancreatic sympathetic nerve and alter tumor growth. We first established electrical parameters that enabled reversible suppression of pancreatic nerve conduction, then developed an implantable device to deliver KHFAC in an orthotopic mouse model of PDAC. Application of KHFAC over a 13-day period was associated with reduced tumor growth compared with sham treatment (overall treatment effect, P = 0.028). Reduced tumor growth was also observed in mice that received gemcitabine. These findings provide proof of concept that direct electrical modulation of tumor-associated sympathetic nerves can influence pancreatic cancer progression and support further investigation of bioelectronic approaches as a complement to conventional cancer treatment.",
+      "url": "https://www.semanticscholar.org/paper/4ad20e7b3dd616bbb763189950997baee4ce914a",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "nerve",
+        "neural",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "NEDD4 Regulates ACHE Ubiquitination to Remodel the Immune Microenvironment and Influence Hepatocellular Carcinoma Progression.",
+      "authors": [
+        "Jun-Lin Chen",
+        "Yi-Hua Fan",
+        "Yong-Peng He",
+        "Wen-Li Peng",
+        "Yan-Hong Yang",
+        "Jue-Ling Tan"
+      ],
+      "venue": "Molecular Carcinogenesis",
+      "publication_date": "2026-12-14",
+      "doi": "10.1002/mc.70213",
+      "s2_paper_id": "da1820117ce64eb66f49a3a0c15a44b08e971ff4",
+      "openalex_id": "https://openalex.org/W7252206972",
+      "abstract": "Hepatocellular carcinoma (HCC) is one of the most prevalent and deadliest malignancies globally, with poor prognosis often associated with immune evasion and resistance to therapy. Acetylcholinesterase (ACHE) is considered to exert tumor-suppressive effects in HCC, but its regulatory role in the immune microenvironment and the upstream mechanisms remain unclear. This study aims to explore the functional roles and mechanisms of ACHE and its upstream ubiquitin ligase neural precursor cell expressed developmentally downregulated 4 (NEDD4) in HCC progression and immune microenvironment remodeling. The mRNA and protein expression levels were detected by qRT-PCR and Western blot. The correlation between ACHE and immune infiltration was analyzed using the TIMER2.0 database. Cell proliferation, apoptosis, migration, and invasion were assessed by CCK-8, flow cytometry, and Transwell assays. Co-culture systems of HCC cells with THP-1-derived macrophages or PBMC-derived CD8+ T cells were established to evaluate the effects of ACHE on macrophage polarization and CD8+ T cell activation, using flow cytometry, ELISA, and Western blot. Co-immunoprecipitation (Co-IP), ubiquitination assays, and cycloheximide (CHX) chase experiments were performed to validate the interaction and ubiquitination level of NEDD4 and ACHE. Subcutaneous tumor and tail vein metastasis models in nude mice were constructed to assess in vivo tumor growth and metastasis. ACHE expression was downregulated in HCC tissues and cell lines, and its low expression was associated with poor patient prognosis and positively correlated with M1 macrophage and CD8+ T cell infiltration. Overexpression of ACHE inhibited HCC cell proliferation, migration, and invasion, promoted apoptosis, and enhanced M1 macrophage polarization and CD8+ T cell activation. NEDD4 was upregulated in HCC, directly interacted with ACHE, and mediated its ubiquitination and degradation. Knockdown of ACHE reversed the tumor-suppressive and immune-modulatory effects of NEDD4 silencing. In vivo experiments further confirmed that NEDD4 promoted HCC growth and metastasis through inhibition of ACHE. NEDD4 promoted HCC progression by ubiquitinating and degrading ACHE to reshape the immune microenvironment, providing a novel therapeutic target for HCC immunotherapy. Clinical Trial Number: not applicable.",
+      "url": "https://www.semanticscholar.org/paper/da1820117ce64eb66f49a3a0c15a44b08e971ff4",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "carcinoma",
+        "metastasis",
+        "neural",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Development of an interpretable nomogram and machine learning models for predicting cancer-specific early death in patients with colorectal signet ring cell carcinoma",
+      "authors": [
+        "Fu-Li Gao",
+        "Jian Chen",
+        "Xiao-Dan Xu"
+      ],
+      "venue": "Discover Oncology",
+      "publication_date": "2026-12-14",
+      "doi": "10.1007/s12672-026-06470-3",
+      "s2_paper_id": "dbf029459ec3cf6f64baffba2bf8499e9d737a26",
+      "openalex_id": "https://openalex.org/W7252232337",
+      "abstract": "Colorectal signet ring cell carcinoma (SRCC) is a rare and aggressive histological subtype associated with poor prognosis. Cancer-specific early death (CSED) reflects extremely poor short-term outcomes; however, reliable prediction models remain unavailable. Using the SEER database, we identified 7473 patients with colorectal SRCC diagnosed between 2000 and 2022, including 1261 (16.9%) patients who experienced CSED. The cohort was randomly divided into training ( N = 5231) and test ( N = 2242) cohorts at a 7:3 ratio. For nomogram development, least absolute shrinkage and selection operator (LASSO) regression combined with multivariable logistic regression was used to identify independent predictors. In contrast, machine learning (ML) models were developed using all clinically relevant candidate variables without prior feature selection. Ten ML algorithms were evaluated, including Random Forest, GBM, SVM, Logistic Regression, KNN, XGBoost, AdaBoost, Neural Network, CatBoost, and LightGBM. Model performance was evaluated by discrimination, calibration, and clinical utility. SHAP analysis was performed to interpret model predictions and identify important predictive features. An online prediction calculator was developed based on the nomogram. Seven independent predictors were identified for nomogram construction: AJCC stage, tumor size, surgery, chemotherapy, radiation, marital status, and age. Among the evaluated ML models, CatBoost, which had the highest cross-validated AUC in the training cohort, achieved a test AUC of 0.835. The nomogram showed superior discrimination compared with CatBoost (test AUC: 0.851 vs. 0.835, DeLong P = 0.007), with favorable calibration and clinical utility. SHAP analysis consistently identified AJCC stage and chemotherapy as the most influential predictors across both the CatBoost model and the nomogram. The nomogram and CatBoost model demonstrated good performance for CSED prediction in patients with colorectal SRCC, with the nomogram showing superior predictive performance and interpretability. Further external and prospective validation is required before clinical implementation.",
+      "url": "https://www.semanticscholar.org/paper/dbf029459ec3cf6f64baffba2bf8499e9d737a26",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "carcinoma",
+        "neural",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Triple diagnostic discordance in a spindle cell neoplasm of the oropharynx: A case report",
+      "authors": [
+        "Kshitij Saraswat",
+        "Stuti Shukla",
+        "Sama Rizvi",
+        "V. Khanna",
+        "S. Awasthi"
+      ],
+      "venue": "PANACEA JOURNAL OF MEDICAL SCIENCES",
+      "publication_date": "2026-12-12",
+      "doi": "10.18231/j.pjms.18895.1794905727",
+      "s2_paper_id": "1e981484131807b31b3ae5d9cc8baa7ce4fa724c",
+      "openalex_id": "https://openalex.org/W7250711813",
+      "abstract": "Spindle cell neoplasms of the oropharynx are rare, and pose significant diagnostic challenges due to overlapping clinical, radiological, and histopathological features. We report a case of a 32-year-old male who presented with progressive dysphagia and hoarseness. Clinical examination revealed a smooth oropharyngeal mass without cervical lymphadenopathy. Magnetic resonance imaging suggested a benign peripheral nerve sheath tumor, while fine needle aspiration suggested a pleomorphic adenoma. Transoral excision was performed due to diagnostic uncertainty. Histo-pathological examination demonstrated a spindle cell neoplasm with immuno-histochemical positivity for pan-cytokeratin, CK7, vimentin, and TLE1, raising the differential diagnosis of sarcomatoid carcinoma and monophasic synovial sarcoma. This case highlights the diagnostic limitations of spindle cell tumors of the oropharynx and the importance of clinico-pathological correlation and molecular testing.",
+      "url": "https://www.semanticscholar.org/paper/1e981484131807b31b3ae5d9cc8baa7ce4fa724c",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "carcinoma",
+        "neoplasm",
+        "nerve",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Is perineural invasion a treatment-relevant neural niche in gastrointestinal cancers? Implications for recurrence, resistance and treatment planning",
+      "authors": [
+        "Ö. Günizi",
+        "G. Elpek"
+      ],
+      "venue": "World Journal of Gastrointestinal Oncology",
+      "publication_date": "2026-12-11",
+      "doi": "10.4251/wjgo.127957",
+      "s2_paper_id": "31ced912ba70416c7b50aaadb892ec1a6c1455d0",
+      "openalex_id": "https://openalex.org/W7250397684",
+      "abstract": "Perineural invasion (PNI) is usually recorded as a binary adverse prognostic feature, although its significance varies by tumor type, assessment method, and treatment context. This narrative review examines whether histopathological PNI features provide information beyond presence or absence for clinical risk characterization and understanding the neural niche. Evidence from carcinomas of the upper and lower gastrointestinal tract and the pancreatobiliary system is considered by site, histology, and treatment setting. PNI features, including pattern, depth, nerve caliber, intraneural involvement, and anatomical extent, have organ-specific relevance, but their assessment remains insufficiently standardized. PNI detected after treatment, for example, may mark aggressive residual disease without demonstrating niche-mediated resistance. Findings from mechanistic and spatial studies have supported reciprocal interactions among tumor cells, nerves, Schwann cells, immune cells, and stromal cells. Evidence is most extensive in pancreatic ductal adenocarcinoma, while that from distal cholangiocarcinoma provides emerging PNI-anchored spatial observations. Evidence for direct links between defined PNI morphologies and reproducible cellular or molecular niche states remains limited, particularly in small exploratory cohorts. Retrospective treatment associations and preclinical intervention studies are not yet sufficient to establish predictive biomarkers or validated therapies. Finally, organ-specific definitions and matched histological and spatial assessments in independent cohorts are needed to determine whether PNI features can inform treatment selection or neural-niche-directed strategies.",
+      "url": "https://www.semanticscholar.org/paper/31ced912ba70416c7b50aaadb892ec1a6c1455d0",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "nerve",
+        "neural",
+        "perineural invasion",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Non-invasive detection of peritoneal metastasis in gastric cancer by deep learning-assisted plasma SERSome profiling: a prospective diagnostic study.",
+      "authors": [
+        "Dan Li",
+        "Lu-Ke Zhang",
+        "Bo-Wen Shi",
+        "Sheng Lu",
+        "Xin-Ran Wang",
+        "He-Xia Luo",
+        "Wei-Wu Yao",
+        "Huan Zhang",
+        "Chao Yan"
+      ],
+      "venue": "Nanoscale",
+      "publication_date": "2026-12-07",
+      "doi": "10.1039/d6nr03022j",
+      "s2_paper_id": "058820ae4e104bd19db8322509f31b4b510a177e",
+      "openalex_id": "https://openalex.org/W7242542087",
+      "abstract": "Peritoneal metastasis (PM), the most common mode of distant spread in gastric cancer, carries the highest mortality. Existing tests suffer from poor sensitivity, long turnaround times and a lack of real-time readouts, leaving an unmet clinical need. Therefore, an accurate, rapid and non-invasive test for PM is urgently needed to improve outcomes for gastric cancer patients. In this study, we used SERSomes, an advanced SERS characterization approach using a SERS spectral set, and liquid chromatography-mass spectrometry (LC-MS) to comprehensively and accurately profile the plasma metabolites of gastric cancer patients. Subsequently, different classification models were assessed using multiple evaluation metrics to predict PM based on the plasma SERSomes spectra. We acquired SERS spectra from plasma samples of 95 PM-positive and 90 PM-negative gastric cancer patients. Raman peaks corresponding to lipids, amino acids, and nucleic acids were markedly intensified in plasma from PM-positive patients and these SERS signatures aligned closely with MS-quantified metabolite changes. The convolutional neural-network (CNN) algorithm achieved peak performance-an accuracy of 89.5%, a sensitivity of 90%, a specificity of 88.9%, and an area under the curve value of 0.932-surpassing both conventional machine-learning models and standard preoperative tumor markers or CT assessment. In summary, deep learning-guided SERSomes accurately discriminates peritoneal metastasis from plasma, offering a rapid, non-invasive, and cost-effective diagnostic tool. Moreover, the metabolic remodeling we uncovered in metastatic gastric cancer offers new mechanistic insights that may guide novel therapeutic strategies.",
+      "url": "https://www.semanticscholar.org/paper/058820ae4e104bd19db8322509f31b4b510a177e",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "metastasis",
+        "neural",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Abstract A007: Physics-Informed Neural Network of Longitudinal Circulating Tumor DNA and Perfusion Kinetics Forecasts Therapeutic Response in Advanced Hepatocellular Carcinoma",
+      "authors": [
+        "Shivi Kumar",
+        "Tamara Chan",
+        "I. Dieye"
+      ],
+      "venue": "Clinical Cancer Research",
+      "publication_date": "2026-12-06",
+      "doi": "10.1158/1557-3265.liverca26-a007",
+      "s2_paper_id": "caf00f6e3c4461e42b5da3ac8545e112c43721d0",
+      "openalex_id": "https://openalex.org/W7246521869",
+      "abstract": "\n \n \n Advanced hepatocellular carcinoma exhibits complex resistance mechanisms to combinatorial anti-angiogenic and immunotherapy regimens, necessitating quantitative predictive tools.\n \n \n \n We developed a physics-informed neural network integrating longitudinal circulating tumor DNA (ctDNA) kinetics and dynamic contrast-enhanced MRI perfusion metrics from 64 advanced HCC patients treated with first-line systemic immunotherapy combinations.\n \n \n \n The deep-learning architecture quantified vascular normalization windows, predicting progression-free survival with an AUROC of 0.88. Patients achieving a model-calculated perfusion index threshold above 0.65 experienced a median overall survival of 24.1 months, compared to 9.2 months in below-threshold cohorts (p < 0.0001). Furthermore, dynamic ctDNA clearance tracking predicted objective response rates with 86.5% accuracy prior to radiographic confirmation at week 12.\n \n \n \n Physics-informed neural modeling of vascular perfusion and ctDNA kinetics successfully forecasts therapeutic response and clinical survival in advanced HCC.\n \n \n \n Shivi Kumar, Tamara Chan, Ibra Dieye. Physics-Informed Neural Network of Longitudinal Circulating Tumor DNA and Perfusion Kinetics Forecasts Therapeutic Response in Advanced Hepatocellular Carcinoma [abstract]. In: Proceedings of AACR Special Conference in Cancer Research: Advances in the Pathogenesis and Immune Therapies of Liver Cancer; 2026 Dec 6-8; Austin, TX. Philadelphia (PA): AACR; Clin Cancer Res 2026;32(23_Suppl):Abstract nr A007.\n",
+      "url": "https://www.semanticscholar.org/paper/caf00f6e3c4461e42b5da3ac8545e112c43721d0",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "carcinoma",
+        "neural",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Pulmonary vagus nerve preservation during VATS lobectomy improves postoperative cough: a randomized trial.",
+      "authors": [
+        "B. Shih",
+        "Woo-Hyun Jung",
+        "Jae-Hyun Jeon",
+        "Sukki Cho",
+        "S. Jheon",
+        "Kwhanmien Kim"
+      ],
+      "venue": "Surgical Endoscopy",
+      "publication_date": "2026-12-03",
+      "doi": "10.1007/s00464-026-13507-9",
+      "s2_paper_id": "370a57652c92137c605bbfae292900cfae437578",
+      "openalex_id": "https://openalex.org/W7242426499",
+      "abstract": "BACKGROUND\nPost-lobectomy cough is common after anatomical lung resection with mediastinal lymph node dissection (MLND). We evaluated whether preserving the pulmonary branches of the vagus nerve during MLND reduces postoperative cough and improves cough-specific quality of life.\n\n\nMETHODS\nThis single-center, prospective randomized controlled trial enrolled 214 patients with clinical stage T1-3/N0-1/M0 non-small cell lung cancer undergoing video-assisted thoracoscopic lobectomy with MLND between July 2021 and June 2023 (NCT04923412). Patients were randomized to pulmonary vagal branch preservation (n = 93) or conventional MLND without intentional nerve preservation (n = 99). The primary endpoint was postoperative cough severity measured using a visual analog scale (VAS). Secondary endpoints included Korean Leicester Cough Questionnaire (LCQ-K) scores, pulmonary function, and postoperative complications.\n\n\nRESULTS\nThe nerve-preservation group had significantly lower cough VAS scores from 1 month postoperatively (p < 0.01). Cough-specific quality of life showed significantly different longitudinal trajectories between the groups across the physical, psychological, and social LCQ-K domains (all treatment-by-time interaction p < 0.01), with overall improvement favoring the vagus nerve preservation group.). The early postoperative treatment effect was greater among female patients, whereas surgical laterality did not significantly modify the treatment effect. Postoperative pulmonary function and complication rates did not differ significantly between groups.\n\n\nCONCLUSIONS\nPreservation of pulmonary vagal branches during MLND was associated with less postoperative cough and better cough-specific quality of life after VATS lobectomy. Pulmonary function and perioperative complication rates were similar between groups, although N1 nodal yield was modestly lower with preservation. Exploratory analysis suggested a greater early cough benefit among women; surgical laterality did not significantly modify the treatment effect. Longer-term oncologic evaluation is warranted.",
+      "url": "https://www.semanticscholar.org/paper/370a57652c92137c605bbfae292900cfae437578",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "nerve",
+        "vagal",
+        "vagus"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "From Metabolism to Cancer: The Roles of Adipokines in the Male Reproductive and Urinary System",
+      "authors": [
+        "M. Zarzycka",
+        "M. Kotula-Balak"
+      ],
+      "venue": "Endocrines",
+      "publication_date": "2026-12-03",
+      "doi": "10.3390/endocrines7040080",
+      "s2_paper_id": "56225f106cf8921eb96b0c120c2f9a4c3c9e676a",
+      "openalex_id": "https://openalex.org/W7242378769",
+      "abstract": "Background/Objectives: Excess adipose tissue is implicated in tumor development, growth, and metastasis in various organs and systems. Pathological remodeling of fat deposition sites disrupts adipokine release and signaling. Therefore, these molecules seem to be promising candidates for clinical diagnosis and targeted therapy. However, their integrated pathophysiological roles across the male reproductive and urinary systems remain very much fragmented. The objective of this review is to synthesize current literature data and our experimental findings regarding the main and local mechanisms linking adipokine dysregulation to male reproductive and urological physiology and carcinogenesis. Methods: A structured literature search was performed across PubMed/MEDLINE, Scopus, and Web of Science up to November 2026 using keywords combining classical and emerging adipokines (leptin, adiponectin, omentin, vaspin, chemerin, visfatin, apelin, and resistin) with obesity, male fertility, endocrine regulation, and reproductive and urinary organ cancers. We analyzed peer-reviewed human clinical studies (including case–control, prospective cohorts, and clinical trials), animal models, and in vitro cellular experiments, including our own studies, excluding studies restricted to female reproductive physiology. Results: Adipokines modulate the hypothalamic–pituitary–gonadal axis (HPG), blood–testis barrier integrity, spermatogenesis, and steroidogenesis through mutual interactions with gonadotropin-releasing hormone (GnRH), androgens, and estrogens. Locally, periprostatic (PPTA), perivesical, and perirenal adipose storages form paracrine networks influence detrusor contractility, sensory nerve excitability, and urothelial homeostasis. Clinically, altered serum and seminal adipokine profiles in patients correlate with impaired sperm parameters, higher tumor grades, and poorer survival in prostate and renal cancers, while remaining modifiable by metabolic interventions. Mechanistically, obesity-induced adipokine imbalance results in chronic inflammation, epithelial–mesenchymal transition, Warburg-like metabolic reprogramming, and apoptosis avoidance. Conclusions: Adipokine signaling connects endocrine dysfunction with local tissue remodeling across both the male reproductive and urinary systems. Further mechanistic and prospective clinical studies are needed to clarify their diagnostic and prognostic usefulness.",
+      "url": "https://www.semanticscholar.org/paper/56225f106cf8921eb96b0c120c2f9a4c3c9e676a",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "metastasis",
+        "nerve",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Spectral-Property-Aware Deep Learning Identifies High-Performance Luminescent Nanoclusters for Esophageal Carcinoma-Targeted NIR Imaging.",
+      "authors": [
+        "Dong-Hua Luo",
+        "Li-Pei Lin",
+        "Li-Peng Chen",
+        "Zi-Yan Liang",
+        "Jin-Chang Yin"
+      ],
+      "venue": "Journal of Physical Chemistry Letters",
+      "publication_date": "2026-12-03",
+      "doi": "10.1021/acs.jpclett.6c03392",
+      "s2_paper_id": "684b4940296538a020af02e69ee304e52cad6d3d",
+      "openalex_id": "https://openalex.org/W7242432137",
+      "abstract": "Absorption/emission peak wavelengths and photoluminescence quantum yields are the key optical metrics of metal nanoclusters, yet their structure-property relationships are intricate and their development still relies on trial and error. Herein, we establish a prediction framework based on spectral-property-aware triplet loss (SAT-Loss), using an attention-based message-passing neural network as the backbone, integrating descriptors and fingerprints selected through three screening stages, and predicting all three metrics end-to-end; through in-batch triplet mining with label-difference soft margins, the loss aligns distances in the molecular representation with property differences. Five-fold cross-validation affords R2 values of 0.877, 0.832, and 0.802 for three metric predictions, outperforming the mean-squared error baseline and hybrid models. SHAP analysis reveals that metal core size and composition dominate absorption, ligand unsaturation tunes emission, and shell rigidity enhances quantum yield. The thereby screened Au22 nanocluster exhibits intense NIR emission and a quantum yield of 7.4%, substantially exceeding the 0.2% recorded for the Au25 nanocluster; after dual-targeting modification, it enables highly efficient NIR optical imaging of esophageal cancer cells and tumor-bearing mice with good biosafety. This work provides a new perspective on the rational design of nanocluster-based optical probes.",
+      "url": "https://www.semanticscholar.org/paper/684b4940296538a020af02e69ee304e52cad6d3d",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "carcinoma",
+        "neural",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Cytological, histopathological, immunophenotypic, and molecular characterization of primary pulmonary adenoid cystic carcinoma: A retrospective study highlighting NOTCH1 mutation",
+      "authors": [
+        "Z. Zou",
+        "Zhi-Yue Su",
+        "Jin-Xing Zhou",
+        "Chen-Xi Shi",
+        "Yu-Hong Wang",
+        "H. Ni",
+        "Shan Huang",
+        "Sheng-Hua Zhan",
+        "Ling-Chuan Guo"
+      ],
+      "venue": "CytoJournal",
+      "publication_date": "2026-12-03",
+      "doi": "10.25259/cytojournal_98_2026",
+      "s2_paper_id": "7af6c3c5de18cf60e7a933711d3f7ad7fc434d9e",
+      "openalex_id": "https://openalex.org/W7242401964",
+      "abstract": "\n \n The objectives of the study are to investigate the clinical, pathological, immunophenotypic, and molecular genetic characterization of primary pulmonary adenoid cystic carcinoma (PACC) and explore potential prognostic factors.\n \n \n \n We retrospectively analyzed the cytology, histopathology, immunohistochemistry (IHC), next-generation sequencing (NGS), and MYB proto-oncogene, transcription factor (MYB) break-apart results of 18 PACC cases. Patient follow-up was also conducted.\n \n \n \n \n The patients were 11 males and 7 females. Tumors occurred in the trachea/bronchus (9 cases), lung lobes (8 cases), or both (1 case). The cytological manifestations of a typical PACC case showed translucent globule-like or mucinous material interspersed among three-dimensionally arranged nested clusters of basaloid tumor cells. Histopathologically, tumor cells exhibited cribriform, tubular, or solid patterns, with some cases showing nerve invasion, necrosis, pleural involvement, positive margins, or lymph node metastases. IHC showed expression of CK8/18, CK7, CD117, P63, Smooth Muscle Actin (SMA) in all cases, and collagen IV in stroma; Ki-67 ranged from 2–40%.\n MYB\n gene break-apart was detected in 75% (6/8) of cases tested. NGS (14 cases) revealed NOTCH1 as the predominant mutated gene (7/14, 50%), implicating the NOTCH pathway. 71.4% (5/7) of cases with identifiable NOTCH1 mutations had solid components, and 28.6% (2/7) developed metastasis or resulted in death. Follow-up (5–121 months) showed 16 surviving patients, including one with liver metastasis; two deaths occurred with rib or lumbar metastasis after surgery. Exploratory univariate analysis suggested that T stage, M stage, and peribronchial adipose tissue infiltration were associated with prognosis in PACC. However, due to the limited number of events (only 2 deaths), validation in larger cohorts is required.\n \n \n \n \n Distinguishing primary PACC from other lung tumors requires integrated histopathological, IHC, and genetic evaluation. Frequent MYB rearrangements and NOTCH1 mutations suggest their potential value in clinical diagnosis and treatment.\n",
+      "url": "https://www.semanticscholar.org/paper/7af6c3c5de18cf60e7a933711d3f7ad7fc434d9e",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "carcinoma",
+        "metastasis",
+        "nerve",
+        "tumor"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Immunohistochemical Expression of E-cadherin, EGFR, p53 and HER2/ neu and their Association with Clinicopathological Parameters in Gastric Carcinoma across Different Histological Subtypes: A Cross-sectional Study",
+      "authors": [
+        "Sudhashree Panda",
+        "Puspanjali Mishra",
+        "Jagdish Kumar Behera",
+        "Sarmistha Subhadarsini",
+        "Pranati Mohanty"
+      ],
+      "venue": "Journal of Clinical and Diagnostic Research",
+      "publication_date": "2027-01-01",
+      "doi": "10.7860/jcdr/2027/89644.24892",
+      "s2_paper_id": "08b8144072855ddfbc948042ca2472e17c3a1ff9",
+      "openalex_id": "https://openalex.org/W7242285010",
+      "abstract": "Introduction: Gastric carcinoma remains a major global health concern. According to Global Cancer Observatory (GLOBOCAN) 2022 it is the fifth most common malignancy worldwide and the fifth leading cause of cancer-related death. Prognosis is traditionally based on clinical staging, but molecular biomarkers such as E-cadherin, Epidermal Growth Factor Receptor (EGFR), Cellular Tumour Antigen (p53) and Human Epidermal Growth Factor Receptor 2 (HER2/neu) may help refine prognostication and guide therapy.\n\nAim: To evaluate the immunohistochemical expression of E-cadherin, EGFR, p53 and HER2/neu in gastric carcinoma and to assess their association with clinicopathological parameters.\n\nMaterials and Methods: The present hospital-based crosssectional study was conducted at MKCG Medical College and Hospital, a tertiary care hospital in southern Odisha, from December 2022 to July 2024. A total of 49 histologically confirmed gastric adenocarcinomas were included. Immunohistochemistry (IHC) was performed on formalin-fixed, paraffin-embedded sections. Marker status was analysed against World Health Organisation (WHO) histological type, histological grade, Lauren classification, lymphocytic response, depth of invasion, lymph node status, lymphovascular invasion and perineural invasion; the last four were assessed in gastrectomy specimens only. Fisher’s-exact test was used, with p<0.05 taken as significant.\n\nResults: Most patients were males 37 (75.5%) and aged 50 years or more 35 (71.42%). Tubular adenocarcinoma was the commonest WHO subtype 32 (65.3%) and the intestinal type predominated by Lauren classification 30 (61.22%). Loss of E-cadherin was significantly associated with WHO histological type, Lauren classification and histological grade (p <0.0001 for each); loss was observed in all 14 diffuse-type tumours and in 17 of 22 poorly differentiated tumours, and was also associated with lymphovascular invasion (p=0.0112). EGFR expression was significantly associated with histological grade (p<0.001), with positivity in 15 of 22 poorly differentiated tumours compared with none of the seven well differentiated tumours, and with lymphovascular invasion (p=0.0414) and perineural invasion (p=0.0099). HER2/neu positivity was associated with WHO histological type (p=0.0181) and Lauren classification (p=0.0171), being largely confined to tubular and papillary, intestinal-type tumours. p53 expression was associated with histological grade (p=0.0285).\n\nConclusion: Loss of E-cadherin was associated with poorly cohesive and diffuse-type tumours, higher histological grade and lymphovascular invasion, supporting its role as a marker of tumour cell dissociation. EGFR expression was associated with higher grade and with local tumour spread. HER2/neu positivity was largely confined to gland-forming, intestinaltype tumours, which matters given the availability of targeted therapy. p53 positivity indicates aggressiveness. These markers add information beyond routine histopathology and may aid risk stratification.",
+      "url": "https://www.semanticscholar.org/paper/08b8144072855ddfbc948042ca2472e17c3a1ff9",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "carcinoma",
+        "perineural invasion"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Unilateral Versus Bilateral Prophylactic Central Neck Dissection in Clinically Node Negative Papillary Thyroid Carcinoma: A Prospective Randomized Comparative Study",
+      "authors": [
+        "Ibrahim Khaled Raslan",
+        "M. F. A. Kashwaa",
+        "G. Abdalla",
+        "George Magdy Halim Khella"
+      ],
+      "venue": "Ain Shams Journal of Surgery",
+      "publication_date": "2027-01-01",
+      "doi": "10.21608/asjs.2026.539461.1316",
+      "s2_paper_id": "140eaca04031d62d2cbd564b13fcc8e547c4bffa",
+      "openalex_id": "https://openalex.org/W7253843498",
+      "abstract": "\n Introduction:\n Over 80% of differentiated thyroid carcinomas are papillary thyroid carcinomas, which have a high\n \n chance of survival. However, up to 60% of patients who are clinically node negative develop concealed central\n lymph node metastases. The degree of preventative central neck dissection is still debatable, even if therapeutic\n central neck dissection is necessary for clinically positive nodal illness. International guidelines from the National\n Comprehensive Cancer Network, the American Thyroid Association, and the European Thyroid Association note\n the benefits of staging but warn against greater morbidity in the absence of a demonstrated survival advantage.\n \n Aim of work:\n To evaluate the effects of unilateral versus bilateral preventive central neck dissection in cases of\n \n papillary thyroid cancer that are clinically node-negative.\n \n Patients and methods:\n Forty patients with clinically node-negative papillary thyroid cancer who underwent\n \n total thyroidectomy and either unilateral or bilateral prophylactic central neck dissection were included in this\n prospective randomized research. Outcomes assessed included operative time, lymph node yield, postoperative\n hypocalcemia, recurrent laryngeal nerve palsy, and early recurrence.\n \n Results:\n The group that underwent unilateral dissection had a lower operating time. Although there was no\n \n discernible difference in the rates of complications or the discovery of metastatic nodes between the groups,\n bilateral dissection produced a greater total number of lymph nodes. During follow-up, there was no discernible\n difference in early recurrence.\n \n Conclusion:\n Unilateral prophylactic central neck dissection provides comparable short-term oncological and\n \n postoperative outcomes to bilateral dissection, with a significantly shorter operative time and no statistically\n significant increase in measured postoperative morbidity. Routine bilateral preventive central neck dissection\n should therefore be considered selectively in clinically node-negative papillary thyroid carcinoma.",
+      "url": "https://www.semanticscholar.org/paper/140eaca04031d62d2cbd564b13fcc8e547c4bffa",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "matched_terms": [
+        "cancer",
+        "carcinoma",
+        "nerve"
+      ],
+      "cites_seed": false,
+      "first_seen_week": "2026-W53"
+    }
+  ]
+}
