@@ -2,7 +2,7 @@
   "lens": "lens3",
   "lens_name": "암과 신경 (cancer neuroscience)",
   "week": "2026-W53",
-  "generated_at": "2027-01-02T22:51:56+11:00",
+  "generated_at": "2027-01-02T22:58:28+11:00",
   "window": {
     "from": "2026-12-03",
     "to": "2027-01-02"
@@ -17,70 +17,89 @@
       "title": "The neuroscience of cancer",
       "doi": "10.1038/s41586-023-05968-y",
       "s2_paper_id": "461c1ae60bad147f44289f0eea5962fe5e99c6f9",
-      "openalex_id": "https://openalex.org/W4380550728"
+      "openalex_id": "https://openalex.org/W4380550728",
+      "require_terms": null
     },
     {
       "label": "S2",
       "title": "Cancer neuroscience: State of the field, emerging directions",
       "doi": "10.1016/j.cell.2023.02.002",
       "s2_paper_id": "b0c672a0dafde21f8a2c0ff58ab2ffe0f632c28f",
-      "openalex_id": "https://openalex.org/W4365446430"
+      "openalex_id": "https://openalex.org/W4365446430",
+      "require_terms": null
     },
     {
       "label": "S3",
       "title": "Roadmap for the emerging field of cancer neuroscience",
       "doi": "10.1016/j.cell.2020.03.034",
       "s2_paper_id": "b9de4ffdba4a54d1e48b3ea80c1b6675b2e6145c",
-      "openalex_id": "https://openalex.org/W3017089772"
+      "openalex_id": "https://openalex.org/W3017089772",
+      "require_terms": null
     },
     {
       "label": "S4",
       "title": "Cancer hallmarks intersect with neuroscience in the tumor microenvironment",
       "doi": "10.1016/j.ccell.2023.02.012",
       "s2_paper_id": "3a8fdae0f0eca54b733f6b24ec9ef57bef9be14c",
-      "openalex_id": "https://openalex.org/W4324046265"
+      "openalex_id": "https://openalex.org/W4324046265",
+      "require_terms": null
     },
     {
       "label": "S5",
       "title": "Denervation suppresses gastric tumorigenesis",
       "doi": "10.1126/scitranslmed.3009569",
       "s2_paper_id": "3d896dd9710a4d1621254f8fc2e6211dc1cea881",
-      "openalex_id": "https://openalex.org/W2113774043"
+      "openalex_id": "https://openalex.org/W2113774043",
+      "require_terms": null
     },
     {
       "label": "S6",
       "title": "Nerve growth factor promotes gastric tumorigenesis through aberrant cholinergic signaling",
       "doi": "10.1016/j.ccell.2016.11.005",
       "s2_paper_id": "2e29b96b641f47056175138af0cb72827d693cb7",
-      "openalex_id": "https://openalex.org/W2562236228"
+      "openalex_id": "https://openalex.org/W2562236228",
+      "require_terms": null
     },
     {
       "label": "S7",
       "title": "Cholinergic signaling via muscarinic receptors directly and indirectly suppresses pancreatic tumorigenesis and cancer stemness",
       "doi": "10.1158/2159-8290.cd-18-0046",
       "s2_paper_id": "e293832a21ce6ab1287c39ecc45f872bd6dcf8ea",
-      "openalex_id": "https://openalex.org/W2891570794"
+      "openalex_id": "https://openalex.org/W2891570794",
+      "require_terms": null
     },
     {
       "label": "S8",
       "title": "Subdiaphragmatic vagotomy promotes tumor growth and reduces survival via TNFα in a murine pancreatic cancer model",
       "doi": "10.18632/oncotarget.15019",
       "s2_paper_id": "3d5b2d28a792d6df302b399f3ad8288119474c96",
-      "openalex_id": "https://openalex.org/W2584887617"
+      "openalex_id": "https://openalex.org/W2584887617",
+      "require_terms": null
     },
     {
       "label": "S9",
       "title": "Vagus nerve signal has an inhibitory influence on the development of peritoneal metastasis in murine gastric cancer",
       "doi": "10.1038/s41598-024-58440-w",
       "s2_paper_id": "3e563863b5b7c7f85e5d951db79a5f01f37a1af6",
-      "openalex_id": "https://openalex.org/W4393861053"
+      "openalex_id": "https://openalex.org/W4393861053",
+      "require_terms": null
     },
     {
       "label": "S10",
       "title": "Pathological tau propagation from the brain to the colon via the vagal efferent pathway in Alzheimer's disease",
       "doi": "10.1136/gutjnl-2024-334571",
       "s2_paper_id": "b32ccde4c3b2d48da80d97ddcdc8322d33c33c70",
-      "openalex_id": "https://openalex.org/W4413898718"
+      "openalex_id": "https://openalex.org/W4413898718",
+      "require_terms": [
+        "cancer",
+        "tumor",
+        "tumour",
+        "neoplasm",
+        "carcinoma",
+        "metastasis",
+        "oncology",
+        "malignan*"
+      ]
     }
   ],
   "query": null,
@@ -169,10 +188,14 @@
     "overlap_by_doi": 18,
     "overlap_by_title_no_doi": 0,
     "merged_unique": 49,
+    "seed_rule_removed_link": {
+      "S10": 4
+    },
+    "dropped_by_seed_rule": 4,
     "already_seen": 0,
     "excluded": 0,
-    "new_candidates": 49,
-    "kept": 49,
+    "new_candidates": 45,
+    "kept": 45,
     "carried_to_backlog": 0,
     "not_carried": 0
   },
@@ -996,39 +1019,6 @@
       "first_seen_week": "2026-W53"
     },
     {
-      "title": "Insights from the gut to Alzheimer's disease: from disease mechanisms to therapeutic opportunities.",
-      "authors": [
-        "Yu-Nan Li",
-        "Bei-Yu Zhang",
-        "Huan Li",
-        "Xi-Nai Shen",
-        "Zhe-Ying Zhu"
-      ],
-      "venue": "Frontiers in Aging Neuroscience",
-      "publication_date": "2026-12-17",
-      "doi": "10.3389/fnagi.2026.1991156",
-      "s2_paper_id": "30a1084b71d1adda0786813d6f4ec66542f11312",
-      "openalex_id": "https://openalex.org/W7252728514",
-      "abstract": "Alzheimer's disease (AD) is a progressive neurodegenerative disorder for which effective preventive strategies remain limited. Increasing evidence suggests that the gut-brain axis may contribute to AD pathogenesis through bidirectional communication between the intestinal and central nervous systems. In this review, we examine three interconnected components of gut-brain communication: intestinal barrier integrity, enteric nervous system and vagal signalling, and hormonal regulation. We first discuss alterations of the intestinal barrier in AD, including disruption of tight junctions, mucus homeostasis, and intestinal immune function, which may increase the systemic exposure to inflammatory mediators and other gut-derived factors. We then examine the enteric nervous system and vagus nerve as neural routes through which peripheral inflammatory signals, microbiome-derived metabolites, and pathological proteins may influence the brain. Finally, we discuss hormonal communication, focusing on the hypothalamic-pituitary-adrenal axis, cortisol, insulin, GLP-1, and ghrelin, and their potential roles in metabolic, inflammatory, and neuronal dysfunction in AD. Based on these mechanisms, we propose a framework for evaluating gut-brain-targeted interventions according to their effects across these interconnected pathways. As an example, GLP-1 receptor agonists demonstrate potential to modulate multiple components of the gut-brain axis while improving metabolic function and AD-related outcomes, highlighting their potential as candidates for preventive intervention. Further investigation is required to establish whether restoring gut-brain homeostasis can delay or prevent AD progression.",
-      "url": "https://www.semanticscholar.org/paper/30a1084b71d1adda0786813d6f4ec66542f11312",
-      "sources": [
-        "openalex",
-        "semanticscholar"
-      ],
-      "cited_seeds": [
-        "S10"
-      ],
-      "cites_seed": true,
-      "matched_terms": [
-        "nerve",
-        "neural",
-        "neuronal",
-        "vagal",
-        "vagus"
-      ],
-      "first_seen_week": "2026-W53"
-    },
-    {
       "title": "Sympathetic Innervation Drives Osteosarcoma Progression via β-Adrenergic Pathways.",
       "authors": [
         "Zhen Wang",
@@ -1123,34 +1113,6 @@
       "cites_seed": true,
       "matched_terms": [
         "tumor"
-      ],
-      "first_seen_week": "2026-W53"
-    },
-    {
-      "title": "The gut-brain axis in Alzheimer’s and Parkinson’s diseases: mechanisms and investigational microbiome-based interventions",
-      "authors": [
-        "Su-Juan Sun",
-        "Si-Min Song",
-        "Xin Yang",
-        "Long-Fei Jia"
-      ],
-      "venue": "Medical Review",
-      "publication_date": "2026-12-16",
-      "doi": "10.1515/mr-2026-0062",
-      "s2_paper_id": "a037e547db21cd0924643fe7bd053c24c18a40e3",
-      "openalex_id": "https://openalex.org/W7252457214",
-      "abstract": "Abstract Neurodegenerative diseases are complex disorders driven by genetic, immune, metabolic, and environmental factors. The gut-brain axis provides a framework for understanding their pathogenesis and progression. Evidence indicates that Alzheimer’s disease (AD) and Parkinson’s disease (PD) are associated with gut microbiota dysbiosis, metabolic alterations, intestinal barrier disruption, and immune dysregulation. Gut microbiota and microbial metabolites influence central nervous system homeostasis through vagal, immune-inflammatory, neuroendocrine, and blood-brain barrier pathways. Experimental evidence implicates these pathways in neuroinflammation and pathological protein propagation in preclinical models, whereas human causal evidence remains limited. Interactions between host genetics and gut microbial profiles may shape disease vulnerability and clinical heterogeneity. Advances in multi-omics, synthetic biology, and artificial intelligence have broadened research on microbiome-based interventions. Traditional approaches, including probiotics, prebiotics, and fecal microbiota transplantation, are under early clinical investigation for AD and PD, whereas emerging approaches, such as engineered probiotics, phage-based microbiome editing, synthetic consortia, and postbiotics, remain largely preclinical. This review summarizes gut-brain axis mechanisms in AD and PD, highlights recent advances in therapeutic strategies, and discusses prospects for stratified modulation informed by integrated “microbiota-metabolism-immunity” network analysis and individualized intervention design. These strategies may inform future research, but their clinical benefit in AD and PD remains unproven.",
-      "url": "https://www.semanticscholar.org/paper/a037e547db21cd0924643fe7bd053c24c18a40e3",
-      "sources": [
-        "openalex",
-        "semanticscholar"
-      ],
-      "cited_seeds": [
-        "S10"
-      ],
-      "cites_seed": true,
-      "matched_terms": [
-        "vagal"
       ],
       "first_seen_week": "2026-W53"
     },
@@ -1530,63 +1492,6 @@
       ],
       "cited_seeds": [
         "S2"
-      ],
-      "cites_seed": true,
-      "matched_terms": [],
-      "first_seen_week": "2026-W53"
-    },
-    {
-      "title": "Cellular and molecular mechanisms underlying the potential use of vagus nerve stimulation in Parkinson’s disease and Alzheimer’s disease",
-      "authors": [
-        "Weixin Lv",
-        "Chengji Jiang",
-        "Tao Sun"
-      ],
-      "venue": "Brain Research Bulletin",
-      "publication_date": "2026-12-25",
-      "doi": "10.1016/j.brainresbull.2026.112287",
-      "s2_paper_id": null,
-      "openalex_id": "https://openalex.org/W7254441535",
-      "abstract": "Vagus nerve stimulation (VNS) can engage ascending sensory pathways and peripheral immune circuits. This narrative review compares implanted cervical, transcutaneous auricular and transcutaneous cervical VNS in Parkinson's disease (PD) and Alzheimer's disease (AD). In parkinsonian rats, blocking tropomyosin receptor kinase B (TrkB) prevented preservation of nigrostriatal markers, yet locomotor improvement persisted. In a mouse model of amyloid pathology, pharmacological experiments implicated hippocampal P2X7 receptors in the memory response to auricular stimulation. In PD, pooled estimates favored auricular stimulation for motor scores and stride length, while effects on gait speed and sustained mobility remain uncertain. In AD, two early reports of implanted VNS drew on overlapping cohorts and lacked controls, thus stable cognitive scores cannot be attributed to stimulation. Adequately powered, sham-controlled trials should assess sustained mobility in PD and memory and daily function in biomarker-confirmed AD, with long-term follow-up and objective measures of target engagement. Clinical evidence remains preliminary to demonstrate whether VNS intervention and physical therapy improve treatment of PD and AD.",
-      "url": "https://doi.org/10.1016/j.brainresbull.2026.112287",
-      "sources": [
-        "openalex"
-      ],
-      "cited_seeds": [
-        "S10"
-      ],
-      "cites_seed": true,
-      "matched_terms": [
-        "nerve",
-        "vagus"
-      ],
-      "first_seen_week": "2026-W53"
-    },
-    {
-      "title": "Unravelling the mechanisms of probiotics in alleviating Alzheimer's disease by modulating the gut-brain axis – A review",
-      "authors": [
-        "Yunting Wang",
-        "Fengxia Lv",
-        "Xinyi Pang",
-        "Wenqing Xu",
-        "Xiangfei Li",
-        "Jing Sun",
-        "Ian F. Connerton",
-        "Zhaoxin Lu",
-        "Yingjian Lu"
-      ],
-      "venue": "Ageing Research Reviews",
-      "publication_date": "2026-12-24",
-      "doi": "10.1016/j.arr.2026.103494",
-      "s2_paper_id": null,
-      "openalex_id": "https://openalex.org/W7254282023",
-      "abstract": null,
-      "url": "https://doi.org/10.1016/j.arr.2026.103494",
-      "sources": [
-        "openalex"
-      ],
-      "cited_seeds": [
-        "S10"
       ],
       "cites_seed": true,
       "matched_terms": [],
