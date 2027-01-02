@@ -1,0 +1,768 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>이번 주 새 논문 — 2026-W53 · 렌즈 3 신경과 암</title>
+<meta name="description" content="렌즈 3(신경과 암) 씨앗 논문을 인용한 새 논문 45편의 한국어 제목과 요약. 2026-W53.">
+<meta name="keywords" content="렌즈3,신경과 암,cancer neuroscience,새 논문,2026-W53">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+      :root {
+        --bg: #f5f2fb;
+        --surface: #ffffff;
+        --surface-2: #ece7fb;
+        --ink: #241d33;
+        --ink-soft: #554d6b;
+        --ink-faint: #7d7594;
+        --line: #ddd3f5;
+        --teal: #6d4fc2;
+        --green: #0f8a5e;
+        --green-soft: #d9f0e2;
+        --teal-soft: #ece7fb;
+        --rust: #b0512b;
+        --rust-soft: #f6e3d8;
+        --gold: #a97a12;
+        --gold-soft: #f3ead0;
+        --shadow: 0 1px 3px rgba(29, 38, 33, .08), 0 8px 24px rgba(29, 38, 33, .06);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #14101d;
+          --surface: #1e1930;
+          --surface-2: #282040;
+          --ink: #efeafd;
+          --ink-soft: #c4bce0;
+          --ink-faint: #9d94bd;
+          --line: #3a3158;
+          --teal: #b79cff;
+          --green: #3cc68a;
+          --green-soft: #123d2a;
+          --teal-soft: #2e2748;
+          --rust: #e08a5f;
+          --rust-soft: #3a2a20;
+          --gold: #dfb44e;
+          --gold-soft: #38301c;
+          --shadow: 0 1px 3px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Noto Sans KR", -apple-system, "Malgun Gothic", sans-serif;
+        font-size: 16px;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+      .wrap { max-width: 1060px; margin: 0 auto; padding: 0 20px 72px; }
+      h1, h2, h3 { font-family: "Noto Serif KR", "Noto Sans KR", serif; line-height: 1.3; }
+      a { color: var(--teal); overflow-wrap: anywhere; word-break: break-word; }
+
+      /* ---------- 머리글 ---------- */
+      header.intro { padding: 44px 0 8px; }
+      .intro .series { font-size: 13px; font-weight: 700; letter-spacing: .14em; color: var(--teal); margin: 0 0 10px; }
+      .intro h1 { font-size: clamp(30px, 6vw, 46px); font-weight: 900; margin: 0 0 14px; }
+      .intro p.lede { font-size: 17px; color: var(--ink-soft); max-width: 44em; margin: 0; }
+      .intro p.lede strong { color: var(--ink); }
+      .stat-strip {
+        display: flex; flex-wrap: wrap; gap: 12px; margin: 26px 0 4px;
+      }
+      .stat {
+        flex: 1 1 200px; background: var(--surface); border: 1px solid var(--line);
+        border-radius: 10px; padding: 14px 16px; box-shadow: var(--shadow);
+      }
+      .stat .num { font-family: "Noto Serif KR", serif; font-size: 26px; font-weight: 900; color: var(--teal); }
+      .stat .cap { font-size: 13px; color: var(--ink-soft); margin-top: 2px; }
+
+      /* ---------- 섹션 공통 ---------- */
+      section { margin-top: 52px; }
+      .sec-head { margin-bottom: 6px; }
+      .sec-head h2 { font-size: clamp(23px, 4.5vw, 30px); font-weight: 900; margin: 0 0 6px; }
+      .sec-head p { color: var(--ink-soft); margin: 0; max-width: 46em; }
+
+      /* ---------- 흐름 지도 ---------- */
+      .flow-layout { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 28px; margin-top: 22px; align-items: start; }
+      @media (max-width: 820px) { .flow-layout { grid-template-columns: 1fr; } }
+      .timeline { position: relative; padding-left: 30px; }
+      .timeline::before {
+        content: ""; position: absolute; left: 10px; top: 8px; bottom: 8px; width: 3px;
+        background: linear-gradient(var(--line), var(--teal) 55%, var(--rust));
+        border-radius: 2px;
+      }
+      .era { position: relative; margin-bottom: 10px; }
+      .era button {
+        width: 100%; text-align: left; cursor: pointer;
+        background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+        padding: 12px 16px 12px 18px; color: var(--ink);
+        font-family: inherit; font-size: 15px; box-shadow: var(--shadow);
+        display: block;
+      }
+      .era button:hover { border-color: var(--teal); }
+      .era .dot {
+        position: absolute; left: -30px; top: 16px; width: 23px; height: 23px;
+        display: flex; align-items: center; justify-content: center;
+      }
+      .era .dot::after {
+        content: ""; width: 13px; height: 13px; border-radius: 50%;
+        background: var(--bg); border: 3px solid var(--ink-faint);
+      }
+      .era.paper .dot::after { border-color: var(--teal); background: var(--teal); }
+      .era.community .dot::after { border-color: var(--rust); background: var(--rust); }
+      .era.active button { border-color: var(--teal); outline: 2px solid var(--teal-soft); }
+      .era .when { font-size: 12.5px; font-weight: 700; letter-spacing: .06em; color: var(--teal); }
+      .era.community .when { color: var(--rust); }
+      .era .what { font-weight: 700; font-size: 16px; display: block; margin-top: 1px; }
+      .era .hint { font-size: 13px; color: var(--ink-faint); display: block; }
+
+      .detail {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+        box-shadow: var(--shadow); padding: 22px; position: sticky; top: 16px;
+      }
+      @media (max-width: 820px) { .detail { position: static; } }
+      .detail .d-when { font-size: 13px; font-weight: 700; letter-spacing: .08em; color: var(--teal); margin: 0 0 4px; }
+      .detail h3 { font-size: 21px; font-weight: 900; margin: 0 0 10px; }
+      .detail p { color: var(--ink-soft); margin: 0 0 12px; font-size: 15px; }
+      .detail .d-papers { border-top: 1px dashed var(--line); padding-top: 12px; margin-top: 4px; }
+      .detail .d-papers .lbl { font-size: 12px; font-weight: 700; letter-spacing: .1em; color: var(--ink-faint); margin-bottom: 6px; }
+      .detail .d-papers div.item { font-size: 14px; margin-bottom: 4px; }
+      .tag {
+        display: inline-block; font-size: 12px; font-weight: 500; padding: 2px 9px;
+        border-radius: 999px; background: var(--surface-2); color: var(--ink-soft);
+        border: 1px solid var(--line); margin: 0 4px 4px 0;
+      }
+      .tag.t-teal { background: var(--teal-soft); color: var(--teal); border-color: transparent; font-weight: 700; }
+      .tag.t-rust { background: var(--rust-soft); color: var(--rust); border-color: transparent; font-weight: 700; }
+      .tag.t-gold { background: var(--gold-soft); color: var(--gold); border-color: transparent; font-weight: 700; }
+
+      /* ---------- 주제 관계 ---------- */
+      .net-box {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+        box-shadow: var(--shadow); padding: 10px 6px 4px; margin-top: 20px;
+      }
+      .net-box svg { width: 100%; height: auto; display: block; }
+      .net-node { cursor: pointer; }
+      .net-node circle { fill: var(--surface-2); stroke: var(--line); stroke-width: 1.5; transition: all .15s; }
+      .net-node text { fill: var(--ink); font-family: "Noto Sans KR", sans-serif; font-weight: 700; pointer-events: none; }
+      .net-node.core circle { fill: var(--teal); stroke: var(--teal); }
+      .net-node.core text { fill: #fff; }
+      @media (prefers-color-scheme: dark) { .net-node.core text { fill: #0c1512; } }
+      .net-node.dim { opacity: .28; }
+      .net-node.lit circle { stroke: var(--teal); stroke-width: 3; }
+      .net-edge { stroke: var(--line); stroke-width: 2; transition: all .15s; }
+      .net-edge.dim { opacity: .25; }
+      .net-edge.lit { stroke: var(--teal); stroke-width: 3; }
+      .net-edge.weak { stroke: #9a9a9a; stroke-width: 1.6; stroke-dasharray: 5 4; }
+      .net-edge.gap { stroke: #2563eb; stroke-width: 1.8; stroke-dasharray: 7 5; }
+      .net-edge-label { font-family: "Noto Sans KR", sans-serif; font-size: 11.5px; font-weight: 600; fill: var(--ink-soft); text-anchor: middle; pointer-events: auto; cursor: pointer; paint-order: stroke; stroke: var(--surface); stroke-width: 4px; stroke-linejoin: round; }
+      .net-edge-label.weak { fill: #8a8a8a; font-weight: 500; }
+      .net-edge-label.gap { fill: #2563eb; font-weight: 700; }
+      .net-edge-label.dim { opacity: .2; }
+      .net-layer { font-family: "Noto Sans KR", sans-serif; font-size: 10.5px; font-weight: 700; letter-spacing: .12em; fill: var(--ink-faint); }
+      .net-legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--ink-soft); margin-top: 12px; }
+      .net-legend .sw { display: inline-block; width: 26px; border-top: 2.5px solid var(--line); vertical-align: middle; margin-right: 6px; }
+      .net-legend .sw.weak { border-top: 2px dashed #9a9a9a; }
+      .net-legend .sw.gap { border-top: 2.5px dashed #2563eb; }
+      .net-info { margin-top: 10px; font-size: 13.5px; color: var(--ink-soft); background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; min-height: 2.6em; }
+      .net-info b { color: var(--ink); }
+      .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+      .chip {
+        cursor: pointer; font-family: inherit; font-size: 14px; font-weight: 500;
+        padding: 6px 14px; border-radius: 999px; min-height: 2.25rem;
+        background: var(--surface); color: var(--ink); border: 1px solid var(--line);
+      }
+      .chip:hover { border-color: var(--teal); }
+      .chip.on { background: var(--teal); border-color: var(--teal); color: #fff; font-weight: 700; }
+      @media (prefers-color-scheme: dark) { .chip.on { color: #0c1512; } }
+      .net-note { font-size: 13.5px; color: var(--ink-faint); margin-top: 10px; }
+
+      /* ---------- 계보 ---------- */
+      .lineage { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 20px; }
+      .lab {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+        box-shadow: var(--shadow); padding: 18px;
+      }
+      .lab .inst { font-size: 12.5px; font-weight: 700; letter-spacing: .08em; color: var(--gold); margin: 0 0 2px; }
+      .lab h3 { font-size: 19px; margin: 0 0 8px; font-weight: 900; }
+      .lab p { font-size: 14px; color: var(--ink-soft); margin: 0 0 10px; }
+      .lab .who { border-top: 1px dashed var(--line); padding-top: 10px; font-size: 14px; }
+      .lab .who b { color: var(--teal); }
+      .lab .arrow { color: var(--ink-faint); font-weight: 400; }
+
+      /* ---------- 논문 목록 ---------- */
+      .tools { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; align-items: center; }
+      .tools input[type="search"] {
+        flex: 1 1 240px; font-family: inherit; font-size: 16px; padding: 10px 14px;
+        border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+        min-height: 2.75rem;
+      }
+      .tools input[type="search"]:focus { outline: 2px solid var(--teal); outline-offset: 1px; }
+      .count-line { font-size: 13.5px; color: var(--ink-faint); margin: 14px 0 0; }
+      .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; margin-top: 12px; }
+      .card {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+        box-shadow: var(--shadow); padding: 18px; display: flex; flex-direction: column;
+      }
+      .card .c-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+      .card .year { font-family: "Noto Serif KR", serif; font-size: 22px; font-weight: 900; color: var(--teal); }
+      .card.community .year { color: var(--rust); }
+      .card .journal { font-size: 13px; font-weight: 700; color: var(--ink-faint); text-align: right; }
+      .card h3 { font-size: 17px; font-weight: 700; margin: 8px 0 4px; font-family: "Noto Sans KR", sans-serif; line-height: 1.45; }
+      .card .authors { font-size: 13px; color: var(--ink-faint); margin: 0 0 8px; }
+      .card .sum { font-size: 14px; color: var(--ink-soft); margin: 0 0 12px; flex: 1; }
+      .card .meta { font-size: 12.5px; color: var(--ink-faint); border-top: 1px dashed var(--line); padding-top: 10px; }
+      .card .orig { margin-top: 10px; font-size: 14px; font-weight: 700; }
+      .empty { grid-column: 1 / -1; text-align: center; color: var(--ink-faint); padding: 36px 0; font-size: 15px; }
+
+      /* ---------- 브리핑 목록 ---------- */
+      .briefing-list { list-style: none; padding: 0; margin-top: 16px; }
+      .briefing-list li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+      .briefing-list time { font-variant-numeric: tabular-nums; color: var(--ink-faint); margin-right: 8px; }
+      .briefing-list .b-who { color: var(--ink-faint); font-size: .9em; margin-left: 6px; }
+      .briefing-list .b-desc { margin: 4px 0 0; color: var(--ink-soft); font-size: .95em; }
+      .briefing-list .b-tags { margin-top: 6px; }
+      .briefing-list .b-tag { display: inline-block; background: var(--teal-soft); color: var(--teal); border-radius: 10px; padding: 1px 9px; margin: 0 4px 4px 0; font-size: .8em; }
+
+      footer { margin-top: 60px; border-top: 1px solid var(--line); padding-top: 18px; font-size: 13px; color: var(--ink-faint); }
+      footer p { margin: 0 0 6px; }
+    
+
+:root{--band:#341a6b;--p:#6d4fc2;--hot:#d00f56}
+@media(prefers-color-scheme:dark){:root{--band:#241047;--p:#b79cff}}
+.nb-wrap{max-width:860px;margin-inline:auto;padding:0 20px}
+.nb-header{background:var(--band);color:#fff;padding:34px 0}
+.nb-header .k{color:#cdbcf7;font-weight:700;letter-spacing:.08em;font-size:.85em}
+.nb-header h1{font-size:2em;margin:.2em 0}.nb-header .lead{color:#e9e2fb;max-width:44em}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px}.flow span{border:1px solid #7a63c9;border-radius:999px;padding:4px 12px}.flow b{color:#cdbcf7}
+.nb-sec{padding:26px 0}.nb-alt{background:var(--surface-2)}
+.term{font-weight:800;color:var(--p);letter-spacing:.06em;font-size:.85em}
+.nb-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.nb-card{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--surface);min-width:0}
+.nb-card a{overflow-wrap:anywhere;word-break:break-all}
+.nb-card h3{margin:.2em 0}.nb-card p{color:var(--ink-soft);margin:.3em 0}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 12px;margin:3px;color:var(--ink);text-decoration:none;background:var(--surface)}
+.key{border-left:5px solid var(--p);background:var(--surface-2);padding:14px 18px;margin:16px 0}
+.dots{color:var(--p);letter-spacing:3px}
+#nb-q{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font-size:1em}
+.cloud{line-height:2.1;text-align:center;padding:10px 4px}
+.cloud a{text-decoration:none;color:var(--p);font-weight:700;margin:0 7px;white-space:nowrap}
+.cloud a:hover{text-decoration:underline}
+.cloud .s1{font-size:.85em;font-weight:500;color:var(--mute)}
+.cloud .s2{font-size:1.05em}
+.cloud .s3{font-size:1.35em}
+.cloud .s4{font-size:1.7em}
+.lens-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:14px}
+.lens-card{--lens-accent:var(--p);--lens-soft:var(--teal-soft);border:1px solid var(--line);border-top:6px solid var(--lens-accent);border-radius:12px;padding:16px;background:linear-gradient(180deg,var(--lens-soft),var(--surface) 58%)}
+.lens-card.lens-1{--lens-accent:var(--rust);--lens-soft:var(--rust-soft)}
+.lens-card.lens-2{--lens-accent:var(--green);--lens-soft:var(--green-soft)}
+.lens-card.lens-3{--lens-accent:#6d4fc2;--lens-soft:#ece7fb}
+@media(prefers-color-scheme:dark){.lens-card.lens-3{--lens-accent:#b79cff;--lens-soft:#2e2748}}
+.lens-card h3{margin:.1em 0 .4em}
+.lens-card .q{font-weight:800;color:var(--lens-accent)}
+.lens-card p{color:var(--ink-soft);margin:.4em 0}
+.lens-card .lens-links{margin-top:12px;font-size:.92em;line-height:1.55}
+.lens-card .lens-links b{color:var(--ink)}
+.lens-card a{color:var(--lens-accent);font-weight:700;word-break:break-all}
+.legacy-note{background:var(--band);color:#e9e2fb;padding:22px 0;margin-top:10px}
+.nb-footer{background:var(--band);color:#e9e2fb;padding:24px 0}
+
+/* 헤더 정의·범위·의미 */
+.scope-box{margin-top:24px;background:rgba(255,255,255,.08);border:1px solid #7a63c9;border-radius:16px;padding:20px}
+.scope-box h2{font-size:1.35em;margin:.1em 0 .35em;color:#fff}
+.scope-box .scope-lead{color:#e9e2fb;margin:0 0 16px;max-width:46em}
+.vagus-box{background:rgba(255,255,255,.12);border:1px solid rgba(205,188,247,.65);border-left:8px solid #b79cff;border-radius:12px;padding:16px 18px;margin:0 0 16px}
+.vagus-box h3{margin:.1em 0 .45em;color:#fff;font-size:1.12em}
+.vagus-box p{color:#f1ecfd;margin:.35em 0}
+.vagus-box b{color:#ffe08a}
+.vagus-route{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:12px 0 4px;font-weight:700;color:#fff}
+.vagus-route span{border:1px solid rgba(205,188,247,.7);border-radius:999px;padding:3px 12px;background:rgba(52,26,107,.45)}
+.vagus-route i{color:#cdbcf7;font-style:normal}
+.scope-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.scope-card{background:rgba(255,255,255,.09);border:1px solid rgba(183,156,255,.45);border-top:6px solid #ffe08a;border-radius:12px;padding:16px}
+.scope-card.scope-range{border-top-color:#b79cff}
+.scope-card.scope-meaning{border-top-color:#ffb703}
+.scope-card h3{margin:.1em 0 .45em;color:#fff;font-size:1.08em}
+.scope-card p,.scope-card li{color:#f1ecfd}
+.scope-card p{margin:.35em 0}
+.scope-card ul{margin:.35em 0;padding-left:1.15em}
+.scope-card li{margin:.28em 0}
+.scope-card b{color:#ffe08a}
+.scope-note{margin:16px 0 0;color:#e9e2fb;border-top:1px dashed rgba(183,156,255,.55);padding-top:14px}
+.scope-note b{color:#ffe08a}
+
+
+/* 첫 섹션 접기/펼치기 */
+.scope-fold{border:1px solid rgba(183,156,255,.55);border-radius:12px;background:rgba(255,255,255,.07);margin:0 0 12px;overflow:hidden}
+.scope-fold>summary{cursor:pointer;list-style:none;padding:15px 18px;font-weight:800;color:#fff;font-size:1.05em;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.scope-fold>summary::-webkit-details-marker{display:none}
+.scope-fold>summary::after{content:"펼치기 ▾";flex:none;font-size:.82em;color:#341a6b;background:#ffe08a;border-radius:999px;padding:3px 11px}
+.scope-fold[open]>summary::after{content:"접기 ▴"}
+.scope-fold>summary:focus-visible{outline:3px solid #ffe08a;outline-offset:-3px}
+.scope-fold .fold-body{padding:2px 16px 16px}
+.scope-fold .vagus-box{margin:0}
+.rep-paper{border-top:1px dashed rgba(183,156,255,.6);padding:13px 2px}
+.rep-paper:first-of-type{border-top:none}
+.rep-paper h4{margin:.1em 0 .3em;color:#fff;font-size:1.02em;line-height:1.45}
+.rep-paper p{color:#f1ecfd;margin:.3em 0}
+.rep-paper b{color:#ffe08a}
+.rep-paper a{color:#ffe08a;font-weight:700;overflow-wrap:anywhere;word-break:break-all}
+.scope-short{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.scope-short span{border:1px solid rgba(205,188,247,.7);border-radius:999px;padding:4px 12px;color:#fff;background:rgba(52,26,107,.45);font-weight:700;font-size:.92em}
+
+/* 이번 주 outstanding */
+.nb-sec.this-week{background:linear-gradient(160deg,#341a6b 0%,#6d4fc2 130%);color:#fff;padding:44px 0 48px}
+.nb-sec.this-week .term{color:#ffe08a;font-size:1em}
+.nb-sec.this-week h2{font-size:clamp(30px,5.5vw,44px);line-height:1.2;margin:.15em 0 .25em;color:#fff}
+.nb-sec.this-week .tw-lead{color:#e9e2fb;font-size:1.08em;max-width:44em;margin:0 0 22px}
+.nb-sec.this-week .nb-cards{grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px}
+.nb-sec.this-week .nb-card{background:var(--surface);color:var(--ink);border:none;border-top:6px solid #ffb703;border-radius:16px;padding:20px;box-shadow:0 12px 32px rgba(0,0,0,.28)}
+.nb-sec.this-week .nb-card h3{font-size:1.22em;line-height:1.35}
+.nb-sec.this-week .nb-card .new{display:inline-block;background:#d00f56;color:#fff;font-weight:800;font-size:.78em;letter-spacing:.08em;border-radius:999px;padding:2px 10px;margin-bottom:8px}
+.nb-sec.this-week .nb-card a{display:block;max-width:100%;margin-top:8px;font-weight:800;color:var(--p);line-height:1.45;overflow-wrap:anywhere;word-break:break-all}
+.briefing-list li.this-week{background:var(--teal-soft);border:1px solid var(--p);border-left:8px solid #ffb703;border-radius:12px;padding:16px 18px;margin:12px 0}
+.briefing-list li.this-week::before{content:"🆕 이번 주 · 2026-12-29";display:block;font-weight:800;color:#d00f56;font-size:.85em;letter-spacing:.06em;margin-bottom:6px}
+@media(prefers-color-scheme:dark){.nb-sec.this-week{background:linear-gradient(160deg,#1c0b40,#341a6b 130%)}}
+/* stickman flow */
+.stick-flow{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:flex-end;margin-top:22px}
+.stick-step{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:76px;text-align:center}
+.stick-step svg{width:54px;height:64px;overflow:visible}
+.stick-step .lab{border:1px solid #7a63c9;border-radius:999px;padding:3px 12px;font-size:.92em;white-space:nowrap}
+.stick-arrow{font-size:1.3em;padding-bottom:34px;color:#cdbcf7;font-weight:800}
+.stick-flow.light .stick-arrow{color:var(--p)}
+.stick-flow.light .stick-step .lab{border-color:var(--line);background:var(--surface);color:var(--ink)}
+@media(max-width:560px){.stick-step{min-width:60px}.stick-step svg{width:44px;height:52px}.stick-arrow{padding-bottom:28px}}
+
+.barwrap{display:flex;align-items:flex-end;gap:8px;overflow-x:auto;padding:18px 4px 4px}
+.barcol{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:52px}
+.bar{width:34px;background:linear-gradient(180deg,var(--p,#6d4fc2),#341a6b);border-radius:8px 8px 0 0}
+.barnum{font-weight:800;color:var(--p,#6d4fc2)} .baryear{font-size:.85em;color:var(--mute)}
+.map-box{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:10px;overflow-x:auto}
+.node-rect{fill:var(--teal-soft);stroke:var(--p,#6d4fc2);stroke-width:2;cursor:pointer}
+.node-text{fill:var(--ink);font-weight:800;font-size:16px;pointer-events:none}
+.edge{fill:none;stroke:var(--p,#6d4fc2);stroke-width:2.5;opacity:.55}
+.map-node:focus .node-rect,.map-node:hover .node-rect{stroke-width:4}
+.group-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:16px 0}
+.group-card{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--surface)}
+.group-card .big{font-size:2.6em;font-weight:900;color:var(--p,#6d4fc2);line-height:1}
+.orig-title{display:block;font-size:.78em;font-weight:400;color:var(--mute);margin-top:3px;line-height:1.45}
+
+.weekly-list{max-width:860px;margin-inline:auto;padding:26px 20px 10px}
+.weekly-list .nb-card h3{font-size:1.15em;line-height:1.4}
+</style></head><body>
+<header class="nb-header"><div class="nb-wrap">
+<div class="k">🟣 렌즈 3 · 신경과 암 · 보라색</div>
+<h1>이번 주 새 논문</h1>
+<p class="lead">2026-W53 · 2026-12-03 ~ 2027-01-02 · 씨앗 논문을 인용한 새 논문 45편의 한국어 제목과 요약입니다. 글쓴이 꿈많은사람2</p>
+<p class="lead"><a href="../index.html" style="color:#ffe08a;font-weight:700">← 렌즈 3 인덱스로 돌아가기</a></p>
+</div></header>
+<main class="weekly-list">
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">1 · 2026-12-23</div>
+<h3>신경-기질 축: 종양 신경분포와 암연관 섬유아세포 사이의 양방향 상호작용<span class="orig-title">The neuro-stromal axis: bidirectional crosstalk between tumor innervation and cancer-associated fibroblasts</span></h3>
+<p><b>Frontiers in Immunology</b> · 2026-12-23 · Bing-Hong Li 외 1명</p>
+
+<p>종양 안으로 들어온 교감·부교감·감각 신경섬유가 노르에피네프린, 아세틸콜린, CGRP, 물질 P 등을 분비해 암연관 섬유아세포를 변화시키고, 반대로 섬유아세포는 NGF, BDNF, GDNF 같은 신경영양인자와 축삭 유도 분자를 분비하며 세포외기질을 바꿔 새 신경섬유가 들어오고 유지되는 길을 만든다고 정리한 리뷰입니다. 저자들은 이 상호작용이 종양의 증식, 줄기성, 침윤, 면역 회피와 이어진다고 설명하며, 종양 신경분포와 섬유아세포 아군의 기원·분류와 서로 주고받는 신호의 분자적 바탕을 정리했습니다.</p>
+<p>인용한 씨앗 논문: S1 The neuroscience of cancer; S2 Cancer neuroscience: State of the field, emerging directions; S3 Roadmap for the emerging field of cancer neuroscience; S4 Cancer hallmarks intersect with neuroscience in the tumor microenvironment; S5 Denervation suppresses gastric tumorigenesis; S6 Nerve growth factor promotes gastric tumorigenesis through aberrant cholinergic signaling; S7 Cholinergic signaling via muscarinic receptors directly and indirectly suppresses pancreatic tumorigenesis and cancer stemness</p>
+<p>DOI: <a href="https://doi.org/10.3389/fimmu.2026.2047960">https://doi.org/10.3389/fimmu.2026.2047960</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">2 · 2026-12-30</div>
+<h3>공간적 신경-혈관 재형성이 공격적인 유방암을 규정하고 나쁜 생존을 예측한다<span class="orig-title">Spatial neurovascular remodeling defines aggressive breast cancer and predicts poor survival</span></h3>
+<p><b>npj Breast Cancer</b> · 2026-12-30 · Elisabeth Wik 외 16명</p>
+
+<p>연구진은 공간 단일세포 분석, 벌크 분자 프로파일링, 기능 단백체학을 결합해 유방 종양 안에서 신경 구조와 혈관 구조가 가까이 있는지를 살펴봤습니다. 종양 조직 안에 신경과 혈관이 모인 미세 영역이 확인됐고, 신경-혈관형성 관련 분자 신호는 높은 종양 등급 및 짧은 환자 생존과 연관됐습니다. 신경세포가 분비한 물질에 유방암 세포주와 혈관내피세포를 노출했을 때 세포 종류에 따라 반응이 크게 달랐습니다.</p>
+<p>인용한 씨앗 논문: S2 Cancer neuroscience: State of the field, emerging directions; S3 Roadmap for the emerging field of cancer neuroscience; S4 Cancer hallmarks intersect with neuroscience in the tumor microenvironment; S6 Nerve growth factor promotes gastric tumorigenesis through aberrant cholinergic signaling</p>
+<p>DOI: <a href="https://doi.org/10.1038/s41523-026-01090-0">https://doi.org/10.1038/s41523-026-01090-0</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">3 · 2026-12-04</div>
+<h3>신경성장인자 신호 축과 암의 신경분포<span class="orig-title">The nerve growth factor signaling axis and cancer innervation</span></h3>
+<p><b>Elsevier eBooks</b> · 2026-12-04 · Alya Batool 외 6명</p>
+
+<p>신경성장인자(NGF) 신호 축이 암 조직에 신경이 들어오는 과정과 어떻게 이어지는지를 다룬 논문입니다. 초록이 없어 제목만으로 소개합니다.</p>
+<p>인용한 씨앗 논문: S1 The neuroscience of cancer; S4 Cancer hallmarks intersect with neuroscience in the tumor microenvironment; S5 Denervation suppresses gastric tumorigenesis; S6 Nerve growth factor promotes gastric tumorigenesis through aberrant cholinergic signaling</p>
+<p>DOI: <a href="https://doi.org/10.1016/b978-0-443-33088-9.00028-5">https://doi.org/10.1016/b978-0-443-33088-9.00028-5</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">4 · 2026-12-17</div>
+<h3>암 신경과학: 의료영상에서의 진전과 전망<span class="orig-title">Cancer neuroscience: progress and perspectives in medical imaging</span></h3>
+<p><b>Holistic Integrative Oncology</b> · 2026-12-17 · Xiao-Yu Zhou 외 2명</p>
+
+<p>신경계와 암이 서로 영향을 주고받는 과정을 의료영상으로 살펴보는 연구들을 정리한 리뷰입니다. 중추신경계와 종양, 말초신경계와 종양, 전신의 암 관련 신경 효과에 면역이 관여하는 방식, 암 치료가 신경계에 미치는 영향이라는 네 갈래로 나눠, 각 주제마다 생물학적 기전과 영상 표적, 쓸 수 있는 영상 기법, 대표 결과를 정리했습니다. 구조·기능 자기공명영상, 확산 기반 기법, 자기공명 분광법, 양전자방출단층촬영이 신경 변화를 파악하고 영상 바이오마커 후보를 찾는 데 어떻게 쓰이는지도 다뤘습니다.</p>
+<p>인용한 씨앗 논문: S1 The neuroscience of cancer; S2 Cancer neuroscience: State of the field, emerging directions; S6 Nerve growth factor promotes gastric tumorigenesis through aberrant cholinergic signaling</p>
+<p>DOI: <a href="https://doi.org/10.1007/s44178-026-00322-4">https://doi.org/10.1007/s44178-026-00322-4</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">5 · 2026-12-15</div>
+<h3>암에서 감각신경과 교감신경의 다층적 재형성과 종양 면역 미세환경의 신경 조절<span class="orig-title">Multilevel remodeling of sensory and sympathetic nerves in cancer and neural regulation of the tumor immune microenvironment</span></h3>
+<p><b>Frontiers in Immunology</b> · 2026-12-15 · Yuan-Zhen Yang 외 9명</p>
+
+<p>종양이 감각신경과 교감신경의 구조와 기능을 바꾸고, 신경 신호가 면역세포의 침윤·기능·공간 분포를 조절하는 과정을 감각-교감 결합 틀로 정리한 리뷰입니다. 두 종류의 신경 신호 모두 CD8 양성 T세포의 기능을 떨어뜨릴 수 있었지만, 전체 면역 효과는 암종, 신경세포 아형, 수용체 아형, 표적 세포에 따라 모델마다 달랐습니다. 폐선암 쥐 모델에서는 감각 입력, 중추 통합, 교감 출력을 잇는 회로가 확인돼, 종양 부위의 면역억제가 상류 감각 입력과 중추를 거친 교감 출력으로도 유지될 수 있음을 보였습니다.</p>
+<p>인용한 씨앗 논문: S2 Cancer neuroscience: State of the field, emerging directions; S4 Cancer hallmarks intersect with neuroscience in the tumor microenvironment; S5 Denervation suppresses gastric tumorigenesis</p>
+<p>DOI: <a href="https://doi.org/10.3389/fimmu.2026.2024435">https://doi.org/10.3389/fimmu.2026.2024435</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">6 · 2026-12-11</div>
+<h3>암에서의 신경면역 시냅스 신호: 종양 신경분포, 면역 회피, 치료 표적의 기전<span class="orig-title">Neuroimmune Synaptic Signaling in Cancer: Mechanisms of Tumor Innervation, Immune Escape, and Therapeutic Targeting</span></h3>
+<p><b>Cells</b> · 2026-12-11 · Iqra Farzeen 외 7명</p>
+
+<p>종양세포, 신경, 면역세포가 신경전달물질, 신경펩타이드, 신경영양인자, 사이토카인과 시냅스를 닮은 세포 접촉면을 통해 주고받는 신호를 정리한 리뷰입니다. 종양이 신경을 끌어들이고 바꾸는 과정과, 그 신호가 β-아드레날린/cAMP, NF-κB, STAT3, TGF-β/SMAD, 면역관문, 대사 경로로 모여 면역억제 반응을 만드는 과정을 설명했습니다. 교감·부교감·감각 신경 회로가 대식세포 분극, T세포 소진, 조절 T세포 증가, 수지상세포 기능 저하, 면역관문 활성화에 영향을 주는 근거도 정리했습니다.</p>
+<p>인용한 씨앗 논문: S1 The neuroscience of cancer; S3 Roadmap for the emerging field of cancer neuroscience; S7 Cholinergic signaling via muscarinic receptors directly and indirectly suppresses pancreatic tumorigenesis and cancer stemness</p>
+<p>DOI: <a href="https://doi.org/10.3390/cells15242262">https://doi.org/10.3390/cells15242262</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">7 · 2026-12-04</div>
+<h3>교모세포종 미세환경에서 면역세포의 신경 조절<span class="orig-title">Neuromodulation of immune cells in the glioblastoma microenvironment</span></h3>
+<p><b>Journal for ImmunoTherapy of Cancer</b> · 2026-12-04 · John C. Hancock 외 5명</p>
+
+<p>교모세포종에서 신경세포가 만드는 신경전달물질과 신경펩타이드가 종양 미세환경 속 면역세포에 어떤 영향을 주는지를 정리한 리뷰입니다. 종양연관 대식세포와 미세아교세포가 면역억제성 미세환경을 만드는 주요 세포군이라는 점을 바탕으로, 신경세포와 이 세포들의 상호작용을 설명했습니다. 신경과학 분야에서 쓰이는 약물이 이 면역 반응에 어떤 작용을 보였는지도 함께 정리했습니다.</p>
+<p>인용한 씨앗 논문: S1 The neuroscience of cancer; S2 Cancer neuroscience: State of the field, emerging directions; S3 Roadmap for the emerging field of cancer neuroscience</p>
+<p>DOI: <a href="https://doi.org/10.1136/jitc-2026-016449">https://doi.org/10.1136/jitc-2026-016449</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">8 · 2026-12-28</div>
+<h3>노르에피네프린화: 스트레스에 반응하는 모노아민 변형이 PP2A의 구조 선택을 바꿔 종양 형성을 이끈다<span class="orig-title">Norepinephrinylation: A stress-responsive monoamine modification that rewires PP2A conformational selection to drive tumorigenesis.</span></h3>
+<p><b>Protein &amp; Cell</b> · 2026-12-28 · Chun-Xiao Zhu 외 22명</p>
+
+<p>연구진은 노르에피네프린이 전이글루타미나아제 2(TGM2)의 기질이 되어 단백질에 붙는 변형, 즉 노르에피네프린화를 확인했고, 위암에서 이 변형이 붙은 단백질들을 지도화하니 PP2A의 골격 소단위 PP2Aa가 중심에 있었습니다. PP2Aa의 두 잔기(Q288, Q402)에 변형이 붙으면 구조가 조밀해져 종양억제성 B55 소단위 대신 촉매 소단위와 STRN3 소단위와의 조립이 늘고, 인산분해효소 활성과 기질 선택이 바뀌었습니다. 이 축은 시험관 내 위암 세포의 증식·이동·침윤과 생체 내 종양 성장을 이끌었습니다.</p>
+<p>인용한 씨앗 논문: S1 The neuroscience of cancer; S2 Cancer neuroscience: State of the field, emerging directions</p>
+<p>DOI: <a href="https://doi.org/10.1093/procel/pwag094">https://doi.org/10.1093/procel/pwag094</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">9 · 2026-12-28</div>
+<h3>냄새에서 종양으로: 장-뇌-암 축에서 후각계의 자리<span class="orig-title">From Smell to Tumour: The Olfactory System in the Gut–Brain–Cancer Axis</span></h3>
+<p><b>Flavour and Fragrance Journal</b> · 2026-12-28 · Peng-Bo Zhang 외 4명</p>
+
+<p>후각계가 장-뇌-암 축의 감각 차원으로 들어갈 수 있다는 틀을 제시한 논문입니다. 후각 회로가 변연계, 시상하부, 자율신경 경로를 빠르게 활성화해 섭식, 대사, 스트레스, 내장 생리를 조절하고, 장과 종양 세포에 있는 코 밖 후각 수용체는 미생물이나 숙주에서 온 대사산물을 감지해 세포 신호, 분비, 분화를 바꿀 수 있다고 설명했습니다. 암과 미생물군집에 따라 달라지는 휘발성 유기화합물은 위장관 암 검출에 쓰일 수 있는 화학적 신호로 제시됐고, 휘발성 물질 검출과 후각 수용체 활성화, 인과적 신경 신호는 서로 구분해야 한다고 적었습니다.</p>
+<p>인용한 씨앗 논문: S3 Roadmap for the emerging field of cancer neuroscience; S5 Denervation suppresses gastric tumorigenesis</p>
+<p>DOI: <a href="https://doi.org/10.1002/ffj.70186">https://doi.org/10.1002/ffj.70186</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">10 · 2026-12-14</div>
+<h3>가역적인 킬로헤르츠 주파수 신경 차단이 췌장암 쥐 모델에서 종양 성장을 늦춘다<span class="orig-title">Reversible kilohertz-frequency nerve block slows tumor growth in a mouse model of pancreatic cancer</span></h3>
+<p><b>bioRxiv</b> · 2026-12-14 · E. Brunton 외 15명</p>
+
+<p>연구진은 킬로헤르츠 주파수 교류 전류(KHFAC)로 췌장 교감신경의 전도를 가역적으로 억제하는 조건을 정하고, 췌장에 종양을 심은 쥐 모델에 이를 전달하는 이식 장치를 만들었습니다. 13일 동안 KHFAC를 적용한 쥐는 가짜 치료를 받은 쥐보다 종양 성장이 줄었고, 젬시타빈을 받은 쥐에서도 종양 성장 감소가 관찰됐습니다.</p>
+<p>인용한 씨앗 논문: S2 Cancer neuroscience: State of the field, emerging directions; S8 Subdiaphragmatic vagotomy promotes tumor growth and reduces survival via TNFα in a murine pancreatic cancer model</p>
+<p>DOI: <a href="https://doi.org/10.64898/2026.12.11.773207">https://doi.org/10.64898/2026.12.11.773207</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">11 · 2026-12-10</div>
+<h3>항우울제, 항정신병약과 암 위험: 근거 중복을 지도화한 리뷰들의 개관<span class="orig-title">Antidepressants, antipsychotics, and cancer risk: an overview of reviews with evidence redundancy mapping.</span></h3>
+<p><b>European Neuropsychopharmacology</b> · 2026-12-10 · J. V. Sánchez-Ortí 외 14명</p>
+
+<p>연구진은 항우울제와 항정신병약이 암 위험과 이어지는지를 다룬 리뷰 19편(약 2,300만 명 자료)을 모아, 리뷰들 사이에 겹치는 원연구의 정도와 근거의 확실성을 평가했습니다. 항우울제 노출은 대부분의 암 결과와 일관된 연관을 보이지 않았고, 간암과의 역연관을 보고한 두 리뷰는 서로 겹치는 원연구가 매우 많았습니다. 항정신병약은 유방암에서 결과가 일관되지 않았고, 한 리뷰는 부인과 암 발생이 높다고 보고했으며, 전체 근거의 확실성은 낮거나 매우 낮았습니다.</p>
+<p>인용한 씨앗 논문: S1 The neuroscience of cancer; S2 Cancer neuroscience: State of the field, emerging directions</p>
+<p>DOI: <a href="https://doi.org/10.1016/j.euroneuro.2026.113912">https://doi.org/10.1016/j.euroneuro.2026.113912</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">12 · 2026-12-10</div>
+<h3>종양에서 뇌간으로 가는 회로가 BAP1 결핍 암에서 교감신경 출력과 골수세포 생성을 이끈다<span class="orig-title">A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers.</span></h3>
+<p><b>Science</b> · 2026-12-10 · Xu-Peng Yang 외 21명</p>
+
+<p>연구진은 다중 시냅스 추적과 전뇌·전신 투명화 기법을 결합해, BAP1 변이 종양에서 청반(locus coeruleus)으로 이어지는 회로를 확인했습니다. BAP1 변이 종양세포가 만드는 비정상적인 노르에피네프린이 종양 안 신경분포를 늘리고, 종양은 말초 구심 경로를 거쳐 청반을 활성화했습니다. 청반 중심의 교감 출력은 부신수질을 활성화해 말초 노르에피네프린을 늘리고 심혈관 기능 이상을 일으키며, 골수 조혈 전구세포의 ADRB2 신호를 통해 조혈을 골수세포 쪽으로 기울게 했습니다.</p>
+<p>인용한 씨앗 논문: S2 Cancer neuroscience: State of the field, emerging directions; S4 Cancer hallmarks intersect with neuroscience in the tumor microenvironment</p>
+<p>DOI: <a href="https://doi.org/10.1126/science.aed1271">https://doi.org/10.1126/science.aed1271</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">13 · 2026-12-30</div>
+<h3>범암 다중오믹스 지도가 HTR7을 대식세포 분극 및 급성골수성백혈병의 나쁜 예후와 연관된 신경면역 조절자로 지목한다<span class="orig-title">A pan-cancer multi-omics atlas identifies HTR7 as a neuroimmune modulator associated with macrophage polarization and poor prognosis in AML</span></h3>
+<p><b>Cell Death Discovery</b> · 2026-12-30 · Xiumei Xu 외 7명</p>
+
+<p>연구진은 33개 TCGA 암종의 다중오믹스 자료와 단일세포·공간 전사체, 기능 실험, 이종이식 모델을 결합해 세로토닌 수용체 HTR7의 역할을 살펴봤습니다. HTR7은 여러 암에서 발현이 늘었고 단핵구·대식세포 집단에 몰려 있었으며, 이를 줄이면 교모세포종·유방암·간세포암 세포의 증식과 이동이 억제되고 간세포암과 급성골수성백혈병 이종이식 종양의 성장이 줄었습니다. 급성골수성백혈병에서는 HTR7 발현이 높을수록 전체 생존이 짧았고, HTR7을 줄이면 백혈병 세포 생존이 떨어지고 G0/G1기 정지가 일어났으며, 대식세포의 M2형 분극도 약해졌습니다.</p>
+<p>인용한 씨앗 논문: S1 The neuroscience of cancer; S2 Cancer neuroscience: State of the field, emerging directions</p>
+<p>DOI: <a href="https://doi.org/10.1038/s41420-026-03416-0">https://doi.org/10.1038/s41420-026-03416-0</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">14 · 2026-12-22</div>
+<h3>생리와 암에서 신경과 난소의 상호작용: 종양 신경분포, 신경내분비 신호, 치료 기회에 대한 서술 리뷰<span class="orig-title">Neural–ovarian crosstalk in physiology and cancer: A narrative review of tumor innervation, neuroendocrine signaling, and therapeutic opportunities</span></h3>
+<p><b>Critical Reviews in Oncology/Hematology</b> · 2026-12-22 · Hao Sun 외 4명</p>
+
+<p>신경과 난소가 생리 상태와 암에서 주고받는 상호작용, 종양 신경분포와 신경내분비 신호를 다룬 서술 리뷰입니다. 초록이 없어 제목만으로 소개합니다.</p>
+<p>인용한 씨앗 논문: S2 Cancer neuroscience: State of the field, emerging directions; S4 Cancer hallmarks intersect with neuroscience in the tumor microenvironment</p>
+<p>DOI: <a href="https://doi.org/10.1016/j.critrevonc.2026.105790">https://doi.org/10.1016/j.critrevonc.2026.105790</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">15 · 2026-12-20</div>
+<h3>PIEZO1이 ERK1/2 신호를 활성화해 췌장암의 신경주위 침윤을 촉진한다<span class="orig-title">PIEZO1 promotes perineural invasion of pancreatic cancer by activating ERK1/2 signaling</span></h3>
+<p><b>PubMed Central</b> · 2026-12-20 · Xiaofei Wang 외 5명</p>
+
+<p>연구진은 사람 췌장암 조직 70건에서 기계감각 이온채널 PIEZO1의 발현이 인접 조직 20건보다 늘었고 신경성장인자(NGF) 발현과 양의 상관을 보임을 확인했습니다. 쥐 후근신경절과 췌장암 세포주를 함께 배양한 실험에서 PIEZO1을 줄이면 신경절 성장과 암세포 이동이 약해졌고, PIEZO1을 활성화하면 둘 다 늘었으며, 이 작용은 ERK1/2 인산화 변화와 함께 나타났습니다. 쥐 좌골신경에 췌장암 세포를 주입한 모델에서도 PIEZO1을 줄이거나 ERK를 억제하면 신경을 따라 자라는 종양 성장이 억제됐습니다.</p>
+<p>인용한 씨앗 논문: S1 The neuroscience of cancer; S2 Cancer neuroscience: State of the field, emerging directions</p>
+<p>DOI: <a href="https://doi.org/10.12122/j.issn.1673-4254.2026.12.18">https://doi.org/10.12122/j.issn.1673-4254.2026.12.18</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">16 · 2026-12-08</div>
+<h3>암 신경과학, 실험실에서 임상까지: 암과 신경계의 상호작용 특징 지도 그리기<span class="orig-title">From bench to bedside in cancer neuroscience: Mapping the hallmarks of cancer-nervous system crosstalk</span></h3>
+<p><b>Critical Reviews in Oncology/Hematology</b> · 2026-12-08 · Francesco Passaretti 외 7명</p>
+
+<p>암과 신경계가 서로 주고받는 상호작용의 특징들을 정리하고, 이를 임상 적용으로 잇는 길을 다룬 글입니다. 초록이 없어 제목만으로 소개합니다.</p>
+<p>인용한 씨앗 논문: S6 Nerve growth factor promotes gastric tumorigenesis through aberrant cholinergic signaling; S7 Cholinergic signaling via muscarinic receptors directly and indirectly suppresses pancreatic tumorigenesis and cancer stemness</p>
+<p>DOI: <a href="https://doi.org/10.1016/j.critrevonc.2026.105752">https://doi.org/10.1016/j.critrevonc.2026.105752</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">17 · 2026-12-07</div>
+<h3>바이러스 추적 기술로 마우스 모델에서 악성 신경교종의 신경 회로 해부하기<span class="orig-title">Dissection of Neural Circuits of Malignant Gliomas Using Viral Tracing Technology in the Murine Model</span></h3>
+<p><b>Viruses</b> · 2026-12-07 · Min Ying 외 12명</p>
+
+<p>연구진은 광견병 바이러스 기반의 단시냅스 역행 추적 기법을 만들어, 마우스 뇌에 이식한 신경교종과 연결된 신경세포들을 표시했습니다. 종양 위치에 따라 전전두피질, 시상, 편도체 등 서로 다른 먼 부위의 신경세포들이 표지됐습니다.</p>
+<p>인용한 씨앗 논문: S1 The neuroscience of cancer; S2 Cancer neuroscience: State of the field, emerging directions</p>
+<p>DOI: <a href="https://doi.org/10.3390/v18121377">https://doi.org/10.3390/v18121377</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">18 · 2026-12-05</div>
+<h3>대사가 재편된 미세아교세포가 교모세포종 종양 미세환경에 미치는 영향<span class="orig-title">Metabolically Reprogrammed Microglia Affect the Glioblastoma Tumor Microenvironment</span></h3>
+<p><b>International Journal of Molecular Sciences</b> · 2026-12-05 · Samuel Kim 외 14명</p>
+
+<p>교모세포종에서 뇌 상주 면역세포인 미세아교세포의 대사 변화가 종양에 대한 면역 반응을 어떻게 바꾸는지 정리한 리뷰입니다. 지질·젖산·과당·아미노산 대사의 변화가 세포 계통에 따라 서로 다르게 작용하며, 배양 실험에서는 미세아교세포가 내놓는 ATP가 신경교종 세포의 P2X7 수용체를 활성화한다고 보고했습니다.</p>
+<p>인용한 씨앗 논문: S2 Cancer neuroscience: State of the field, emerging directions; S3 Roadmap for the emerging field of cancer neuroscience</p>
+<p>DOI: <a href="https://doi.org/10.3390/ijms272311059">https://doi.org/10.3390/ijms272311059</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">19 · 2026-12-25</div>
+<h3>GLRA3는 칼슘 의존 신호를 통해 유방암 전이를 억제한다<span class="orig-title">GLRA3 Restrains Breast Cancer Metastasis via Calcium‐Dependent Signaling</span></h3>
+<p><b>Advancement of science</b> · 2026-12-25 · Xiao-Ling Li 외 13명</p>
+<p><span class="new" style="display:inline-block;background:#d00f56;color:#fff;font-weight:800;font-size:.78em;letter-spacing:.08em;border-radius:999px;padding:2px 10px">이미 이 사이트에 실린 논문</span> <a href="https://davidkangkr.github.io/nerve-cancer-briefings/2026-12-31_histamine-signal-and-glra3.html">https://davidkangkr.github.io/nerve-cancer-briefings/2026-12-31_histamine-signal-and-glra3.html</a></p>
+<p>환자 데이터 분석과 마우스 모델, 기능 실험을 통해 글라이신 수용체 소단위 GLRA3가 유방암 전이를 억제한다는 것을 확인했습니다. GLRA3가 사라지면 칼슘 유입이 늘어 NF-κB/IL-6/STAT3 신호가 활성화되고, 종양세포의 중간엽 전이와 혈류 전단응력 저항성이 커지며, 원발 종양에서는 SPP1이 많은 면역억제 환경이 만들어졌습니다. 마우스 모델에서 이 축과 SPP1 환경을 겨냥하자 항PD-1 치료 반응이 높아지고 종양 성장과 폐 전이가 줄었습니다.</p>
+<p>인용한 씨앗 논문: S4 Cancer hallmarks intersect with neuroscience in the tumor microenvironment</p>
+<p>DOI: <a href="https://doi.org/10.1002/advs.79416">https://doi.org/10.1002/advs.79416</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">20 · 2026-12-22</div>
+<h3>교모세포종에서 도파민과 도파민 수용체: 분자 기전, 약리학적 표적, 임상 적용의 과제<span class="orig-title">Dopamine and Dopamine Receptors in Glioblastoma: Molecular Mechanisms, Pharmacological Targeting, and Translational Challenges</span></h3>
+<p><b>Brain Science</b> · 2026-12-22 · Lin-Jia Jiang 외 7명</p>
+
+<p>교모세포종에서 도파민 수용체 다섯 종류(DRD1~DRD5)가 세포 증식, 줄기세포성, 침윤, 자가포식, 스트레스 반응, 대사 적응에 어떻게 관여하는지 정리한 리뷰입니다. 수용체 종류와 세포 맥락에 따라 작용 방향이 달랐고, 교모세포종 세포 자체도 도파민을 만들어 분비하는 것으로 나타났습니다. 전임상 모델에서 활성을 보인 도파민 조절 약물들과 임상 적용을 가로막는 근거의 빈틈도 함께 정리했습니다.</p>
+<p>인용한 씨앗 논문: S1 The neuroscience of cancer</p>
+<p>DOI: <a href="https://doi.org/10.3390/brainsci0004733987">https://doi.org/10.3390/brainsci0004733987</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">21 · 2026-12-21</div>
+<h3>니치 태깅으로 전이 과정에서 암의 조력자 세포 붙잡기<span class="orig-title">Capturing Cancer’s Allies During Metastasis by Niche Tagging</span></h3>
+<p><b>Serican Journal of Medicine</b> · 2026-12-21 · A. T. Ledford 외 1명</p>
+
+<p>암세포가 전이 과정에서 만나는 주변 세포들을 선택적으로 표지하고 포획하는 SAMENT라는 기법을 소개한 글입니다. 여러 암 모델과 전이 장기에서 대식세포가 많고 T세포가 적은 공통 양상이 확인됐고, 뼈 전이에서는 에스트로겐 수용체 신호가 활발한 대식세포 집단이 발견됐습니다. 대식세포에서 해당 수용체 유전자를 지우자 뼈 정착이 줄고 T세포 침윤이 회복됐습니다.</p>
+<p>인용한 씨앗 논문: S1 The neuroscience of cancer</p>
+<p>DOI: <a href="https://doi.org/10.17161/sjm.v3i4.26583">https://doi.org/10.17161/sjm.v3i4.26583</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">22 · 2026-12-18</div>
+<h3>교란–지도화–회복–적응: 신경교종에서 최대 안전 절제를 다시 정의하는 종양–뇌–면역 틀<span class="orig-title">Perturb–map–restore–adapt: a tumor–brain–immune framework for redefining maximal safe resection in Glioma</span></h3>
+<p><b>Frontiers in Oncology</b> · 2026-12-18 · Isabel Martín-Monzón 외 3명</p>
+
+<p>신경교종 수술의 목표를 종양 제거량만이 아니라, 남은 종양을 이후 면역이 통제할 수 있는 뇌와 면역 조건을 지키는 것으로 다시 정의하자고 제안한 글입니다. 수술로 생기는 종양–뇌 경계의 생물학적 변화를 다루는 &#x27;교란–지도화–회복–적응&#x27; 틀과, 연결망을 보존하는 절제에 수술 후 면역 미세환경 재편을 결합하는 개념을 제시했습니다.</p>
+<p>인용한 씨앗 논문: S2 Cancer neuroscience: State of the field, emerging directions</p>
+<p>DOI: <a href="https://doi.org/10.3389/fonc.2026.2016821">https://doi.org/10.3389/fonc.2026.2016821</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">23 · 2026-12-16</div>
+<h3>교감신경 분포는 베타 아드레날린 경로를 통해 골육종 진행을 이끈다<span class="orig-title">Sympathetic Innervation Drives Osteosarcoma Progression via β-Adrenergic Pathways.</span></h3>
+<p><b>Cancer Letters</b> · 2026-12-16 · Zhen Wang 외 12명</p>
+
+<p>골육종 안에 들어온 교감신경을 국소적으로 제거하자 종양 성장과 뼈 파괴, 폐 전이가 줄었습니다. 교감신경 말단에서 나오는 노르에피네프린은 종양세포에서는 β2 수용체를 통해 CREB-WNT2B-β-카테닌 축을 켜 줄기세포성을 높였고, 대식세포에서는 포식 능력과 이동을 낮추고 M2 분극을 유도했습니다. 또 종양세포의 CD24와 대식세포의 SIGLEC10 발현을 높여 면역억제 경로를 활성화했습니다.</p>
+<p>인용한 씨앗 논문: S2 Cancer neuroscience: State of the field, emerging directions</p>
+<p>DOI: <a href="https://doi.org/10.1016/j.canlet.2026.219042">https://doi.org/10.1016/j.canlet.2026.219042</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">24 · 2026-12-16</div>
+<h3>공간 단백체 지도와 AI 응용으로 소아 미만성 정중선 신경교종의 종양 미세환경 그리기<span class="orig-title">Mapping the tumor microenvironment of pediatric diffuse midline glioma using a spatial proteomic atlas with AI-based application.</span></h3>
+<p><b>Science Translational Medicine</b> · 2026-12-16 · S. Laternser 외 31명</p>
+
+<p>미만성 정중선 신경교종 환자 49명을 포함한 사후 뇌 조직에서 세포 종류 표지자 22개를 측정해 종양 미세환경의 공간 지도를 만들었습니다. 원발·전이 조직 모두 M1형으로 활성화된 미세아교세포가 많았고, B7H3는 원발 부위의 3분의 1에서, PD-L1 양성 세포는 대조 조직보다 많이 나타났습니다. H&amp;E 슬라이드만으로 표지자 15개를 예측하는 AI 병리 모델도 만들었습니다.</p>
+<p>인용한 씨앗 논문: S4 Cancer hallmarks intersect with neuroscience in the tumor microenvironment</p>
+<p>DOI: <a href="https://doi.org/10.1126/scitranslmed.aeh6358">https://doi.org/10.1126/scitranslmed.aeh6358</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">25 · 2026-12-14</div>
+<h3>분비 신호를 넘어서? 비소세포폐암에서 신경세포–종양 시냅스 유사 접합: 면역 미세환경 재편에 대한 가설 중심 리뷰<span class="orig-title">Beyond paracrine signalling? Neuron-tumour synaptic-like junctions in non-small-cell lung cancer: a hypothesis-driven review of potential immune microenvironment remodelling</span></h3>
+<p><b>Frontiers in Immunology</b> · 2026-12-14 · Jun-Hua Li 외 5명</p>
+
+<p>비소세포폐암 안에 들어온 신경섬유가 종양세포와 시냅스 같은 접합을 만들어 면역 환경을 바꿀 수 있다는 가설을 검토한 리뷰입니다. 소세포폐암 등 다른 암에서 확인된 신경–암 시냅스를 근거로 삼되, 사람 비소세포폐암 조직에서 이런 접합을 구조·기능으로 확인한 기록은 아직 없다고 정리했습니다. 가설을 검증할 기준과 실험상의 한계도 함께 제시했습니다.</p>
+<p>인용한 씨앗 논문: S2 Cancer neuroscience: State of the field, emerging directions</p>
+<p>DOI: <a href="https://doi.org/10.3389/fimmu.2026.2031692">https://doi.org/10.3389/fimmu.2026.2031692</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">26 · 2026-12-09</div>
+<h3>궤양성 대장염에서 대장암으로: 염증에서 암으로의 전환을 이끄는 뇌–장–미생물 축<span class="orig-title">From ulcerative colitis to colorectal cancer: the brain-gut-microbiota axis as a driver of inflammation-to-cancer transition</span></h3>
+<p><b>Frontiers in Immunology</b> · 2026-12-09 · Hong Gao 외 7명</p>
+
+<p>궤양성 대장염이 대장암으로 진행하는 과정을 뇌–장–미생물 축의 관점에서 다시 정리한 글입니다. 종양을 돕는 세균의 증가와 부티레이트 생성 세균의 감소, 미주신경 콜린성 항염 신호의 약화, 만성 스트레스의 HPA 축·교감신경 활성화가 각각 염증과 면역 회피를 키우는 경로로 제시됐습니다. 이런 변화가 DNA 메틸화 등 후성유전학적 흔적으로 남아 염증이 가라앉은 뒤에도 암 위험을 유지한다고 설명했습니다.</p>
+<p>인용한 씨앗 논문: S7 Cholinergic signaling via muscarinic receptors directly and indirectly suppresses pancreatic tumorigenesis and cancer stemness</p>
+<p>DOI: <a href="https://doi.org/10.3389/fimmu.2026.1884675">https://doi.org/10.3389/fimmu.2026.1884675</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">27 · 2027-01-01</div>
+<h3>CNQX를 실은 Fe3O4 나노디스크로 AMPAR 관련 신호를 막아 교모세포종 자기 온열치료 강화하기<span class="orig-title">Inhibition of AMPAR-associated signaling with CNQX-loaded Fe 3 O 4 nanodiscs for augmented glioblastoma magnetic hyperthermia therapy</span></h3>
+<p><b>Journal of Materials Chemistry B</b> · 2027-01-01 · Yuanyuan Cheng 외 6명</p>
+
+<p>AMPAR 길항제 CNQX를 실은 디스크 모양 Fe3O4 자성 나노입자를 만들어, 교류 자기장에서 열을 내며 CNQX를 방출하게 했습니다. 이 처리는 교모세포종 세포의 카스파제 의존 세포자멸사를 유도했고, 방출된 CNQX는 글루탐산 신호를 막아 종양세포의 이동과 침윤을 줄였습니다. 동물 실험에서는 AMPAR 차단과 자기 온열치료를 함께 적용한 쪽이 대조군보다 종양 억제가 컸습니다.</p>
+<p>인용한 씨앗 논문: S4 Cancer hallmarks intersect with neuroscience in the tumor microenvironment</p>
+<p>DOI: <a href="https://doi.org/10.1039/d6tb01787h">https://doi.org/10.1039/d6tb01787h</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">28 · 2026-12-30</div>
+<h3>삼중음성 유방암에서 감마아미노부티르산 신호: 면역·화학 병합치료 저항성과의 연관<span class="orig-title">Gamma-aminobutyric acid signaling in triple-negative breast cancer: association with resistance to combined immunotherapy and chemotherapy</span></h3>
+<p><b>European journal of medical research</b> · 2026-12-30 · Tianyu Zhang 외 10명</p>
+
+<p>삼중음성 유방암 환자 589명의 자료를 분석한 결과, 면역·화학 병합치료에 저항성을 보인 종양에서 GABA와 그 합성 효소, 수용체의 발현이 높았습니다. GABA가 높은 환자는 재발 위험이 크고 생존 기간이 짧았으며 치료 반응률도 낮았습니다. 마우스 모델에서는 GABA 합성을 약물로 막자 병합치료에 대한 민감도가 회복됐습니다.</p>
+<p>인용한 씨앗 논문: S2 Cancer neuroscience: State of the field, emerging directions</p>
+<p>DOI: <a href="https://doi.org/10.1186/s40001-026-05344-2">https://doi.org/10.1186/s40001-026-05344-2</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">29 · 2026-12-30</div>
+<h3>구강 편평세포암에서 종양 신경 분포 양상의 픽셀 단위 주석 H&amp;E 이미지 데이터셋<span class="orig-title">A Pixel-level Annotated H&amp;E Image Dataset of Tumor Innervation Phenotypes in Oral Squamous Cell Carcinoma</span></h3>
+<p><b>Scientific Data</b> · 2026-12-30 · Hao Cui 외 19명</p>
+
+<p>구강 편평세포암 전체 슬라이드 이미지에 종양 상피와 신경 구조, 종양–신경 접촉·침윤 관계, 신경주위 침윤을 세밀하게 표시한 데이터셋을 공개했습니다. 이미지 품질 검사와 종양·신경 분할 모델의 교차검증 결과도 함께 제시했는데, 분할 정확도는 종양에서 Dice 0.70~0.89, 신경에서 0.15~0.74 범위였습니다.</p>
+<p>인용한 씨앗 논문: S3 Roadmap for the emerging field of cancer neuroscience</p>
+<p>DOI: <a href="https://doi.org/10.1038/s41597-026-08686-y">https://doi.org/10.1038/s41597-026-08686-y</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">30 · 2026-12-30</div>
+<h3>자궁 평활근육종의 다차원 단일세포 전사체 분석이 드러낸 서로 다른 종양 상태와 추정 치료 취약점<span class="orig-title">Multidimensional single-cell transcriptomic profiling of uterine leiomyosarcomas reveals distinct tumor states with inferred therapeutic vulnerabilities</span></h3>
+<p><b>Nature Communications</b> · 2026-12-30 · Maria Moozhiyil Korah 외 36명</p>
+
+<p>단일세포 RNA 분석과 공간 전사체 분석으로 자궁 평활근육종 종양세포의 여러 상태를 구분했습니다. 중간엽 유사 상태, MYC 프로그램이 켜진 허혈성 상태, 인터페론 신호가 활발한 염증성 상태, 호르몬 수용체 양성의 줄기세포 유사 상태가 확인됐고, 각 상태마다 종양 안 위치 양상이 달랐습니다. 이 상태 구분을 임상 결과 자료와 연결하고, 상태별 약물 반응 예측도 제시했습니다.</p>
+<p>인용한 씨앗 논문: S4 Cancer hallmarks intersect with neuroscience in the tumor microenvironment</p>
+<p>DOI: <a href="https://doi.org/10.1038/s41467-026-80475-y">https://doi.org/10.1038/s41467-026-80475-y</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">31 · 2026-12-30</div>
+<h3>쥐 장간막 림프절에서 T세포 면역에 대한 신경면역의 이분법<span class="orig-title">A neuroimmune dichotomy for T cell immunity in the mesenteric iymph node in mice</span></h3>
+<p><b>Nature Communications</b> · 2026-12-30 · Rong Bao 외 17명</p>
+
+<p>연구진은 3차원 조직 영상, 생체 내 칼슘 기록, 단일세포 전사체 분석, 화학유전학을 이용해 쥐 장간막 림프절에서 말초신경이 T세포의 운명을 어떻게 조절하는지조사했다. 미주신경 감각뉴런은 IL-1β와 TNF-α를 감지해 CGRP를 분비하며 조절 T세포를 줄이고 세포독성 CD8⁺ 효과 T세포를 늘린 반면, 교감신경 뉴런은 IL-6를 감지해 노르에피네프린을 분비하며 조절 T세포 축적을 촉진하고 효과 반응을 억제했다. Citrobacter rodentium 감염에서는 교감신경–노르에피네프린–조절 T세포 축이 보호 작용을 했고, 미주신경–CGRP 축은 면역병리를 일으켰다.</p>
+<p>인용한 씨앗 논문: S5 Denervation suppresses gastric tumorigenesis</p>
+<p>DOI: <a href="https://doi.org/10.1038/s41467-026-80025-6">https://doi.org/10.1038/s41467-026-80025-6</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">32 · 2026-12-30</div>
+<h3>사람 방광암에서 신경 분포 감소와 악성도의 관계<span class="orig-title">Innervation Decrease Is Related to Malignancy in Human Bladder Cancer</span></h3>
+<p><b>Cancers</b> · 2026-12-30 · Pavel Babál 외 9명</p>
+
+<p>연구진은 비종양성 방광 점막 13개와 방광암 76개 표본에서 교감·부교감·감각 신경섬유의 밀도와 유형을 면역형광 염색으로調べ고 조직병리학적 특성과의 관계를 분석했다. 전체 신경 분포 밀도는 상피내암종에서 가장 높았고 침윤성 방광암에서는 비종양성 점막보다 유의하게 낮았으며, 저등급 비침윤성에서 고등급 침윤성으로 갈수록 감소하는 경향이 관찰됐다. 신경섬유 중에서는 교감신경섬유가 가장 흔하게 발견됐다.</p>
+<p>인용한 씨앗 논문: S5 Denervation suppresses gastric tumorigenesis</p>
+<p>DOI: <a href="https://doi.org/10.3390/cancers0004747273">https://doi.org/10.3390/cancers0004747273</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">33 · 2026-12-30</div>
+<h3>CRISPR 스크리닝으로 밝힌 췌장관선암에서 젬시타빈 반응의 억제 인자 PRKDC<span class="orig-title">CRISPR screening reveals PRKDC as a suppressor of gemcitabine response in pancreatic ductal adenocarcinoma</span></h3>
+<p><b>Cell Death and Disease</b> · 2026-12-30 · Yuntian Hong 외 10명</p>
+
+<p>연구진은 키놈 전체를 대상으로 한 CRISPR 스크리닝으로 췌장관선암에서 젬시타빈 저항성을 조절하는 유전자로 PRKDC를 찾아냈다. PRKDC 발현은 췌장관선암 조직에서 높았고, 이를 억제하면 암세포가 젬시타빈에 더 민감해졌으며, PRKDC 억제제와 젬시타빈 병용에서 상승적인 항종양 효과가 나타났다. 기전으로는 PRKDC가 GRP94와 결합해 EGFR 단백질을 안정화하고 샤페론 매개 자가포식을 통한 EGFR 분해를 막아 PI3K/AKT 신호를 활성화하는 것으로 확인됐다.</p>
+<p>인용한 씨앗 논문: S7 Cholinergic signaling via muscarinic receptors directly and indirectly suppresses pancreatic tumorigenesis and cancer stemness</p>
+<p>DOI: <a href="https://doi.org/10.1038/s41419-026-09494-3">https://doi.org/10.1038/s41419-026-09494-3</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">34 · 2026-12-26</div>
+<h3>신경과학과 사회학: 뇌, 사회, 사회구조 사이의 관계<span class="orig-title">Nörobilim ve Sosyoloji: Beyin, Toplum ve Sosyal Yapı Arasındaki İlişki</span></h3>
+<p><b>Özgür Yayınları eBooks</b> · 2026-12-26 · Murat Durmaz</p>
+
+<p>이 장은 신경과학과 사회학의 관계를 다루며, 인간 뇌의 발달과 작동이 생물학적 과정뿐 아니라 사회적·문화적·경제적 환경과도 연결돼 있음을 정리한 글이다. 사회관계, 지위, 역할, 정체성, 규범, 불평등 같은 사회학적 현상과 신경생물학적 과정 사이의 상호 관계를 살펴보고, 사회적 차이를 신경생물학적 특성으로 환원할 때 생기는 생물학적 환원주의와 신경본질주의 문제를 함께 다룬다. 저자는 신경사회학의 목적이 사회를 뇌로 설명하는 것이 아니라 생물학적 과정과 사회·역사적 과정을 서로 다른 분석 수준으로 함께 평가하는 데 있다고 적었다.</p>
+<p>인용한 씨앗 논문: S2 Cancer neuroscience: State of the field, emerging directions</p>
+<p>DOI: <a href="https://doi.org/10.58830/ozgur.pub1649.c7157">https://doi.org/10.58830/ozgur.pub1649.c7157</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">35 · 2026-12-22</div>
+<h3>조직 재생을 위한 신경펩타이드와 신경영양인자의 발전: 경향·기능 분석에서 종합적 응용까지<span class="orig-title">Advancing neuropeptides and neurotrophins for tissue repair: From trend and functional analyses to comprehensive applications</span></h3>
+<p><b>Chemical Engineering Journal</b> · 2026-12-22 · Minchao Dong 외 12명</p>
+
+<p>조직 재생 분야에서 신경펩타이드와 신경영양인자의 연구 경향과 기능을 분석하고 그 응용을 종합적으로 다룬 논문이다. 초록이 없어 제목만으로 소개합니다.</p>
+<p>인용한 씨앗 논문: S6 Nerve growth factor promotes gastric tumorigenesis through aberrant cholinergic signaling</p>
+<p>DOI: <a href="https://doi.org/10.1016/j.cej.2026.185548">https://doi.org/10.1016/j.cej.2026.185548</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">36 · 2026-12-21</div>
+<h3>위암 발생에서의 다층적 상호작용: 원인성 손상에서 종양 생태계 재편까지<span class="orig-title">Multiscale Crosstalk in Gastric Carcinogenesis: From Etiologic Insults to Tumor Ecosystem Remodeling</span></h3>
+<p><b>Cells</b> · 2026-12-21 · Lichong Meng 외 4명</p>
+
+<p>위암 발생 과정에서 원인 노출, 감수성 있는 상피세포 집단, 주변 조직 환경 사이의 상호작용을 임상·실험 근거로 통합해 정리한 서술 리뷰이다. 지속적인 점막 손상이 샘 구조의 틈새를 바꾸고 계통 재프로그래밍을 촉진하며 비정상 상피 클론을 선택할 수 있고, 형성된 종양은 면역세포, 섬유아세포, 세포외기질, 혈관, 말초신경 구성 요소와 상호작용해 대사 적응, 침윤, 면역 회피를 뒷받침한다고 정리했다. 저자들은 전암 상태의 지속, 화생 계통의 기원, 종양 관련 세포 이웃의 기능적 조직화에 관한 미해결 질문도 제시했다.</p>
+<p>인용한 씨앗 논문: S5 Denervation suppresses gastric tumorigenesis</p>
+<p>DOI: <a href="https://doi.org/10.3390/cells15242320">https://doi.org/10.3390/cells15242320</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">37 · 2026-12-17</div>
+<h3>편평세포암 연구의 통합: 과제와 기회<span class="orig-title">Unifying research across squamous cell carcinomas: challenges and opportunities</span></h3>
+<p><b>BJC Reports</b> · 2026-12-17 · Ana J Caetano 외 9명</p>
+
+<p>서로 다른 상피 조직에서 발생하는 편평세포암들이 해부학적 경계를 넘어 공유하는 생물학적·분자적·미세환경적 특성을 정리한 리뷰이다. 암 줄기세포 가소성, 종양 미세환경 조절, 종양 신호 의존성이 종양 진행과 면역 회피, 치료 저항성에 미치는 영향을 종합했다. 환자 유래 모델과 첨단 3차원 시스템 같은 사람 중심 실험 플랫폼, 다중오믹스 사람 데이터와 기능 모델링의 결합도 함께 다뤘다.</p>
+<p>인용한 씨앗 논문: S4 Cancer hallmarks intersect with neuroscience in the tumor microenvironment</p>
+<p>DOI: <a href="https://doi.org/10.1038/s44276-026-00263-5">https://doi.org/10.1038/s44276-026-00263-5</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">38 · 2026-12-15</div>
+<h3>소아 수모세포종 분자 분류를 위한 RT-qPCR 12개 유전자 패널 검증과 머신러닝 적용<span class="orig-title">Validation of a 12-Gene Panel Using RT-qPCR and Implementation of Machine Learning for the Molecular Classification of Pediatric Medulloblastoma</span></h3>
+<p><b>Biomedicines</b> · 2026-12-15 · Jorge García-Quintana 외 19명</p>
+
+<p>연구진은 소아 수모세포종 80례에서 RT-qPCR로 12개 유전자 패널의 발현을 측정하고 랜덤포레스트 머신러닝 알고리즘으로 WNT, SHH, 그룹 3, 그룹 4 분자 아형 분류를 시도했다. 분자 분포는 SHH 41.3%, 그룹 4 30%, 그룹 3 18.75%, WNT 10%였고, 랜덤포레스트 모델은 교차검증에서 97.3%의 정확도를 보였으며 메틸화 특이 정량 PCR 확인 분석과의 일치도는 79.3%였다. SHH 아형은 주로 소뇌 반구에, 그룹 3과 4는 정중선에 위치했고, ATOH1과 MAB21L2 과발현은 사망의 독립 위험인자로, 높은 EOMES 발현은 보호 인자로 나타났다.</p>
+<p>인용한 씨앗 논문: S3 Roadmap for the emerging field of cancer neuroscience</p>
+<p>DOI: <a href="https://doi.org/10.3390/biomedicines14122984">https://doi.org/10.3390/biomedicines14122984</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">39 · 2026-12-11</div>
+<h3>개인화된 뇌 적응 반응과 발암에서의 잠재적 역할<span class="orig-title">Individualized Brain Adaptive Responses and Their Potential Role in Carcinogenesis</span></h3>
+<p><b>Zenodo (CERN European Organization for Nuclear Research)</b> · 2026-12-11 · Arash Darvishi</p>
+
+<p>이 가설 논문은 개인이 내부·외부 자극에 대한 생리 반응을 시작·조율·유지·수정·종료하는 방식을 다차원으로 기술하는 &#x27;개인화 적응반응 프로파일(IARP)&#x27;이라는 연구 개념을 제안한다. 제안된 차원은 반응 크기, 지속 시간, 계통 간 조율, 회복·종료, 유연성, 에너지·생리 비용이며, 이 반응 특성의 재현 가능한 차이가 기존 암 위험 요인과 상호작용해 암 감수성이나 진행과 관련된 전신·조직 수준 조건에 영향을 줄 수 있다는 것이 중심 가설이다. 저자는 IARP가 검증된 도구가 아니라 제안된 개념이며, 기존 모델과의 체계적 비교와 실증 검사가 필요하다고 적었다.</p>
+<p>인용한 씨앗 논문: S1 The neuroscience of cancer</p>
+<p>DOI: <a href="https://doi.org/10.5281/zenodo.25085483">https://doi.org/10.5281/zenodo.25085483</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">40 · 2026-12-11</div>
+<h3>뼈 전이 틈새의 창발적 속성으로서의 통증: 신경면역 상호작용에서 표현형 맞춤 정밀 개입까지<span class="orig-title">Pain as an Emergent Property of the Bone Metastatic Niche: From Neuro-Immune Crosstalk to Phenotype-Matched Precision Intervention</span></h3>
+<p><b>Cancers</b> · 2026-12-11 · Wenjun Meng 외 4명</p>
+
+<p>뼈 전이에서 통증이 종양 자체가 아니라 종양세포, 파골세포, 대식세포와 T세포, 슈반세포, 뼈에 분포하는 감각·교감신경 말단 사이의 상호작용에서 생겨나는 틈새의 속성이라고 정리한 리뷰이다. 신경성장인자에 의한 신경 발아, 통각수용체를 민감하게 하는 산, 활동 신호를 중추로 전달하는 면역·교질 신호라는 세 가지 교환을 살펴봤다. 저자들은 개입을 기전, 역학, 임상 맥락에 맞추는 삼축 틀을 제안했다.</p>
+<p>인용한 씨앗 논문: S2 Cancer neuroscience: State of the field, emerging directions</p>
+<p>DOI: <a href="https://doi.org/10.3390/cancers18243974">https://doi.org/10.3390/cancers18243974</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">41 · 2026-12-11</div>
+<h3>위장관암에서 신경주위 침윤은 치료와 관련된 신경 틈새인가: 재발, 저항성, 치료 계획에 대한 함의<span class="orig-title">Is perineural invasion a treatment-relevant neural niche in gastrointestinal cancers? Implications for recurrence, resistance and treatment planning</span></h3>
+<p><b>World Journal of Gastrointestinal Oncology</b> · 2026-12-11 · Özlem Ceren Günizi 외 1명</p>
+
+<p>위장관 상부·하부와 췌담도계 암종에서 신경주위 침윤의 조직병리학적 특징이 단순한 유무를 넘어 임상 위험 특성화와 신경 틈새 이해에 정보를 주는지를 검토한 서술 리뷰이다. 침윤 양상, 깊이, 신경 굵기, 신경 내 침범, 해부학적 범위는 장기별로 관련성이 달랐지만 평가 방식의 표준화는 아직 충분하지 않다고 정리했다. 종양세포, 신경, 슈반세포, 면역세포, 기질세포 사이의 상호작용을 뒷받침하는 기전·공간 연구 근거는 췌장관선암에서 가장 많았고, 정의된 침윤 형태와 재현 가능한 틈새 상태 사이의 직접 연결 근거는 제한적이라고 적었다.</p>
+<p>인용한 씨앗 논문: S5 Denervation suppresses gastric tumorigenesis</p>
+<p>DOI: <a href="https://doi.org/10.4251/wjgo.127957">https://doi.org/10.4251/wjgo.127957</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">42 · 2026-12-07</div>
+<h3>종양 연결성 신호는 저등급 신경교종에서 구별되는 생물학을 포착하는가<span class="orig-title">Do Tumor Connectivity Signatures Capture Distinct Biology in Lower- Grade Glioma?</span></h3>
+<p><b>Research Square</b> · 2026-12-07 · Arylic Singh 외 5명</p>
+
+<p>연구진은 교모세포종에서 도출된 연결성 관련 유전자 신호를 저등급 신경교종에 적용해, TCGA 507례와 CGGA 227례의 벌크 RNA 시퀀싱 및 종양 15개의 단일세포 RNA 시퀀싱으로 분석했다. 신경교 분화 프로그램과 겹치는 11개 유전자를 제외한 60개 유전자 신호는 두 코호트 모두에서 기질 프로그램과 재현 가능하게 연관됐고, 별아교세포 유사 악성세포가 희소돌기아교세포 유사 세포보다 높은 점수를 보였다. 그러나 사전 지정한 여덟 가지 특이성 비교 중 어느 것도 다중검정 보정 후 유의성을 유지하지 못해, 신경교 분화와 발현량을 맞춘 무작위 신호를 넘어서는 특이성은 확립되지 않았다.</p>
+<p>인용한 씨앗 논문: S2 Cancer neuroscience: State of the field, emerging directions</p>
+<p>DOI: <a href="https://doi.org/10.21203/rs.3.rs-11605799/v1">https://doi.org/10.21203/rs.3.rs-11605799/v1</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">43 · 2026-12-07</div>
+<h3>투명세포 신세포암 진행을 뒷받침하는 종양 관련 호중구 모집을 조율하는 아드레날린 신호<span class="orig-title">Adrenergic signaling orchestrates the recruitment of tumor associated neutrophils to support the progression of clear cell renal cell carcinoma</span></h3>
+<p><b>Nature Communications</b> · 2026-12-07 · 冯戟 외 21명</p>
+
+<p>연구진은 수컷 Balb/c 쥐 전임상 모델과 사람 임상 표본에서 교감신경이 투명세포 신세포암 진행에 미치는 역할을조사했다. 교감신경은 노르에피네프린을 분비해 종양세포의 베타-2 아드레날린 수용체에 결합했고, 이는 CREB 인산화를 촉진해 CXCL2 전사를 직접 활성화함으로써 CXCR2를 통해 종양 관련 호중구를 모집했다. 신장 혈관주위 신경의 수술적 탈신경과 ADRB2 억제제, CXCR2 억제제 처리는 아드레날린 신호를 억제하고 종양 진행을 막았다.</p>
+<p>인용한 씨앗 논문: S2 Cancer neuroscience: State of the field, emerging directions</p>
+<p>DOI: <a href="https://doi.org/10.1038/s41467-026-75316-x">https://doi.org/10.1038/s41467-026-75316-x</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">44 · 2026-12-07</div>
+<h3>보이지 않는 적에서 보이는 표적으로<span class="orig-title">From invisible enemy to visible target</span></h3>
+<p><b>The Project Repository Journal</b> · 2026-12-07 · Sophia Stöcklein</p>
+
+<p>뇌종양이 뇌 네트워크에 연결되지만 일상적인 스캔으로는 그 연결을 볼 수 없다는 문제를 다루며, CONNECT 프로젝트를 소개한 글이다. 이 프로젝트는 건강한 뇌 약 2,000개의 AI 및 규범 모델링을 이용해 일상 MRI에서 각 환자의 비정상 연결성을 지도화하고 점수화할 계획이다. 저자는 이를 통해 종양 진행이나 뇌 전이의 조기 발견과 새로운 치료 표적 탐색이 가능해질 수 있다고 적었다.</p>
+<p>인용한 씨앗 논문: S2 Cancer neuroscience: State of the field, emerging directions</p>
+<p>DOI: <a href="https://doi.org/10.54050/prj2825009">https://doi.org/10.54050/prj2825009</a></p>
+</article>
+<article class="nb-card" style="margin:0 0 14px">
+<div class="term">45 · 2026-12-04</div>
+<h3>미만성 신경교종의 질병 경과에 따른 돌연변이 이소시트르산 탈수소효소의 기능<span class="orig-title">Mutant isocitrate dehydrogenase function along the disease trajectory of diffuse gliomas</span></h3>
+<p><b>Neuro-Oncology</b> · 2026-12-04 · Pim J. French 외 4명</p>
+
+<p>IDH1 또는 IDH2 유전자 핫스팟 돌연변이를 가진 미만성 신경교종에서 돌연변이 IDH 효소가 종양대사체 D-2-하이드록시글루타르산을 만드는 과정을 정리한 리뷰이다. 돌연변이 IDH와 D-2-하이드록시글루타르산이 종양 발생과 성장에서 하는 역할, 환자의 질병 부담, 질병이 진행하면서 분자 프로파일이 변할 가능성을 다뤘다. 수술 후 화학방사선치료가 WHO CNS5 등급 2·3 신경교종의 표준 치료이며, 뇌 침투성 돌연변이 IDH1/2 억제제가 수술 후 등급 2 별아교세포종·희소돌기아교세포종 환자에게 승인됐다는 내용도 포함됐다.</p>
+<p>인용한 씨앗 논문: S2 Cancer neuroscience: State of the field, emerging directions</p>
+<p>DOI: <a href="https://doi.org/10.1093/neuonc/noag292">https://doi.org/10.1093/neuonc/noag292</a></p>
+</article>
+</main>
+<footer class="nb-footer"><div class="nb-wrap">논문 목록: Semantic Scholar, OpenAlex · 글쓴이 꿈많은사람2</div></footer>
+</body></html>
