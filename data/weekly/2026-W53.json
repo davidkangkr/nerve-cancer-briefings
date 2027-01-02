@@ -1,0 +1,1853 @@
+{
+  "lens": "lens3",
+  "lens_name": "암과 신경 (cancer neuroscience)",
+  "week": "2026-W53",
+  "generated_at": "2027-01-02T22:58:28+11:00",
+  "window": {
+    "from": "2026-12-03",
+    "to": "2027-01-02"
+  },
+  "routes": {
+    "seed_citations": true,
+    "keyword_search": false
+  },
+  "seeds": [
+    {
+      "label": "S1",
+      "title": "The neuroscience of cancer",
+      "doi": "10.1038/s41586-023-05968-y",
+      "s2_paper_id": "461c1ae60bad147f44289f0eea5962fe5e99c6f9",
+      "openalex_id": "https://openalex.org/W4380550728",
+      "require_terms": null
+    },
+    {
+      "label": "S2",
+      "title": "Cancer neuroscience: State of the field, emerging directions",
+      "doi": "10.1016/j.cell.2023.02.002",
+      "s2_paper_id": "b0c672a0dafde21f8a2c0ff58ab2ffe0f632c28f",
+      "openalex_id": "https://openalex.org/W4365446430",
+      "require_terms": null
+    },
+    {
+      "label": "S3",
+      "title": "Roadmap for the emerging field of cancer neuroscience",
+      "doi": "10.1016/j.cell.2020.03.034",
+      "s2_paper_id": "b9de4ffdba4a54d1e48b3ea80c1b6675b2e6145c",
+      "openalex_id": "https://openalex.org/W3017089772",
+      "require_terms": null
+    },
+    {
+      "label": "S4",
+      "title": "Cancer hallmarks intersect with neuroscience in the tumor microenvironment",
+      "doi": "10.1016/j.ccell.2023.02.012",
+      "s2_paper_id": "3a8fdae0f0eca54b733f6b24ec9ef57bef9be14c",
+      "openalex_id": "https://openalex.org/W4324046265",
+      "require_terms": null
+    },
+    {
+      "label": "S5",
+      "title": "Denervation suppresses gastric tumorigenesis",
+      "doi": "10.1126/scitranslmed.3009569",
+      "s2_paper_id": "3d896dd9710a4d1621254f8fc2e6211dc1cea881",
+      "openalex_id": "https://openalex.org/W2113774043",
+      "require_terms": null
+    },
+    {
+      "label": "S6",
+      "title": "Nerve growth factor promotes gastric tumorigenesis through aberrant cholinergic signaling",
+      "doi": "10.1016/j.ccell.2016.11.005",
+      "s2_paper_id": "2e29b96b641f47056175138af0cb72827d693cb7",
+      "openalex_id": "https://openalex.org/W2562236228",
+      "require_terms": null
+    },
+    {
+      "label": "S7",
+      "title": "Cholinergic signaling via muscarinic receptors directly and indirectly suppresses pancreatic tumorigenesis and cancer stemness",
+      "doi": "10.1158/2159-8290.cd-18-0046",
+      "s2_paper_id": "e293832a21ce6ab1287c39ecc45f872bd6dcf8ea",
+      "openalex_id": "https://openalex.org/W2891570794",
+      "require_terms": null
+    },
+    {
+      "label": "S8",
+      "title": "Subdiaphragmatic vagotomy promotes tumor growth and reduces survival via TNFα in a murine pancreatic cancer model",
+      "doi": "10.18632/oncotarget.15019",
+      "s2_paper_id": "3d5b2d28a792d6df302b399f3ad8288119474c96",
+      "openalex_id": "https://openalex.org/W2584887617",
+      "require_terms": null
+    },
+    {
+      "label": "S9",
+      "title": "Vagus nerve signal has an inhibitory influence on the development of peritoneal metastasis in murine gastric cancer",
+      "doi": "10.1038/s41598-024-58440-w",
+      "s2_paper_id": "3e563863b5b7c7f85e5d951db79a5f01f37a1af6",
+      "openalex_id": "https://openalex.org/W4393861053",
+      "require_terms": null
+    },
+    {
+      "label": "S10",
+      "title": "Pathological tau propagation from the brain to the colon via the vagal efferent pathway in Alzheimer's disease",
+      "doi": "10.1136/gutjnl-2024-334571",
+      "s2_paper_id": "b32ccde4c3b2d48da80d97ddcdc8322d33c33c70",
+      "openalex_id": "https://openalex.org/W4413898718",
+      "require_terms": [
+        "cancer",
+        "tumor",
+        "tumour",
+        "neoplasm",
+        "carcinoma",
+        "metastasis",
+        "oncology",
+        "malignan*"
+      ]
+    }
+  ],
+  "query": null,
+  "counts": {
+    "s2_key_present": true,
+    "openalex_key_present": true,
+    "routes": {
+      "seed_citations": true,
+      "keyword_search": false
+    },
+    "s2_citing_undated_skipped": 146,
+    "citations_per_seed": [
+      {
+        "seed": "S1",
+        "title": "The neuroscience of cancer",
+        "s2": 5,
+        "openalex": 13,
+        "unique": 13
+      },
+      {
+        "seed": "S2",
+        "title": "Cancer neuroscience: State of the field, emerging directions",
+        "s2": 10,
+        "openalex": 24,
+        "unique": 24
+      },
+      {
+        "seed": "S3",
+        "title": "Roadmap for the emerging field of cancer neuroscience",
+        "s2": 2,
+        "openalex": 8,
+        "unique": 8
+      },
+      {
+        "seed": "S4",
+        "title": "Cancer hallmarks intersect with neuroscience in the tumor microenvironment",
+        "s2": 5,
+        "openalex": 11,
+        "unique": 11
+      },
+      {
+        "seed": "S5",
+        "title": "Denervation suppresses gastric tumorigenesis",
+        "s2": 3,
+        "openalex": 8,
+        "unique": 8
+      },
+      {
+        "seed": "S6",
+        "title": "Nerve growth factor promotes gastric tumorigenesis through aberrant cholinergic signaling",
+        "s2": 2,
+        "openalex": 6,
+        "unique": 6
+      },
+      {
+        "seed": "S7",
+        "title": "Cholinergic signaling via muscarinic receptors directly and indirectly suppresses pancreatic tumorigenesis and cancer stemness",
+        "s2": 2,
+        "openalex": 5,
+        "unique": 5
+      },
+      {
+        "seed": "S8",
+        "title": "Subdiaphragmatic vagotomy promotes tumor growth and reduces survival via TNFα in a murine pancreatic cancer model",
+        "s2": 1,
+        "openalex": 1,
+        "unique": 1
+      },
+      {
+        "seed": "S9",
+        "title": "Vagus nerve signal has an inhibitory influence on the development of peritoneal metastasis in murine gastric cancer",
+        "s2": 0,
+        "openalex": 0,
+        "unique": 0
+      },
+      {
+        "seed": "S10",
+        "title": "Pathological tau propagation from the brain to the colon via the vagal efferent pathway in Alzheimer's disease",
+        "s2": 2,
+        "openalex": 4,
+        "unique": 4
+      }
+    ],
+    "s2_unique": 18,
+    "openalex_unique": 49,
+    "overlap_by_doi": 18,
+    "overlap_by_title_no_doi": 0,
+    "merged_unique": 49,
+    "seed_rule_removed_link": {
+      "S10": 4
+    },
+    "dropped_by_seed_rule": 4,
+    "already_seen": 0,
+    "excluded": 0,
+    "new_candidates": 45,
+    "kept": 45,
+    "carried_to_backlog": 0,
+    "not_carried": 0
+  },
+  "attribution": "Data from Semantic Scholar (https://www.semanticscholar.org) and OpenAlex (https://openalex.org).",
+  "papers": [
+    {
+      "title": "The neuro-stromal axis: bidirectional crosstalk between tumor innervation and cancer-associated fibroblasts",
+      "authors": [
+        "Bing-Hong Li",
+        "Yan-Hua Xuan"
+      ],
+      "venue": "Frontiers in Immunology",
+      "publication_date": "2026-12-23",
+      "doi": "10.3389/fimmu.2026.2047960",
+      "s2_paper_id": "b79ae01ad08be3415b7c757b03ff51ae89ecc976",
+      "openalex_id": "https://openalex.org/W7254146555",
+      "abstract": "Intratumoral innervation and cancer-associated fibroblasts (CAFs) are increasingly recognized not as independent microenvironmental components, but as a highly integrated neuro-stromal axis driving tumor progression. Intratumorally infiltrating sympathetic, parasympathetic, and sensory nerve fibers release neurotransmitters and neuropeptides such as norepinephrine, acetylcholine, calcitonin gene-related peptide (CGRP), and substance P, which polarize and reprogram CAFs through the corresponding receptors. In turn, CAFs secrete neurotrophic factors such as nerve growth factor (NGF), brain-derived neurotrophic factor (BDNF), and glial cell line-derived neurotrophic factor (GDNF) and axon guidance molecules, and further remodel the extracellular matrix into permissive tracks that recruit, guide, and maintain newly formed nerve fibers. This reciprocal crosstalk promotes tumor proliferation, stemness, invasion, and immune evasion. In this review, we summarize the origins and classification of tumor innervation and CAF subclusters, detail the molecular underpinnings of their reciprocal signaling, and evaluate the prognostic and therapeutic opportunities emerging from this neuro-stromal axis.",
+      "url": "https://www.semanticscholar.org/paper/b79ae01ad08be3415b7c757b03ff51ae89ecc976",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "nerve",
+        "nerve growth factor",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Spatial neurovascular remodeling defines aggressive breast cancer and predicts poor survival",
+      "authors": [
+        "Elisabeth Wik",
+        "Sura M. Aziz",
+        "Kenneth Finne",
+        "Tessa Lohr",
+        "Manuel Carrasco",
+        "Vandana V. Ardawatia",
+        "Cecilie Askeland",
+        "Dimitrios Kleftogiannis",
+        "Gøril Knutsvik",
+        "Kristi Krüger",
+        "Amalie A. Svanøe",
+        "Even Birkeland",
+        "Silje Kjølle",
+        "Benedicte Davidsen",
+        "Ingunn M. Stefansson",
+        "Heidrun Vethe",
+        "Lars Andreas Akslen"
+      ],
+      "venue": "npj Breast Cancer",
+      "publication_date": "2026-12-30",
+      "doi": "10.1038/s41523-026-01090-0",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7242098841",
+      "abstract": "Breast cancer progression is shaped by the tumor microenvironment, but the relationship between tumor innervation and vascular remodeling in this disease is poorly understood. Here, we integrated spatial single-cell analysis, bulk molecular profiling, and functional proteomics to examine whether neural and vascular structures co-localize in breast tumors and whether this phenotype is linked to aggressive behavior. Spatial mapping demonstrated significant proximity between neural and vascular structures in situ, supporting the existence of neurovascular microdomains within tumor tissue. Proteomic and transcriptomic profiling identified neuroangiogenic signatures associated with high tumor grade and unfavorable patient survival. To assess the functional response of tumor and endothelial cells to neural signals, we exposed MCF7, MDA-MB231, and HUVEC cells to neuron-derived secreted factors and found marked differences in response. Our data indicate that coordinated neural and vascular remodeling appear to be associated with aggressive breast cancer, and this may represent a biologically relevant feature of disease progression.",
+      "url": "https://doi.org/10.1038/s41523-026-01090-0",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S2",
+        "S3",
+        "S4",
+        "S6"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "neural",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "The nerve growth factor signaling axis and cancer innervation",
+      "authors": [
+        "Alya Batool",
+        "Chakit Arora",
+        "Lorenzo Amir Nemati Fard",
+        "Raffaele Passannanti",
+        "Ranka Vukotic",
+        "Antonino Cattaneo",
+        "Francesco Maria Raimondi"
+      ],
+      "venue": "Elsevier eBooks",
+      "publication_date": "2026-12-04",
+      "doi": "10.1016/b978-0-443-33088-9.00028-5",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7242567585",
+      "abstract": null,
+      "url": "https://doi.org/10.1016/b978-0-443-33088-9.00028-5",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S1",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "nerve",
+        "nerve growth factor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Cancer neuroscience: progress and perspectives in medical imaging",
+      "authors": [
+        "Xiao-Yu Zhou",
+        "Dai-Hong Liu",
+        "Jiu-Quan Zhang"
+      ],
+      "venue": "Holistic Integrative Oncology",
+      "publication_date": "2026-12-17",
+      "doi": "10.1007/s44178-026-00322-4",
+      "s2_paper_id": "61281d974cd953266c925704d16381d97972098c",
+      "openalex_id": "https://openalex.org/W7252728370",
+      "abstract": "\n The nervous system and cancer engage in bidirectional interactions that influence tumor development, progression, and treatment-related outcomes, giving rise to the emerging interdisciplinary field of Cancer Neuroscience. Increasing evidence indicates that neural signaling regulates tumor biology through neurotransmitters, neuropeptides, synaptic communication, and neurotrophic factors, while cancer and its treatments can induce structural, functional, and metabolic alterations in the nervous system. Medical imaging provides a noninvasive approach to investigating these complex interactions in vivo by capturing complementary information on tissue structure, microstructure, neural activity, metabolism, and perfusion. This review summarizes current pathophysiological and imaging evidence in Cancer Neuroscience from four perspectives: interactions between the central nervous system and tumors, interactions between the peripheral nervous system and tumors, immune involvement in systemic cancer-related neural effects, and the effects of cancer treatments on the nervous system. For each theme, we discuss the underlying biological mechanisms, corresponding imaging targets, available imaging modalities, and representative findings. Particular attention is given to the potential of structural and functional magnetic resonance imaging, diffusion-based techniques, magnetic resonance spectroscopy, and positron emission tomography to characterize neural alterations and identify candidate imaging biomarkers. This review provides an imaging-oriented framework for investigating cancer-neural interactions and highlights opportunities for advancing Cancer Neuroscience research.",
+      "url": "https://www.semanticscholar.org/paper/61281d974cd953266c925704d16381d97972098c",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S1",
+        "S2",
+        "S6"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "cancer neuroscience",
+        "neural",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Multilevel remodeling of sensory and sympathetic nerves in cancer and neural regulation of the tumor immune microenvironment",
+      "authors": [
+        "Yuan-Zhen Yang",
+        "Chao-Yang Zhang",
+        "Yu Wang",
+        "Dan Liu",
+        "Ya-Jun Peng",
+        "Jia-Yue Zhao",
+        "N. Lamichhane",
+        "Gao-Yong Hu",
+        "Yi Guo",
+        "Zhi-Fang Xu"
+      ],
+      "venue": "Frontiers in Immunology",
+      "publication_date": "2026-12-15",
+      "doi": "10.3389/fimmu.2026.2024435",
+      "s2_paper_id": "fa7c802229dbee9a36a0206786a8127411d5c338",
+      "openalex_id": "https://openalex.org/W7252441426",
+      "abstract": "Bidirectional crosstalk between tumors and the nervous system is an important mechanism that shapes the tumor microenvironment by remodeling the structure and function of sensory and sympathetic nerves, while neural signals influence tumor progression by regulating immune cell infiltration, function, and spatial distribution. Previous studies have focused on individual nerve types, with limited integration of local sensory–sympathetic crosstalk, functional connections, and differences in immune regulation. Using a sensory–sympathetic coupling framework, this review summarizes tumor-induced structural and functional neural remodeling, examines local crosstalk and its consequences for tumor progression, compares the effects of sensory and sympathetic signaling on shared immune cell targets, and evaluates the therapeutic evidence for interventions targeting neural signaling. Both types of signaling can impair the function of cluster of differentiation 8-positive T cells, but their overall immune effects are model dependent, varying with cancer type, neuronal subset, receptor subtype, and target cell. Whether local sensory–sympathetic crosstalk mediates immune changes through altered neural activity and transmitter release remains to be established. Recently identified circuits linking sensory input, central integration, and sympathetic output in a mouse model of lung adenocarcinoma extend this framework to immune regulation through functionally interdependent neural pathways. This finding suggests that local tumor immunosuppression may also be sustained by upstream sensory inputs and centrally mediated sympathetic outputs. Early clinical studies have explored β-blockers in combination with immune checkpoint inhibitors, while the immune benefits of calcitonin gene-related peptide receptor antagonism and sensory nerve interventions are supported mainly by preclinical evidence. Future studies should distinguish local neural effects from systemic stress responses, establish shared and cancer-specific features of sensory–sympathetic coupling, and stratify patients according to cancer type and target pathway characteristics. These efforts should determine the added benefit of combining neural interventions with immunotherapy while preserving normal physiological functions and potentially protective neural effects.",
+      "url": "https://www.semanticscholar.org/paper/fa7c802229dbee9a36a0206786a8127411d5c338",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S2",
+        "S4",
+        "S5"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "nerve",
+        "neural",
+        "neuronal",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Neuroimmune Synaptic Signaling in Cancer: Mechanisms of Tumor Innervation, Immune Escape, and Therapeutic Targeting",
+      "authors": [
+        "Iqra Farzeen",
+        "Muhammad Muzammil Nazir",
+        "Zunaira Jaan",
+        "Sehrish Muzaffar",
+        "Maryam Batool",
+        "Maria Afzal",
+        "Sogolo Lucky Lebelo",
+        "Asma Ashraf"
+      ],
+      "venue": "Cells",
+      "publication_date": "2026-12-11",
+      "doi": "10.3390/cells15242262",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7250339191",
+      "abstract": "Cancer is increasingly recognized as a neuroimmune disease in which dynamic interactions among tumor cells, nerves, and immune cells shape disease progression. Recent advances in cancer neuroscience have revealed that tumors actively recruit and remodel neural networks, generating an innervated tumor microenvironment that promotes tumor growth, metastasis, therapeutic resistance, and immune evasion. This review synthesizes current evidence on neuroimmune synaptic signaling, a mechanistic framework describing structured communication between neural and immune compartments through neurotransmitters, neuropeptides, neurotrophic factors, cytokines, and synapse-like cellular interfaces. We discuss the molecular mechanisms underlying tumor neurogenesis, including neurotrophin-mediated axonogenesis, exosome-driven neuronal reprogramming, axon-guidance signaling, and recruitment of neural progenitor cells. We further examine tumor-induced neural remodeling as a manifestation of neural hijacking and discuss how the resulting neuroimmune synaptic signaling converges on β-adrenergic/cAMP, NF-κB, STAT3, TGF-β/SMAD, immune-checkpoint, and metabolic pathways to coordinate immunosuppressive responses. Emerging evidence indicates that sympathetic, parasympathetic, and sensory neural circuits profoundly influence the tumor immune microenvironment by regulating macrophage polarization, T-cell exhaustion, regulatory T-cell expansion, dendritic-cell dysfunction, and immune checkpoint activation. These neuroimmune interactions additionally contribute to angiogenesis, extracellular matrix remodeling, cancer-associated pain, and metastatic niche formation. We further highlight technological advances, including spatial transcriptomics, single-cell multiomics, neural tracing approaches, organoid-based neuro-tumor co-culture systems, and artificial intelligence-driven network analyses, which have significantly expanded our understanding of neural-tumor-immune crosstalk. Finally, we discuss emerging therapeutic strategies targeting neuroimmune signaling pathways, including β-adrenergic blockade, neurotransmitter receptor inhibition, neuromodulation, denervation approaches, and combinatorial regimens with immune checkpoint inhibitors. Collectively, neuroimmune synaptic signaling represents a fundamental regulatory axis in cancer biology and offers promising opportunities for the development of next-generation precision oncology therapies.",
+      "url": "https://doi.org/10.3390/cells15242262",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S1",
+        "S3",
+        "S7"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "adrenergic",
+        "cancer",
+        "cancer neuroscience",
+        "denervation",
+        "metastasis",
+        "neural",
+        "neuronal",
+        "neurotransmitter",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Neuromodulation of immune cells in the glioblastoma microenvironment",
+      "authors": [
+        "John C. Hancock",
+        "Caitlin Huguely Wilkinson",
+        "Stephen C. Frederico",
+        "Mark R. Gilbert",
+        "Richard James Mair",
+        "Masaki Terabe"
+      ],
+      "venue": "Journal for ImmunoTherapy of Cancer",
+      "publication_date": "2026-12-04",
+      "doi": "10.1136/jitc-2026-016449",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7242636835",
+      "abstract": "The treatment of glioblastoma (GBM) has not markedly improved in over 20 years. While immunotherapy has been very successful in other cancers, to date, it has not shown promise in brain tumor patients. Cancer neuroscience has recently become an area of great interest to potentially enhance understanding of unique aspects of the central nervous system and its impact on immune response. While the neuron-glioma axis has been shown to have a great effect on tumor biology, the contribution of neuron-produced neurotransmitters and neuropeptides on immune cells in the GBM microenvironment has not been as extensively addressed. In contrast, neuron-immune interactions are regularly discussed in the context of brain inflammatory and neurodegenerative diseases, as well as in the periphery. Neurons and microglia interact in many important functional ways, especially within the context of human brain development. The tumor-associated macrophages and microglia, comprised of microglia and monocyte-derived macrophages, are some of the most important populations leading to an immunosuppressive tumor microenvironment. An understanding of the interaction of neurons with these and other immune cells could lead to the development of approaches to improve immunotherapy efficacy for brain tumor patients. This review summarizes the neuronal factors driving immunity in GBM and how neuroscience-based medications can or already have shown efficacy in this regard.",
+      "url": "https://doi.org/10.1136/jitc-2026-016449",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "cancer neuroscience",
+        "neuronal",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Norepinephrinylation: A stress-responsive monoamine modification that rewires PP2A conformational selection to drive tumorigenesis.",
+      "authors": [
+        "Chun-Xiao Zhu",
+        "Yang Tang",
+        "Min-Quan Li",
+        "Zhang-Ting Zhao",
+        "Yan-Tao Duan",
+        "Jun-Ping Bai",
+        "Shan Zhang",
+        "Xin-Wen Chen",
+        "Xiao-Wei Wang",
+        "Hui Liu",
+        "Yan Meng",
+        "Zhi-Fa Cao",
+        "Mei-Hang Du",
+        "Meng-Jiao Ma",
+        "Yi Han",
+        "Lu-Yang Tian",
+        "Yi-Ming Zhang",
+        "Wen-Jia Wang",
+        "Wei Kang",
+        "S. Jiao",
+        "Chao Dong",
+        "Zhao-Cai Zhou",
+        "Li-Wei An"
+      ],
+      "venue": "Protein & Cell",
+      "publication_date": "2026-12-28",
+      "doi": "10.1093/procel/pwag094",
+      "s2_paper_id": "c2e13db889adc9d0f440a5682a2fd90c93246e82",
+      "openalex_id": "https://openalex.org/W7254921565",
+      "abstract": "Protein monoaminylation has emerged as a critical post-translational modification (PTM) linking neurotransmitter biology to cellular regulation. However, the full spectrum of endogenous monoamine-derived PTMs remains largely unexplored. Here, we identify norepinephrine (NE) as a bona fide monoamine substrate of transglutaminase 2 (TGM2), thereby characterizing a previously poorly understood monoaminylation event that we term norepinephrinylation (NEylation). NEylation competes with established monoaminylation marks, including dopaminylation and serotonylation, for a shared TGM2 pool, suggesting a coordinated regulatory landscape. Using a bioorthogonal clickable NE probe combined with endogenous site-level mapping, we define a tumor-enriched norepinephrinylome in gastric cancer (GC) that converges on oncogenic networks, with the PP2A scaffold subunit (PP2Aa) emerging as a central hub. Mechanistically, NEylation of PP2Aa at two conserved residues, Q288 and Q402, induces a conformational compaction of its HEAT-repeat solenoid. This remodeling selectively promotes assembly with the catalytic C subunit and the oncogenic STRN3 regulatory subunit while disfavoring the tumor-suppressive B55 subunit, thereby rewiring PP2A holoenzyme composition, enhancing phosphatase activity, and redirecting substrate specificity toward pro-tumorigenic signaling. Functionally, this NE-TGM2-PP2A NEylation axis drives GC cell proliferation, migration, and invasion in vitro and tumor growth in vivo. Collectively, our findings expand the monoaminylation repertoire and reveal that NE, beyond its classical neurotransmitter role, acts as a direct covalent modifier that remodels protein complexes. The PP2Aa NEylation axis represents a mechanistic link between adrenergic stress and tumor growth, offering a potential therapeutic vulnerability in GC.",
+      "url": "https://www.semanticscholar.org/paper/c2e13db889adc9d0f440a5682a2fd90c93246e82",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S1",
+        "S2"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "adrenergic",
+        "cancer",
+        "neurotransmitter",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "From Smell to Tumour: The Olfactory System in the Gut–Brain–Cancer Axis",
+      "authors": [
+        "Peng-Bo Zhang",
+        "Hai-Xuan Xu",
+        "Hai-Ping Wang",
+        "Yun-Feng Zhang",
+        "Qin-Peng Liu"
+      ],
+      "venue": "Flavour and Fragrance Journal",
+      "publication_date": "2026-12-28",
+      "doi": "10.1002/ffj.70186",
+      "s2_paper_id": "43c607a2c68810773849e7d869779ff0e066374c",
+      "openalex_id": "https://openalex.org/W7254895132",
+      "abstract": "\n The gut‐brain‐cancer axis integrates microbial, metabolic, immune and neural signals to shape gastrointestinal physiology and tumour progression. Here, we propose the olfactory system as a previously underappreciated sensory dimension of this network. Olfactory circuits rapidly engage limbic, hypothalamic and autonomic pathways that regulate feeding, metabolism, stress and visceral physiology, providing a potential route through which environmental chemical information may influence the gastrointestinal tumour ecosystem. In parallel, extra‐nasal olfactory receptors expressed in intestinal and tumour cells can detect microbial‐ or host‐derived metabolites and modulate cellular signalling, secretion and differentiation. Cancer‐ and microbiota‐associated volatile organic compounds (VOCs) further provide chemically informative signatures that may be exploited for non‐invasive gastrointestinal cancer detection. Importantly, VOC detection should be distinguished from physiological olfactory receptor activation and from causal neural signalling. We therefore advance a bidirectional olfactory‐gut‐brain‐cancer framework in which environmental chemicals may influence gut and tumour biology through defined neural and neuroendocrine pathways, while tumour‐ and microbiota‐derived chemicals may engage peripheral or canonical chemosensory systems. This framework highlights opportunities for integrating volatilomics, olfactory receptor biology, microbiome research and neural circuit analysis. Clinically, such integration may improve chemical‐based cancer detection and identify new sensory, receptor‐ and circuit‐level targets for precision diagnostics and therapeutic development. Establishing causal links from chemical signals to receptors, neural circuits and tumour phenotypes remains a key challenge.",
+      "url": "https://www.semanticscholar.org/paper/43c607a2c68810773849e7d869779ff0e066374c",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S3",
+        "S5"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "neural"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Reversible kilohertz-frequency nerve block slows tumor growth in a mouse model of pancreatic cancer",
+      "authors": [
+        "E. Brunton",
+        "Aeson Chang",
+        "Laura Mediavilla",
+        "Sagnik Middya",
+        "R. Gillis",
+        "Evelyn Tai",
+        "L. Coles",
+        "Tanmay Burde",
+        "Dominika Kazieczko",
+        "Ben J. Woodington",
+        "R. Sanaei",
+        "J. Stroud",
+        "Jason A. Miranda",
+        "Sophie C. Payne",
+        "Elise P. W. Jenkins",
+        "E. Sloan"
+      ],
+      "venue": "bioRxiv",
+      "publication_date": "2026-12-14",
+      "doi": "10.64898/2026.12.11.773207",
+      "s2_paper_id": "4ad20e7b3dd616bbb763189950997baee4ce914a",
+      "openalex_id": "https://openalex.org/W7251620822",
+      "abstract": "Pancreatic ductal adenocarcinoma (PDAC) remains difficult to treat with a 5-year survival rate of 12%, highlighting the need for new therapeutic approaches. The sympathetic nervous system promotes pancreatic cancer progression, but whether this neural pathway can be targeted using bioelectronic interventions remains unknown. Here, we investigated whether kilohertz-frequency alternating current (KHFAC) could block conduction of evoked compound action potentials in the pancreatic sympathetic nerve and alter tumor growth. We first established electrical parameters that enabled reversible suppression of pancreatic nerve conduction, then developed an implantable device to deliver KHFAC in an orthotopic mouse model of PDAC. Application of KHFAC over a 13-day period was associated with reduced tumor growth compared with sham treatment (overall treatment effect, P = 0.028). Reduced tumor growth was also observed in mice that received gemcitabine. These findings provide proof of concept that direct electrical modulation of tumor-associated sympathetic nerves can influence pancreatic cancer progression and support further investigation of bioelectronic approaches as a complement to conventional cancer treatment.",
+      "url": "https://www.semanticscholar.org/paper/4ad20e7b3dd616bbb763189950997baee4ce914a",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S2",
+        "S8"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "nerve",
+        "neural",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Antidepressants, antipsychotics, and cancer risk: an overview of reviews with evidence redundancy mapping.",
+      "authors": [
+        "J. V. Sánchez-Ortí",
+        "J. Forés-Martos",
+        "V. Doan",
+        "Pablo Vicente-Martínez",
+        "D. Macías Saint-Gerons",
+        "María Flores-Rodero",
+        "J. Sánchez-Valle",
+        "P. Correa-Ghisays",
+        "V. Balanzá-Martínez",
+        "P. Soldevila-Matías",
+        "J. Vila-Francés",
+        "Emilio Soria",
+        "Alfonso Valencia",
+        "F. Winkler",
+        "R. Tabarés-Seisdedos"
+      ],
+      "venue": "European Neuropsychopharmacology",
+      "publication_date": "2026-12-10",
+      "doi": "10.1016/j.euroneuro.2026.113912",
+      "s2_paper_id": "278229c21f9d8f1221272fc963c9fbbfc9f235bf",
+      "openalex_id": "https://openalex.org/W7250268634",
+      "abstract": "The emergence of cancer neuroscience has prompted scrutiny of whether widely prescribed psychotropic medications modify cancer risk. Existing syntheses address single drug classes or cancer sites, and they overlap in the primary studies they include. We conducted an overview of reviews on antidepressants, antipsychotics, and cancer risk. We searched MEDLINE, EMBASE, and the Cochrane Library until December 2025. Overlap of primary studies was quantified with the Corrected Covered Area (CCA) and the Jaccard index. Methodological confidence was assessed with AMSTAR-2 and the certainty of the evidence with GRADE. The narrative synthesis followed the SWiM guideline. We included 19 reviews, comprising 15 systematic reviews and four narrative reviews, which reported data on approximately 23 million participants. One review examined hypnotic drugs and was used only as context. Overlap was substantial (CCA 13.9-87.5%). The certainty of the evidence was low or very low. Antidepressant exposure showed no consistent association with most cancer outcomes. Two reviews with very high overlap (CCA = 87.5%) reported an inverse association with liver cancer. This finding may reflect residual confounding and should not be interpreted causally. Antipsychotics yielded inconsistent findings for breast cancer, and one review reported a higher incidence of gynecological cancer. Pooling pharmacologically heterogeneous agents may mask drug-specific effects. Current evidence does not support changes in prescribing practices on the basis of cancer risk. Future studies should use new-user designs, active comparators, and drug-level definitions of exposure. NeuroOncoPharmDB, an open-access exploratory platform, is available for further analyses.",
+      "url": "https://www.semanticscholar.org/paper/278229c21f9d8f1221272fc963c9fbbfc9f235bf",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S1",
+        "S2"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "cancer neuroscience"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers.",
+      "authors": [
+        "Xu-Peng Yang",
+        "Chen Yang",
+        "Ying-Cheng Wu",
+        "Wen-Ying Xu",
+        "Hao-Yu Zhang",
+        "Bo-Zhi Luo",
+        "Xi-Fu Cheng",
+        "Jia-Qiang Ma",
+        "Ya-Nan Xu",
+        "Yuan-Zhou Zhang",
+        "Jing-Ying Hu",
+        "Ning-Zhe Li",
+        "Dan Zhao",
+        "Zheng Gao",
+        "Jian Zhou",
+        "Ru-Tao Cui",
+        "Da-Ming Gao",
+        "Wen-Xin Qin",
+        "Wei Hua",
+        "Jia Fan",
+        "Cun Wang",
+        "Qiang Gao"
+      ],
+      "venue": "Science",
+      "publication_date": "2026-12-10",
+      "doi": "10.1126/science.aed1271",
+      "s2_paper_id": "0926edfc5c28f391e45e2f11637f551c3b69e977",
+      "openalex_id": "https://openalex.org/W7250221344",
+      "abstract": "Tumors exert systemic effects that extend beyond the primary site, disrupting autonomic and endocrine homeostasis. Yet, the mechanisms underlying such effects are currently poorly understood. By integrating multisynaptic tracing and whole-brain or whole-body clearing, we describe an anterograde circuit from BRCA1-associated protein 1 (BAP1)-mutant tumors to the locus coeruleus (LC). Aberrant norepinephrine production by BAP1-mutant tumor cells promotes intratumoral innervation, providing structural and signaling foundations for circuit establishment. Tumors engage a multisynaptic neural connection to activate the LC through peripheral afferent pathways. LC-centered sympathetic output drives adrenal medullary activation, amplifying peripheral norepinephrine, inducing cardiovascular dysfunction, and biasing hematopoiesis toward myelopoiesis through ADRB2 signaling in bone marrow hematopoietic progenitor cells. Disrupting the malignant neuroimmune loop restrains tumor growth. These findings collectively uncover a BAP1 mutation-driven tumor-to-brainstem communication axis.",
+      "url": "https://www.semanticscholar.org/paper/0926edfc5c28f391e45e2f11637f551c3b69e977",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S2",
+        "S4"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "neural",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "A pan-cancer multi-omics atlas identifies HTR7 as a neuroimmune modulator associated with macrophage polarization and poor prognosis in AML",
+      "authors": [
+        "Xiumei Xu",
+        "Yuting Li",
+        "Chenyu Jiang",
+        "Xiaoqin Xiong",
+        "Qulian Guo",
+        "Xiaoqin Lei",
+        "Yansha Pan",
+        "Fengming Zhong"
+      ],
+      "venue": "Cell Death Discovery",
+      "publication_date": "2026-12-30",
+      "doi": "10.1038/s41420-026-03416-0",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7234166795",
+      "abstract": "Serotonin signaling is increasingly implicated in cancer biology, but the role of 5-hydroxytryptamine receptor 7 (HTR7) in tumor growth and macrophage polarization remains poorly defined. We integrated pan-cancer multi-omics data from 33 TCGA tumor types with single-cell and spatial transcriptomics, functional assays, xenograft models, and computational drug screening, focusing on acute myeloid leukemia (AML). HTR7 was upregulated in multiple malignancies and preferentially enriched in monocyte/macrophage populations, with spatial expression overlapping macrophage-rich regions. In clear cell renal cell carcinoma, CellChat predicted TNF- and SPP1–integrin-mediated communication involving HTR7-positive macrophages. HTR7 depletion suppressed proliferation and migration in glioma, breast cancer, and hepatocellular carcinoma cells, reduced Vimentin and SNAI1 expression, and inhibited hepatocellular carcinoma and AML xenograft growth. In AML, elevated HTR7 expression was independently associated with shorter overall survival. HTR7 depletion reduced leukemic cell viability and induced G0/G1 arrest, while RNA sequencing revealed suppression of PI3K/AKT and cell-cycle programs. In primary human monocyte-derived macrophages and THP-1-derived macrophages, HTR7 knockdown impaired IL-4/IL-13-induced M2-like polarization and reduced M2-associated marker expression. In AML cell lines, HTR7 depletion reduced AKT and NF-κB phosphorylation and MRC1 and IL10 expression, whereas SC79 partially reversed these effects. Virtual screening and molecular dynamics simulations identified nilotinib as a candidate HTR7 ligand, and cellular thermal shift assays showed increased HTR7 thermal stability, consistent with intracellular target engagement. Higher HTR7 expression was associated with greater nilotinib sensitivity in BeatAML, whereas HTR7 depletion modestly increased nilotinib IC₅₀ values in AML cells. Together, these findings support HTR7 as a neuroimmune regulator of tumor growth and M2-like macrophage polarization, and as a candidate prognostic biomarker and therapeutic target in AML.",
+      "url": "https://doi.org/10.1038/s41420-026-03416-0",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S1",
+        "S2"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "carcinoma",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Neural–ovarian crosstalk in physiology and cancer: A narrative review of tumor innervation, neuroendocrine signaling, and therapeutic opportunities",
+      "authors": [
+        "Hao Sun",
+        "叶际琴",
+        "Lina Wu",
+        "Guoqiang Chen",
+        "Yang Zhou"
+      ],
+      "venue": "Critical Reviews in Oncology/Hematology",
+      "publication_date": "2026-12-22",
+      "doi": "10.1016/j.critrevonc.2026.105790",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7253939290",
+      "abstract": null,
+      "url": "https://doi.org/10.1016/j.critrevonc.2026.105790",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S2",
+        "S4"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "neural",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "PIEZO1 promotes perineural invasion of pancreatic cancer by activating ERK1/2 signaling",
+      "authors": [
+        "Xiaofei Wang",
+        "Zhenchao Gao",
+        "Xinlong Chen",
+        "Weikun Qian",
+        "Zheng Wang",
+        "Simei Zhang"
+      ],
+      "venue": "PubMed Central",
+      "publication_date": "2026-12-20",
+      "doi": "10.12122/j.issn.1673-4254.2026.12.18",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7254515557",
+      "abstract": "OBJECTIVES: To investigate the role of Piezo-type mechanosensitive ion channel component 1 (PIEZO1) in perineural invasion (PNI) of pancreatic cancer and its regulatory mechanism. METHODS: Human pancreatic cancer tissues were collected for detecting PIEZO1 expression using HE staining, immunohistochemistry, and multiplex immunofluorescence staining, and its correlation with nerve growth factor (NGF) expression was analyzed. Dorsal root ganglia from neonatal rats were co-cultured with PANC-1 cells, and the cell invasion index (α/γ) and nerve growth index (β/γ) were used to evaluate PNI. Oris migration assay and a nude mouse model of sciatic nerve injection of PANC-1 cells with or without PIEZO1 knockdown were used to explore the role of PIEZO1 in PNI of pancreatic cancer. RESULTS: PIEZO1 expression was significantly increased in pancreatic cancer tissues (n=70) compared with the adjacent tissues (n=20) and showed a significant positive correlation with NGF expression (P<0.0001) as confirmed by multiplex immunofluorescence staining (P=0.0015). In the co-culture system, PIEZO1 knockdown significantly attenuated growth of rat dorsal root ganglia and PANC-1 cell migration, while PIEZO1 activation enhanced both nerve growth and cancer cell migration. PIEZO1 knockdown obviously reduced ERK1/2 phosphorylation, while Yoda1 treatment significantly enhanced ERK1/2 phosphorylation, and this latter effect was partially reversed by the ERK1/2 inhibitor SCH772984. SCH772984 treatment significantly reduced nerve growth and cancer cell migration and partially reversed the effects of Yoda1 for enhancing nerve growth and cell invasion. In the nude mouse models, PIEZO1 knockdown or ERK inhibition significantly suppressed tumor growth along the nerves, reduced intratumoral vessels, and lowered NGF and p-ERK expressions in the tumor tissues. CONCLUSIONS: PIEZO1 promotes PNI of pancreatic cancer by activating the ERK1/2 signaling pathway.",
+      "url": "https://doi.org/10.12122/j.issn.1673-4254.2026.12.18",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S1",
+        "S2"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "nerve",
+        "nerve growth factor",
+        "perineural invasion",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "From bench to bedside in cancer neuroscience: Mapping the hallmarks of cancer-nervous system crosstalk",
+      "authors": [
+        "Francesco Passaretti",
+        "Anna Di Lello",
+        "Alessandro Tansini",
+        "Tianren Shi",
+        "Maurizio Callari",
+        "Giampaolo Bianchini",
+        "Filippo Beleggia",
+        "Roberto Ferrara"
+      ],
+      "venue": "Critical Reviews in Oncology/Hematology",
+      "publication_date": "2026-12-08",
+      "doi": "10.1016/j.critrevonc.2026.105752",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7248764726",
+      "abstract": null,
+      "url": "https://doi.org/10.1016/j.critrevonc.2026.105752",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S6",
+        "S7"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "cancer neuroscience"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Dissection of Neural Circuits of Malignant Gliomas Using Viral Tracing Technology in the Murine Model",
+      "authors": [
+        "Min Ying",
+        "Hong Li",
+        "Tongtan Liu",
+        "Jiayu Liu",
+        "Peng Su",
+        "Kunzhang Lin",
+        "Basma Eid Abdallah Ghorab",
+        "Qing Shi",
+        "Jin Zhang",
+        "Fuhai Bai",
+        "Huadong Wang",
+        "Jianning Zhang",
+        "Fuqiang Xu"
+      ],
+      "venue": "Viruses",
+      "publication_date": "2026-12-07",
+      "doi": "10.3390/v18121377",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7247701783",
+      "abstract": "Neuron–glioma interactions are increasingly recognized as an important component of the glioma microenvironment, but the organization of neuronal populations associated with glioma tissue remains poorly defined. In this study, we established a rabies virus-based strategy for mapping glioma-associated neuronal populations in orthotopic mouse models. U87-MG glioma cells were engineered to stably express EGFP, TVA, and rabies virus glycoprotein (RVG), generating U87-GTB cells that could serve as starter cells for EnvA-pseudotyped, glycoprotein-deleted rabies virus retrograde trans-monosynaptic tracing. Orthotopic U87-GTB gliomas were established in the caudate–putamen (CPu) or primary motor cortex (M1) of BALB/c nude mice and longitudinally monitored by magnetic resonance imaging. Following intratumoral administration of RVΔG-EnvA-DsRed tracer, viral labeling was detected within the tumor and in anatomically distant neuronal populations. In the CPu glioma model, DsRed-positive neurons were observed in the prelimbic cortex, lateral orbitofrontal cortex, secondary motor cortex, secondary somatosensory cortex, posterior thalamic nuclear complex, ventral posteromedial thalamic nucleus, and basolateral amygdala complex, together with labeled fiber-like structures in the internal capsule. In the M1 model, DsRed-positive neurons were detected in the contralateral M1 and primary somatosensory cortex. These findings demonstrate that engineered glioma starter cells combined with monosynaptic rabies virus tracing can be used to dissect distributed neuronal populations associated with orthotopic gliomas. This study provides a useful methodological feasibility investigation for dissecting the organization of glioma-associated neuronal networks in vivo.",
+      "url": "https://doi.org/10.3390/v18121377",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S1",
+        "S2"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "neural",
+        "neuronal",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Metabolically Reprogrammed Microglia Affect the Glioblastoma Tumor Microenvironment",
+      "authors": [
+        "Samuel Kim",
+        "Stella Kong",
+        "James Poe",
+        "Christine Ryu",
+        "Lana Vu",
+        "Matthew Alexander Abikenari",
+        "Ethan Schonfeld",
+        "Campbell Coleman",
+        "Claire Ji Hee Kim",
+        "Kristie Wen",
+        "Britney Trieu",
+        "George R Nageeb",
+        "Rohit Verma",
+        "Gordon Li",
+        "Michael K. Lim"
+      ],
+      "venue": "International Journal of Molecular Sciences",
+      "publication_date": "2026-12-05",
+      "doi": "10.3390/ijms272311059",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7247764735",
+      "abstract": "An immunosuppressive myeloid compartment contributes to immunotherapy resistance in glioblastoma (GBM). Like bone marrow-derived tumor-associated macrophages, brain-resident microglia occupy distinct spatial niches and can promote tumor progression or sustain protective immunity. This narrative review examines how metabolic reprogramming shapes microglial immunogenicity against GBM tumor cells. Changes in lipid, lactate, fructose, and amino acid metabolism affect myeloid function in ways that vary by lineage. In culture, microglia release adenosine triphosphate (ATP), which activates the purinergic P2X7 receptor on glioma cells. Therapeutic development should prioritize tumor-supportive pathways and test whether targeting them improves the response to immunotherapy. Further research must investigate how microglia and microglial ontogeny affect GBM progression.",
+      "url": "https://doi.org/10.3390/ijms272311059",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S2",
+        "S3"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "GLRA3 Restrains Breast Cancer Metastasis via Calcium‐Dependent Signaling",
+      "authors": [
+        "Xiao-Ling Li",
+        "J. Lei",
+        "Min Deng",
+        "Yan-Jie Wang",
+        "Hua-Xing Xiong",
+        "Sek-Man Su",
+        "Jian-Jie Li",
+        "Yu-Qing Wang",
+        "Jun Xu",
+        "Li-Jian Wang",
+        "Ting-Ting An",
+        "Kathy Qian Luo",
+        "C. Deng",
+        "Xiao-Ling Xu"
+      ],
+      "venue": "Advancement of science",
+      "publication_date": "2026-12-25",
+      "doi": "10.1002/advs.79416",
+      "s2_paper_id": "7d8d88d3406ebaeedf8f243e149a17bab13dc7a6",
+      "openalex_id": "https://openalex.org/W7254789719",
+      "abstract": "ABSTRACT Metastatic dissemination remains the leading cause of mortality in breast cancer. Using integrated bioinformatic analyses of breast cancer patient data, mouse models, and functional experiments, we identified the glycine receptor subunit 3 (GLRA3), a ligand‐gated chloride channel, as a previously unrecognized suppressor of breast cancer metastasis. Mechanistically, loss of GLRA3 enhances calcium influx via voltage‐gated calcium channels to activate the NF‐κB/IL‐6/STAT3 signaling cascade. During tumor cell dissemination, this axis drives the mesenchymal transition and confers resistance to hemodynamic shear stress. Concurrently within the primary tumor, GLRA3 deficiency accelerates outgrowth in a T‐cell‐dependent manner, fostering an immunosuppressive, SPP1‐enriched niche that primes the pre‐metastatic microenvironment. Crucially, in pre‐clinical mouse models, therapeutic targeting of the GLRA3 deficiency‐regulated NF‐κB/IL‐6/STAT3 axis and SPP1‐ enriched niche enhanced responsiveness to anti‐PD‐1 therapy, effectively suppressing GLRA3‐deficient tumor outgrowth and pulmonary metastasis.",
+      "url": "https://www.semanticscholar.org/paper/7d8d88d3406ebaeedf8f243e149a17bab13dc7a6",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S4"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "metastasis",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Dopamine and Dopamine Receptors in Glioblastoma: Molecular Mechanisms, Pharmacological Targeting, and Translational Challenges",
+      "authors": [
+        "Lin-Jia Jiang",
+        "Kai-Qun Yu",
+        "Xiao-Fan Du",
+        "Yi-Chao Wang",
+        "Fei-Fan Zhang",
+        "Xu Song",
+        "Z. Sha",
+        "Yan Wang"
+      ],
+      "venue": "Brain Science",
+      "publication_date": "2026-12-22",
+      "doi": "10.3390/brainsci0004733987",
+      "s2_paper_id": "4f090cd2547f77a4c217019d392e92a52ee239a0",
+      "openalex_id": "https://openalex.org/W7253990294",
+      "abstract": "Glioblastoma (GBM) remains a highly aggressive brain tumor with poor survival despite standard treatment with surgery, radiotherapy and temozolomide. Increasing evidence points to a role for neurotransmitter signaling in glioma progression, and dopamine has attracted attention as a potential regulator of tumor biology. Through its five receptor subtypes, DRD1-DRD5, dopamine signaling has been linked to several GBM-related processes, including cell proliferation, stem-like properties of glioma stem-like cells (GSCs), invasion, autophagy, stress responses and metabolic adaptation. However, these effects are not uniform, and both receptor subtype and cellular context appear to influence the outcome. GBM cells can also synthesize and release dopamine, suggesting that local signaling may occur within the tumor microenvironment. Interactions with neurons, tumor vasculature and immune cells may further contribute to this process, although the underlying mechanisms remain incompletely understood. Several dopamine-modulating agents, including antipsychotic drugs, ONC201 and newer receptor-selective compounds, have shown activity in preclinical GBM models. However, their clinical potential remains uncertain. This narrative review draws on the literature identified through PubMed searches up to December 12, 2026, and examines context-dependent dopamine receptor functions, intratumoral dopamine sources and microenvironmental interactions in GBM. It critically appraises experimental evidence, drug selectivity and exposure, and identifies barriers to clinical translation, including gaps in evidence for DRD3 and DRD5. A priority is to map dopamine receptor expression in immune cell subsets isolated from human GBM specimens.",
+      "url": "https://www.semanticscholar.org/paper/4f090cd2547f77a4c217019d392e92a52ee239a0",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "neurotransmitter",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Capturing Cancer’s Allies During Metastasis by Niche Tagging",
+      "authors": [
+        "A. T. Ledford",
+        "Xie-Kui Cui"
+      ],
+      "venue": "Serican Journal of Medicine",
+      "publication_date": "2026-12-21",
+      "doi": "10.17161/sjm.v3i4.26583",
+      "s2_paper_id": "e5199f0ced5207a902e4f851ced1415f479a357d",
+      "openalex_id": "https://openalex.org/W7254004473",
+      "abstract": "Cancer cells are embedded within diverse cellular environments that can profoundly influence their behavior through intercellular crosstalk. However, these interactions are difficult to study because they are dynamic, often transient, and may occur simultaneously between cancer cells and multiple cell types. In a recent study, Xu et al. developed an unbiased approach termed sortase A-based microenvironment niche tagging (SAMENT) to selectively label and capture niche cells encountered by cancer cells within the tumor microenvironment, particularly during metastasis. Across multiple cancer models and metastatic organs, SAMENT uncovered both shared and tissue-specific niche features, including macrophage enrichment, T cell depletion, and substantial heterogeneity among niche-associated macrophages. In bone metastases, the method identified a distinct population of ERα-positive macrophages with active estrogen receptor signaling. Macrophage-specific deletion of Esr1 reduced bone colonization and restored T cell infiltration, implicating macrophage ERα signaling in immune exclusion. The identification of ERα-positive macrophages in human bone metastases across multiple cancer types highlights the therapeutic potential of targeting this niche, while the broader application of SAMENT may reveal additional metastasis-supporting niches across diverse cancers and organs.",
+      "url": "https://www.semanticscholar.org/paper/e5199f0ced5207a902e4f851ced1415f479a357d",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "metastasis",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Perturb–map–restore–adapt: a tumor–brain–immune framework for redefining maximal safe resection in Glioma",
+      "authors": [
+        "Isabel Martín-Monzón",
+        "C. Butrón-Díaz",
+        "Laura Amores-Carrera",
+        "N. Hajji"
+      ],
+      "venue": "Frontiers in Oncology",
+      "publication_date": "2026-12-18",
+      "doi": "10.3389/fonc.2026.2016821",
+      "s2_paper_id": "164480a7620d8326ac777f6c8349ecdd9ba602ed",
+      "openalex_id": "https://openalex.org/W7252829903",
+      "abstract": "Maximal safe resection remains a cornerstone of glioma treatment, but its therapeutic value cannot be defined solely by the amount of tumor removed or the avoidance of neurological deficit. Infiltrative glioma extends beyond surgically removable tissue, particularly where tumor cells occupy functionally critical cortical and subcortical networks. Resection also creates a transient biological state at the tumor–brain interface: cytoreduction, tumor-cell death, antigen release and vascular disruption coexist with wound-healing responses, myeloid remodeling, corticosteroid exposure and residual infiltrative disease that can re-establish an immunosuppressive niche. We therefore propose a tumor–brain–immune framework in which the objective is to maximize safe cytoreduction while preserving the neural and host conditions required for subsequent control of residual disease. We introduce a Perturb–Map–Restore–Adapt framework and an onco-functional-immune therapeutic window in which connectome-preserving resection is coupled to active reprogramming of the postoperative tumor–immune microenvironment. This therapeutic window is a hypothesis-generating concept that requires prospective clinical validation. Within this framework, real-time neuropsychological assessment contributes to mapping and monitoring cognitive and emotional functions, while neurorehabilitation supports functional adaptation and recovery. ‘Restore’ does not mean returning immunity to a normal baseline, because glioblastoma is profoundly immunosuppressive before surgery. It means restoring antitumor immune competence against residual infiltrative glioma by preventing or reversing the postoperative transition toward tumor-supportive immune states. The framework does not advocate deliberate under-resection of safely removable tumor. Rather, it asks how maximal safe resection can best position residual disease for postoperative immune-mediated control.",
+      "url": "https://www.semanticscholar.org/paper/164480a7620d8326ac777f6c8349ecdd9ba602ed",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S2"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "neural",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Sympathetic Innervation Drives Osteosarcoma Progression via β-Adrenergic Pathways.",
+      "authors": [
+        "Zhen Wang",
+        "Cheng-Wei Cao",
+        "Ling-Feng Yu",
+        "Yu-Shu Zheng",
+        "Zi-Fu Huang",
+        "Xue-Lin Zhao",
+        "Yan-Hong Pei",
+        "Guo-Chao Zhou",
+        "Zhao-Hang Sun",
+        "Xin-Tong Ji",
+        "Nong Lin",
+        "Cheng-Xiong Xu",
+        "Meng Xu"
+      ],
+      "venue": "Cancer Letters",
+      "publication_date": "2026-12-16",
+      "doi": "10.1016/j.canlet.2026.219042",
+      "s2_paper_id": "7fb8674a85d013bc14dc9438e295dbfb313e49ab",
+      "openalex_id": "https://openalex.org/W7252608329",
+      "abstract": "Sympathetic innervation has emerged as a critical regulator of tumor progression, however, its role in osteosarcoma (OS) remains poorly defined. In this study, we demonstrate that intra-tumoral sympathetic nerve infiltration is a key driver of OS malignancy. Local sympathetic nerves denervation significantly attenuates tumor growth, bone destruction, and pulmonary metastasis. Mechanistically, norepinephrine (NE) released from sympathetic nerves terminals exerts dual pro-tumorigenic effects. In OS cells, NE promotes cancer stemness by activating the CREB-WNT2B-β-catenin axis via β2-adrenergic receptors (ADRB2). In macrophages, NE suppresses phagocytic capacity, migration and invasion while driving M2 polarization. In addition, NE upregulates CD24 expression in OS cells and SIGLEC10 expression in macrophages via ADRB2-CREB axis and ADRB1, respectively, thereby activating the immunosuppressive CD24-SIGLEC10 pathway. These findings establish a bidirectional neuro-immune regulatory circuit in which sympathetic nerves concurrently enhance cancer stemness and suppress macrophages-regulated immune responses, providing a mechanistic rationale for targeting β-adrenergic pathways as a therapeutic strategy for OS.",
+      "url": "https://www.semanticscholar.org/paper/7fb8674a85d013bc14dc9438e295dbfb313e49ab",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S2"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "adrenergic",
+        "cancer",
+        "denervation",
+        "metastasis",
+        "nerve",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Mapping the tumor microenvironment of pediatric diffuse midline glioma using a spatial proteomic atlas with AI-based application.",
+      "authors": [
+        "S. Laternser",
+        "S. Brüningk",
+        "A. D. De Micheli",
+        "E. McDonough",
+        "A. Petrovic",
+        "E. Rushing",
+        "Christine Surrette",
+        "J. Bugajska",
+        "A. Eze",
+        "Caroline A. Kopsidas",
+        "L. Kilburn",
+        "Luisa Machado",
+        "Susanne Dettwiler",
+        "Fabiola Prutek",
+        "N. Casares",
+        "D. de la Nava",
+        "V. Mazza",
+        "Denise Morinigo",
+        "F. Ginty",
+        "Calixto-Hope G. Lucas",
+        "S. Yadavilli",
+        "M. Dun",
+        "M. Grotzer",
+        "A. Guerreiro Stücklin",
+        "R. Packer",
+        "M. Bornhorst",
+        "H. Gordish-dressman",
+        "M. M. Alonso",
+        "I. Raphael",
+        "Sabine Mueller",
+        "G. Kohanbash",
+        "J. Nazarian"
+      ],
+      "venue": "Science Translational Medicine",
+      "publication_date": "2026-12-16",
+      "doi": "10.1126/scitranslmed.aeh6358",
+      "s2_paper_id": "0526ae8bddfa7a33e55f48fbfb5d05048facc635",
+      "openalex_id": "https://openalex.org/W4408841028",
+      "abstract": "Despite success in some nonsolid tumors, immunotherapy has shown limited benefit in brain tumors, including diffuse midline glioma (DMG), where median overall survival remains 9 to 12 months. A better understanding of immune suppression in the DMG tumor microenvironment, particularly in late-stage and treated disease, is needed. Postmortem whole brains were collected from 49 individuals with DMG, 20 individuals with non-DMG brain cancers, and 10 nonpathological controls. A tissue microarray including primary, disseminated, and adjacent healthy regions was generated. Twenty-two cell-type markers were assessed by multiplex imaging and evaluated in patient plasma and patient-derived xenograft samples. In parallel, a spatial digital pathology model was developed to predict immune and cellular features from hematoxylin and eosin (H&E) slides. We found primary and disseminated DMG tissues enriched for M1-like activated microglia. B7H3 was present in one-third of primary DMG sites, expressed mainly by nontumor cells and a small subpopulation of tumor cells. PDL1-positive cells were significantly increased in primary DMG compared with nontumor control tissue. Patients treated with ONC201 showed reduced progenitor markers and increased macrophage/microglial cells, whereas ONC201 immunotherapy was associated with increased myeloid and lymphoid cells and significantly higher M1-like microglial abundance. Plasma and animal model data, generated in a limited feasibility study, supported enhanced immune engagement after treatment. Artificial intelligence (AI)-based pathology successfully predicted 15 markers from H&E slides. DMG remains immunologically cold but dynamically therapy responsive, supporting further study of combination treatments. AI-assisted marker detection may serve as a research-grade triage tool pending external validation.",
+      "url": "https://www.semanticscholar.org/paper/0526ae8bddfa7a33e55f48fbfb5d05048facc635",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S4"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Beyond paracrine signalling? Neuron-tumour synaptic-like junctions in non-small-cell lung cancer: a hypothesis-driven review of potential immune microenvironment remodelling",
+      "authors": [
+        "Jun-Hua Li",
+        "Zhou-Qiang Li",
+        "Hai-Ning Hu",
+        "Guan-Zhu Wu",
+        "Ye Peng",
+        "Hua-Ling Zhang"
+      ],
+      "venue": "Frontiers in Immunology",
+      "publication_date": "2026-12-14",
+      "doi": "10.3389/fimmu.2026.2031692",
+      "s2_paper_id": "3e9ffa8437aca2e76146465ca95d8487a91344e9",
+      "openalex_id": "https://openalex.org/W7252269413",
+      "abstract": "Neuron-tumour crosstalk in non-small-cell lung cancer (NSCLC) is largely attributed to diffused paracrine neurotransmitter signalling. Functionally verified neuron-cancer synapses in small-cell lung cancer (SCLC) and pseudo-synaptic interfaces in glioma and pancreatic ductal adenocarcinoma [T2-EXT] raise a testable hypothesis: infiltrating intratumoural nerve fibres may form synaptic-like or pseudosynaptic junctions with NSCLC malignant cells and remodel local anti-tumour immunity. The biological distance between these source tumours and NSCLC is substantial, and this review specifies the conditions under which each cross-tumour inference is, and is not, transferable. At present, there are no published transmission-electron-microscopy, correlative light-electron-microscopy, or ex-vivo electrophysiological recordings from primary human NSCLC surgical specimens that can confirm bona-fide or pseudo-synaptic neuron-tumour junctions. Observations of intratumoural nerve fibres and synaptic-associated-protein expression in human NSCLC cannot serve as structural or functional proof for such putative interfaces. Such hypothetical junctions may drive acquired immune checkpoint inhibitor (ICI) resistance via physical-barrier effects and local high-concentration neurotransmitter release [T3-HYP]. We do not propose that putative synaptic-like junctions act as a major driver of primary ICI resistance; primary resistance is more commonly attributable to established tumour-intrinsic and immune-escape mechanisms. In this hypothesis-driven review, we apply three predefined evidence tiers ([T1-NSCLC], [T2-EXT], [T3-HYP]) to summarise morphological-molecular clues for putative neuron-tumour interfaces, compare signal-transmission modes, outline hypothetical immunomodulatory and oncogenic outcomes, address experimental limitations and unresolved controversies, define falsifiable benchmarks and alternative explanations, and analyse pre-clinical and translational barriers for neuron-tumour-targeted therapies. While intratumoural nerve-fibre infiltration, ectopic synaptic-associated-protein expression and aberrant neurotransmitter-receptor expression are well-documented in human NSCLC, the full causal cascade linking synaptic-like junctions to ICI resistance remains unvalidated [T3-HYP]. This work adopts a tripartite neuron-tumour-immune perspective for ICI-resistance research and provides a testable hypothetical framework to guide future in-vitro and in-vivo mechanistic investigations in NSCLC.",
+      "url": "https://www.semanticscholar.org/paper/3e9ffa8437aca2e76146465ca95d8487a91344e9",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S2"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "nerve",
+        "neurotransmitter"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "From ulcerative colitis to colorectal cancer: the brain-gut-microbiota axis as a driver of inflammation-to-cancer transition",
+      "authors": [
+        "Hong Gao",
+        "Man Yu",
+        "Nan-Nan Li",
+        "Si-Tong Wu",
+        "Ling-Feng Ma",
+        "Qing-Feng Wang",
+        "Li-Jiang Zhou",
+        "Li Yang"
+      ],
+      "venue": "Frontiers in Immunology",
+      "publication_date": "2026-12-09",
+      "doi": "10.3389/fimmu.2026.1884675",
+      "s2_paper_id": "ee9a7a878378024924e207de76e9b4d4ab54a4c2",
+      "openalex_id": "https://openalex.org/W7249761650",
+      "abstract": "Ulcerative colitis (UC) carries a cumulative risk of colitis-associated colorectal cancer (CAC) approaching 18% over 30 years, representing a 2–3-fold increase relative to the general population. The classical “inflammation–dysplasia–carcinoma” paradigm, centered on local oxidative DNA damage and sustained NF-κB/STAT3 activation, inadequately explains the marked inter-individual variability in cancer susceptibility among patients with comparable inflammatory burdens. Here we reframe UC-to-CAC progression through the brain–gut–microbiota axis, integrating neural, microbial, immunological, and epigenetic dimensions. At the microbial level, enrichment of tumorigenic species (Fusobacterium nucleatum, enterotoxigenic Bacteroides fragilis, pks+ Escherichia coli) and depletion of butyrate-producing commensals (Faecalibacterium prausnitzii, Roseburia spp., Akkermansia muciniphila) synergistically amplify mucosal inflammation and epithelial carcinogenesis via biofilm-mediated metabolic reprogramming. At the neuroimmune level, impaired vagal cholinergic anti-inflammatory signaling (α7nAChR–JAK2–STAT3) and inflammatory remodeling of the enteric nervous system jointly foster a pro-tumorigenic neuroinflammatory microenvironment. At the psychoneuroimmunological level, chronic stress activates the HPA axis and sympathetic β-adrenergic pathways, suppressing CD8+ T cell infiltration while expanding myeloid-derived suppressor cells and M2-polarized tumor-associated macrophages, thereby driving tumor immune evasion. These converging insults imprint durable yet reversible “epigenetic scars”—aberrant DNA methylation, histone modifications, and non-coding RNA dysregulation—that sustain carcinogenic risk beyond the resolution of inflammation. We further propose precision prevention strategies encompassing multi-omics risk stratification (microbiome, metabolome, and psychometric profiling; AUC estimates of approximately 0.75–0.85 are derived mainly from sporadic CRC classifiers and represent provisional benchmarks requiring prospective validation in dedicated UC-CAC cohorts), next-generation probiotics and fecal microbiota transplantation, vagus nerve stimulation, cognitive behavioral therapy/mindfulness-based stress reduction, and microbiota-augmented immune checkpoint inhibitor therapy. This framework advocates a paradigm shift from reductionist models toward systems-level, individualized cancer prevention in UC.",
+      "url": "https://www.semanticscholar.org/paper/ee9a7a878378024924e207de76e9b4d4ab54a4c2",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S7"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "adrenergic",
+        "cancer",
+        "carcinoma",
+        "cholinergic",
+        "nerve",
+        "neural",
+        "tumor",
+        "vagal",
+        "vagus"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Inhibition of AMPAR-associated signaling with CNQX-loaded Fe 3 O 4 nanodiscs for augmented glioblastoma magnetic hyperthermia therapy",
+      "authors": [
+        "Yuanyuan Cheng",
+        "Yi-Fan Zhang",
+        "Bin Lan",
+        "Hongbing Lu",
+        "Xing Gang Mao",
+        "Yang Liu",
+        "Galong LI"
+      ],
+      "venue": "Journal of Materials Chemistry B",
+      "publication_date": "2027-01-01",
+      "doi": "10.1039/d6tb01787h",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7236674948",
+      "abstract": "Neuron-to-tumor synaptic connections have been found to drive migration and invasion of glioblastoma (GBM). The α-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid receptor (AMPAR) overexpressed on tumor cells is regarded as one of the key targets. However, existing treatments have mainly focused on killing tumor cells but failed to inhibit the AMPAR and disrupt the neuron-to-tumor connections. Here, we report an innovative strategy that combined a precise AMPAR blockade with efficient magnetic hyperthermia therapy (MHT). Specifically, we synthesized a disc-shaped Fe3O4 magnetic nanoparticle (MNP), which was loaded with the AMPAR antagonist, 6-cyano-7-nitroquinoxaline-2,3-dione (CNQX). Under an alternating magnetic field (AMF), the obtained MNPQ exhibited superior magnetothermal performance, which enabled a quick and controlled release of CNQX. The MNPQ-based MHT efficiently induced caspase-dependent apoptosis in GBM cells. Simultaneously, the released CNQX effectively inhibited the AMPAR and disrupted the glutamatergic signaling pathway, which remarkably suppressed tumor migration and invasion. The in vivo results revealed that simultaneous AMPAR blockade and MHT showed a significantly enhanced antitumor effect compared to the control groups. This work sheds light on a potential way to inhibit AMPAR-associated signaling for augmented GBM therapy.",
+      "url": "https://doi.org/10.1039/d6tb01787h",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S4"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Gamma-aminobutyric acid signaling in triple-negative breast cancer: association with resistance to combined immunotherapy and chemotherapy",
+      "authors": [
+        "Tianyu Zhang",
+        "Yuanxiang Lu",
+        "Zhiyuan Zhang",
+        "Jiquan Liu",
+        "Linjiao Jia",
+        "Shuxin Kong",
+        "Hao Chen",
+        "Xinyu Zhang",
+        "Li Tianxiang",
+        "Sihan Zhang",
+        "Wentao Li"
+      ],
+      "venue": "European journal of medical research",
+      "publication_date": "2026-12-30",
+      "doi": "10.1186/s40001-026-05344-2",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7222430459",
+      "abstract": "Neurotransmitter signaling has emerged as a critical but underexplored regulator of tumor progression and therapeutic resistance. Gamma-aminobutyric acid (GABA), a major inhibitory neurotransmitter, has been implicated in multiple malignancies; however, its role in chemoimmunotherapy resistance for triple-negative breast cancer (TNBC) remains largely unknown. Clinicopathological data from 589 TNBC patients (2018–2021) were retrospectively analyzed. GABA levels were detected by immunofluorescence, immunohistochemistry and ELISA. Public transcriptome dataset GSE241876 was analyzed to explore resistance-related pathways. The 4T1 syngeneic mouse model was applied to assess anti-tumor effect of GAD-inhibitor 3-MPA combined with chemoimmunotherapy. Survival and treatment-response analyses were performed. GABA, GAD1, GAD2 and GABA-receptor were significantly upregulated in chemoimmunotherapy-resistant TNBC. Elevated GABA was correlated with higher recurrence risk, shorter survival and worse neoadjuvant treatment response ( p < 0.05). ROC curve analysis identified a GABA-MFI cutoff of 40 (AUC = 0.802, p < 0.001). GABA-high patients had a lower radiological response rate (5/17 vs 23/30, p = 0.006). In mouse models, pharmacological inhibition of GABA biosynthesis restored chemoimmunotherapy sensitivity. Our retrospective clinical and preclinical data suggest GABA signaling is associated with chemoimmunotherapy resistance in TNBC. GABA shows potential as a prognostic biomarker, and GABA-targeted intervention represents a promising preclinical strategy. Prospective external validations are required for clinical translation.",
+      "url": "https://doi.org/10.1186/s40001-026-05344-2",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S2"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "neurotransmitter",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "A Pixel-level Annotated H&E Image Dataset of Tumor Innervation Phenotypes in Oral Squamous Cell Carcinoma",
+      "authors": [
+        "Hao Cui",
+        "Zhangpeng Gong",
+        "Hong Qi",
+        "Shuwei Li",
+        "Qidong Liu",
+        "Chonghao Yao",
+        "Jiusong Ge",
+        "Yihao Ding",
+        "Di Zhang",
+        "Jiashuai Liu",
+        "Ming Yu",
+        "Yue Guo",
+        "Yongqi Liang",
+        "Xiang Liang",
+        "Zhang Ni",
+        "Haoqi Tu",
+        "Sijia Na",
+        "Zeyu Gao",
+        "Junbo Tu",
+        "Chen Li"
+      ],
+      "venue": "Scientific Data",
+      "publication_date": "2026-12-30",
+      "doi": "10.1038/s41597-026-08686-y",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7241989281",
+      "abstract": "Tumor-nerve interactions represent an emerging component of the tumor microenvironment and have been increasingly recognized as an important aspect of cancer biology. Pathological characterization of these interactions provides an important basis for systematic assessment and computational analysis of tumor–nerve relationships. While perineural invasion provides a key pathological manifestation of tumor-nerve interactions, it captures only specific interaction patterns and does not fully characterize the broader spatial and morphological spectrum of tumor innervation phenotypes. Moreover, the small size and anatomical variability of nerves make manual assessment laborious and time-consuming, rendering large-scale and reproducible assessment of tumor innervation-related features challenging. Though computational pathology offers promising solutions to these challenges, it was constrained by the scarcity of high-quality, comprehensively annotated datasets. To address this gap, we introduce the tumor innervation phenotype H&E dataset in Oral squamous cell carcinoma, a whole-slide image dataset developed to support computational characterization of tumor-nerve interactions. The dataset provides fine-grained, whole-slide-level annotations of tumor epithelium and nerve structures, categorical labels describing tumor-nerve contact or invasion relationships, separate perineural invasion annotations, image-quality masks, and associated clinical metadata. To assess data quality and annotation usability, we performed automated whole-slide quality assessment and benchmark tumor and nerve segmentation under WSI-level five-fold cross-validation. The mean proportion of tissue affected by detected image artifacts was 0.75%. Across the evaluated segmentation models, micro-averaged Dice scores ranged from 0.6983 ± 0.0699 to 0.8867 ± 0.0135 for tumor segmentation and from 0.1495 ± 0.0805 to 0.7391 ± 0.0176 for nerve segmentation. These results provide reference baselines for computational reuse of the TIPHE (Tumor Innervation Phenotypes H&E) dataset. TIPHE provides a standardized resource for developing and evaluating computational approaches to the characterization of tumor-nerve relationships in routine histopathology.",
+      "url": "https://doi.org/10.1038/s41597-026-08686-y",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S3"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "carcinoma",
+        "nerve",
+        "perineural invasion",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Multidimensional single-cell transcriptomic profiling of uterine leiomyosarcomas reveals distinct tumor states with inferred therapeutic vulnerabilities",
+      "authors": [
+        "Maria Moozhiyil Korah",
+        "James Paul Agolia",
+        "Biren Reddy",
+        "Renceh A. B. Flojo",
+        "Amanda Gonçalves",
+        "Lilin Wang",
+        "Rishik Bethi",
+        "Wesley Bobst",
+        "Brooke Liang",
+        "Kaylin A. Yip",
+        "Angela D Tabora",
+        "Chia‐Hsin Hsu",
+        "Rosyli F. Reveron‐Thornton",
+        "Chuner Guo",
+        "Robert F. Gruener",
+        "Andrea E. Delitto",
+        "Peter Yuxin Xie",
+        "Antonio Tomasso",
+        "Beatrice J. Sun",
+        "Sara K. Daniel",
+        "Babak Litkouhi",
+        "Oliver Dorigo",
+        "Nam Q. Bui",
+        "Minggui Pan",
+        "Everett James Moding",
+        "Anusha K. Kalbasi",
+        "Amanda Kirane",
+        "George A. Poultsides",
+        "Jeffrey Allen Norton",
+        "Aaron M. Newman",
+        "Gregory W. Charville",
+        "Kristen Nooshin Ganjoo",
+        "Deshka S. Foster",
+        "R. Stephanie Huang",
+        "Byrne Lee",
+        "Michael Thornton Longaker",
+        "Daniel Delitto"
+      ],
+      "venue": "Nature Communications",
+      "publication_date": "2026-12-30",
+      "doi": "10.1038/s41467-026-80475-y",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W4416413397",
+      "abstract": "Uterine leiomyosarcoma (ULMS) is an orphan disease that frequently recurs and metastasizes, with patients undergoing multiple lines of chemotherapy due to lack of effective therapeutic targets. To address this gap, we use single-cell RNA sequencing and spatial transcriptomic analysis to comprehensively profile ULMS. We uncover multiple states of tumor cells, including tumor cells with mesenchyme-like features, ischemic tumor cells defined by a MYC program, inflammatory tumor cells with active interferon signaling, and stem cell-like hormone receptor-positive cells. The inferred spatial correlates of these tumor cell states demonstrate distinctive localization patterns. By correlating these signatures to bulk RNA sequencing data, we demonstrate the relevance of these findings to clinical outcomes. Finally, using the single-cell integration and drug response prediction algorithm (scIDUC), we propose drug predictions that may target specific tumor states. Our findings suggest avenues for further exploration of individualized and multifaceted therapeutic strategies to treat ULMS.",
+      "url": "https://doi.org/10.1038/s41467-026-80475-y",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S4"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "A neuroimmune dichotomy for T cell immunity in the mesenteric iymph node in mice",
+      "authors": [
+        "Rong Bao",
+        "Xinyang Gu",
+        "Wei Cao",
+        "Mengyu Xia",
+        "Lin Fu",
+        "Fan Han",
+        "Qianxian Yu",
+        "Zhuang Wang",
+        "Qihong Tang",
+        "Junhui Mou",
+        "Bin Zhao",
+        "Yuhua Yan",
+        "Yin Wang",
+        "Chao Tan",
+        "Le Chen",
+        "Xiaofei Yu",
+        "Shumin Duan",
+        "Jinfei D Ni"
+      ],
+      "venue": "Nature Communications",
+      "publication_date": "2026-12-30",
+      "doi": "10.1038/s41467-026-80025-6",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7239817410",
+      "abstract": "Peripheral nerves innervate lymphoid organs, yet how they decode immune signals and direct adaptive immunity remains unknown. Here we show, using three-dimensional tissue imaging, in vivo calcium recordings, single-cell transcriptomics, and chemogenetics in mice, that the mesenteric lymph node (mLN) harbours functionally antagonistic neural circuits that govern T cell fate. Vagal sensory neurons selectively detect IL-1β and TNF-α and release calcitonin gene-related peptide (CGRP), which suppresses Foxp3⁺ regulatory T (T reg ) cells and expands cytotoxic CD8⁺ effector T (T eff ) cells. Conversely, sympathetic neurons sense IL-6 and release norepinephrine (NE), promoting T reg accumulation while restraining effector responses. During Citrobacter rodentium infection, the sympathetic–NE–T reg axis is protective, whereas the vagal–CGRP axis drives immunopathology. T reg -specific deletion of the CGRP receptor or the β₂-adrenergic receptor confirms that these opposing signals converge on T reg cells to calibrate mucosal host defence. These findings establish the mLN as an autonomic rheostat for intestinal immunity.",
+      "url": "https://doi.org/10.1038/s41467-026-80025-6",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S5"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "adrenergic",
+        "neural",
+        "vagal"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Innervation Decrease Is Related to Malignancy in Human Bladder Cancer",
+      "authors": [
+        "Pavel Babál",
+        "Filip Blaško",
+        "Ľuba Hunáková",
+        "Lucia Krivošíková",
+        "Kristína Mikuš Kuracinová",
+        "Andrea Janegová",
+        "Stanislav Žiaran",
+        "Štefan Harsányi",
+        "Boris Mravec",
+        "Pavol Janega"
+      ],
+      "venue": "Cancers",
+      "publication_date": "2026-12-30",
+      "doi": "10.3390/cancers0004747273",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7255238495",
+      "abstract": "Background: Intratumoral sympathetic, parasympathetic, and sensory nerve fibers play an important role in cancer development and progression. Although an association between nerve fiber density, histological presentation, and prognosis has been indicated in various neoplastic processes, data focusing on the presence and density of nerve fibers in bladder cancer, as well as their potential association with histopathological characteristics, is limited. This study examined the density and different types of innervation in human non-neoplastic bladder mucosa (NNM; n = 13) and bladder cancer (BC; n = 76) specimens, as well as their relation to histopathological characteristics. Methods: We analyzed surgical specimens (n = 89) obtained by transurethral resection (TUR) from 64 patients (20 women and 44 men) with a primary diagnosis of BC. The presence and density of sympathetic, parasympathetic, and sensory nerve fibers were investigated in the NNM and BC specimens using dual indirect immunofluorescence based on combined staining with a general neuronal marker (protein gene product 9.5, PGP9.5) and nerve fiber-type-specific markers (tyrosine hydroxylase, TH; vesicular acetylcholine transporter, VAChT; calcitonin gene-related peptide, CGRP). The density of nerve fibers was scored semiquantitatively (low, medium, or high for PGP9.5 positivity; absent, sporadic, low, moderate, or high for TH, VAChT, or CGRP positivity) and evaluated for statistical significance. Results: The highest median total innervation density was found in carcinoma in situ (CIS), with high positivity in 75% of specimens, and in NNM, with high positivity in over 53% of specimens. Total innervation density was significantly lower in invasive bladder cancer (IBC) specimens than in NNM (adjusted p = 0.0229), though the difference between IBC and CIS did not reach significance (adjusted p = 0.0569). Additionally, we observed a decreasing trend in innervation density from the low-grade non-invasive (LG NIBC) through high-grade NIBC (HG NIBC) to HG IBC cases (adjusted p = 0.0970). After dividing IBC specimens into non-muscle invasive BC (NMIBC) and muscle invasive BC (MIBC), a trend of reduced innervation density was observed in MIBC compared to NMIBC, though it was not statistically significant (all Holm-adjusted p ≥ 0.2059). Sympathetic nerve fibers were the most prevalent, with the highest TH positivity observed in NNM (in 75% of samples) and CIS (in 31% of samples). The most significant difference in TH positivity was observed between CIS and HG IBC (adjusted p = 0.0372). Nearly all of the analyzed specimens revealed sporadic distribution of parasympathetic nerve fibers, except for CIS, which had low VAChT positivity. However, the difference in VAChT positivity between the groups was not statistically significant (p = 0.6915). Sensory nerve fibers were only sparsely detected, except in unique cases of BC with low density and NNM with moderate density. Significant differences in CGRP positivity were observed between NNM and LG/HG NIBC (p = 0.0307) and between NNM and HG IBC specimens (p = 0.0456). Conclusions: Our results suggest that lower innervation density is associated with a more aggressive histological phenotype of BC. We observed the highest nerve fiber density in the CIS. The high prevalence of sympathetic nerve fibers underscores their potential involvement in bladder cancer biology and highlights the importance of further investigating adrenergic signaling. This research could have implications for future therapeutic strategies. However, more research is needed to confirm these findings, clarify the underlying molecular and cellular mechanisms, and determine their clinical relevance.",
+      "url": "https://doi.org/10.3390/cancers0004747273",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S5"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "adrenergic",
+        "cancer",
+        "carcinoma",
+        "nerve",
+        "neuronal"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "CRISPR screening reveals PRKDC as a suppressor of gemcitabine response in pancreatic ductal adenocarcinoma",
+      "authors": [
+        "Yuntian Hong",
+        "Chenyan Wang",
+        "Jianchun Guo",
+        "Zijun Guo",
+        "Yali Yu",
+        "Haihang Nie",
+        "Peishan Qiu",
+        "Haizhou Wang",
+        "Xianghai Ren",
+        "Lan Liu",
+        "Qiu Zhao"
+      ],
+      "venue": "Cell Death and Disease",
+      "publication_date": "2026-12-30",
+      "doi": "10.1038/s41419-026-09494-3",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7248815792",
+      "abstract": "Gemcitabine remains the standard of care for pancreatic ductal adenocarcinoma (PDAC), but chemoresistance serevely limits its clinical benefit. Here, using a kinome-wide CRISPR screen, we identified PRKDC as a gemcitabine resistance regulator in PDAC. PRKDC expression was elevated in PDAC tumor tissues, and positively correlated with poor prognosis and chemotherapeutic responses. Functional experiments showed that knockdown of PRKDC sensitized PDAC to gemcitabine, and the PRKDC inhibitor AZD7648 combined with gemcitabine produced synergistic antitumor effects. Mechanistically, PRKDC drives gemcitabine resistance by stabilizing EGFR and activating the PI3K/AKT signaling pathway. This stabilization is achieved through two mechanisms: PRKDC recruited and bound GRP94 to enhance the stability of EGFR protein. Additionally, PRKDC prevented EGFR degradation via chaperone‑mediated autophagy (CMA) pathway. Moreover, in both cellular and xenograft models, the triple combination of AZD7648, erlotinib, and gemcitabine suppressed tumor growth more effectively than single agent or doublets. Our findings reveal the PRKDC/GRP94/EGFR/AKT regulatory axis limits the response of gemcitabine and highlight potential targets to restore chemosensitivity in PDAC.",
+      "url": "https://doi.org/10.1038/s41419-026-09494-3",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S7"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Nörobilim ve Sosyoloji: Beyin, Toplum ve Sosyal Yapı Arasındaki İlişki",
+      "authors": [
+        "Murat Durmaz"
+      ],
+      "venue": "Özgür Yayınları eBooks",
+      "publication_date": "2026-12-26",
+      "doi": "10.58830/ozgur.pub1649.c7157",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7254494726",
+      "abstract": "Nörobilim ile sosyoloji arasındaki ilişki, insan davranışının biyolojik ve toplumsal boyutlarının birlikte ele alınmasına yönelik disiplinler arası bir yaklaşım ortaya koymaktadır. İnsan beyninin gelişimi ve işleyişi yalnızca biyolojik süreçlerle sınırlı olmayıp bireyin içinde bulunduğu sosyal, kültürel ve ekonomik çevreyle de ilişkilidir. Bu bağlamda nörososyoloji, sosyal ilişkiler, toplumsal yapı, statü, rol, kimlik, norm ve eşitsizlik gibi sosyolojik olgular ile nörobiyolojik süreçler arasındaki karşılıklı ilişkileri inceleyen bir araştırma alanı olarak önem kazanmaktadır. Bu bölümde öncelikle nörobilimin kapsamı ve sosyal bilimlerle kesişim noktaları ele alınmakta, ardından sosyal ve kültürel nörobilim ile nörososyolojinin kavramsal gelişimi değerlendirilmektedir. Nörososyolojinin sosyolojiye sağlayabileceği katkılar; sosyal çevrenin beyin gelişimiyle ilişkisi, sosyoekonomik konum, toplumsal cinsiyet eşitsizliği, sosyal rol, statü, normlar ve kolektif davranış bağlamında incelenmektedir. Bununla birlikte toplumsal farklılıkların nörobiyolojik özelliklere indirgenmesinin biyolojik indirgemecilik ve nöroözcülük gibi önemli metodolojik ve etik sorunlara yol açabileceği vurgulanmaktadır. Toplumsal bir değişken ile beyin yapısı veya işlevi arasındaki ilişkinin doğrudan nedensellik anlamına gelmediği ve nörobilimsel bulguların toplumsal bağlamdan bağımsız değerlendirilmemesi gerektiği belirtilmektedir. Sonuç olarak nörososyolojinin amacı toplumu beyin üzerinden açıklamak değil, biyolojik süreçler ile toplumsal ve tarihsel süreçleri farklı ancak birbirleriyle ilişkili analiz düzeyleri olarak birlikte değerlendirmektir. Bu yaklaşımın, insan davranışının daha bütüncül biçimde anlaşılmasına katkı sağlayabileceği ve gelecekte sosyolojik teori ile nörobilimsel yöntemlerin daha güçlü biçimde bir araya getirilebileceği değerlendirilmektedir.",
+      "url": "https://doi.org/10.58830/ozgur.pub1649.c7157",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S2"
+      ],
+      "cites_seed": true,
+      "matched_terms": [],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Advancing neuropeptides and neurotrophins for tissue repair: From trend and functional analyses to comprehensive applications",
+      "authors": [
+        "Minchao Dong",
+        "Zhuowen Hao",
+        "Yilong Huang",
+        "Kexin Han",
+        "Zheyuan Zhang",
+        "Ying Wang",
+        "Hanke Li",
+        "Zepu Wang",
+        "Jiayao Chen",
+        "Renxin Chen",
+        "Zouwei Li",
+        "Hongliang Zhang",
+        "Jingfeng Li"
+      ],
+      "venue": "Chemical Engineering Journal",
+      "publication_date": "2026-12-22",
+      "doi": "10.1016/j.cej.2026.185548",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7253981107",
+      "abstract": null,
+      "url": "https://doi.org/10.1016/j.cej.2026.185548",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S6"
+      ],
+      "cites_seed": true,
+      "matched_terms": [],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Multiscale Crosstalk in Gastric Carcinogenesis: From Etiologic Insults to Tumor Ecosystem Remodeling",
+      "authors": [
+        "Lichong Meng",
+        "Yao Zhang",
+        "Z.G. Wu",
+        "Peng Wang",
+        "Zhixi Hu"
+      ],
+      "venue": "Cells",
+      "publication_date": "2026-12-21",
+      "doi": "10.3390/cells15242320",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7253880157",
+      "abstract": "Gastric carcinogenesis involves interactions among etiologic exposures, susceptible epithelial populations, and the surrounding tissue environment. How these interactions establish persistent precancerous states and subsequently sustain malignant phenotypes remains incompletely understood. This narrative review integrates clinical and experimental evidence across host susceptibility, infection and environmental exposures, precancerous evolution, tumor-intrinsic signaling, and microenvironmental remodeling. Persistent mucosal injury can alter glandular niches, promote lineage reprogramming, and select abnormal epithelial clones, although these processes vary across histological and molecular subtypes. Established tumors develop reciprocal interactions with immune cells, fibroblasts, the extracellular matrix, blood vessels, and peripheral neural components, supporting metabolic adaptation, invasion, and immune evasion. We examine these mechanisms in relation to disease stage, cellular identity, and tissue location, and apply a five-level evidence framework to selected studies, distinguishing molecular associations, spatial localization, functional perturbation, rescue experiments, and contextual in vivo validation. This assessment identifies unresolved questions concerning the persistence of abnormal epithelial states, metaplastic lineage origins, and the functional organization of tumor-associated cellular neighborhoods. By connecting precancerous evolution with tumor ecosystem maintenance, this review provides a basis for prioritizing mechanistic investigations and evaluating context-specific opportunities for cancer prevention and treatment.",
+      "url": "https://doi.org/10.3390/cells15242320",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S5"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "neural",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Unifying research across squamous cell carcinomas: challenges and opportunities",
+      "authors": [
+        "Ana J Caetano",
+        "Gernot Walko",
+        "Muy‐Teck Teh",
+        "John F. Marshall",
+        "Jun Wang",
+        "Clare Schilling",
+        "Gian-Paolo Dotto",
+        "Irene Leigh",
+        "Paul Coulthard",
+        "Adrian Biddle"
+      ],
+      "venue": "BJC Reports",
+      "publication_date": "2026-12-17",
+      "doi": "10.1038/s44276-026-00263-5",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7252744300",
+      "abstract": "Squamous cell carcinomas arise across diverse epithelial tissues yet share convergent biological, molecular, and microenvironmental features that transcend anatomical boundaries. This review highlights the rationale for unifying research across squamous tumour types to overcome long-standing clinical and therapeutic challenges. We synthesise emerging insights into cancer stem cell plasticity, tumour microenvironmental regulation, and tumour signalling dependencies that shape tumour progression, immune evasion, and therapy resistance. Emphasis is placed on human-focused experimental platforms, including patient-derived models and advanced 3D systems, as engines for translational discovery. By integrating multi-omic human data with functional modelling, this framework aims to accelerate biomarker development, therapeutic innovation, and precision medicine strategies, offering a coherent roadmap toward improved outcomes for patients with squamous malignancies.",
+      "url": "https://doi.org/10.1038/s44276-026-00263-5",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S4"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Validation of a 12-Gene Panel Using RT-qPCR and Implementation of Machine Learning for the Molecular Classification of Pediatric Medulloblastoma",
+      "authors": [
+        "Jorge García-Quintana",
+        "Paola Yesenia García Castillo",
+        "Fernando Chico-Ponce de León",
+        "Guillermina Juliana Baay-Guzman",
+        "Lourdes Cabrera-Muñóz",
+        "Sergio Juárez‐Méndez",
+        "Vicente González-Carranza",
+        "Samuel Torres-García",
+        "Luis Felipe Gordillo-Domínguez",
+        "Carlos Barrera-Velázquez",
+        "Mario Pérezpeña-Díazconti",
+        "Argelia Escobar‐Sánchez",
+        "Carlos Alberto Serrano-Bello",
+        "Rafael Murillo-Eliosa",
+        "Aurora Medina‐Sansón",
+        "Karem Nieto-Martínez",
+        "Ariadna Olivares-Gutiérrez",
+        "Alicia Rodríguez-Velasco",
+        "Francisco Arenas‐Huertero",
+        "Pilar Eguía-Aguilar"
+      ],
+      "venue": "Biomedicines",
+      "publication_date": "2026-12-15",
+      "doi": "10.3390/biomedicines14122984",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7252420253",
+      "abstract": "Background and Objectives: The molecular classification of medulloblastoma into four subgroups (WNT, SHH, Group 3, and Group 4) is essential for risk stratification; however, implementing high-throughput genomics in resource-limited settings remains challenging. This study aimed to classify a cohort of pediatric medulloblastomas using a reduced transcriptomic panel and to evaluate its clinical-topographic and prognostic value. Methods: Expression of a 12-gene panel was assessed in 80 medulloblastomas by RT-qPCR, and the Random Forest (RF) machine learning algorithm was used for molecular assignment. We validated Group 3 and Group 4 classification using a validation tool with methylation-specific quantitative PCR (qMSP) targeting three genes (RIMS2, RPTOR, VPS37B). Results: The molecular distribution showed a high prevalence of SHH (41.3%) and G4 (30%), reflecting that these medulloblastomas affect very young children and infants in our pediatric referral center. Subgroups G3 and WNT were less common (18.75% and 10%, respectively). The RF model achieved 97.3% accuracy during cross-validation. Confirmatory analysis using qMSP demonstrated 79.3% concordance. Topographic evaluation showed that the SHH subgroup was predominantly located in the cerebellar hemispheres, whereas the G3 and G4 subgroups were localized to the midline. Crucially, multivariate survival analysis identified ATOH1 and MAB21L2 overexpression as independent risk factors for mortality (HRs of 3.99 and 2.91, respectively), whereas high EOMES expression may be protective (HR = 0.21). Conclusions: Integrating a machine-learning-based transcriptomic panel with a specific epigenetic signature constitutes a cost-effective and biologically robust translational tool. This strategy democratizes precise risk stratification and highlights new clinical-anatomical and prognostic biomarkers tailored to the regional pediatric neuro-oncology landscape.",
+      "url": "https://doi.org/10.3390/biomedicines14122984",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S3"
+      ],
+      "cites_seed": true,
+      "matched_terms": [],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Individualized Brain Adaptive Responses and Their Potential Role in Carcinogenesis",
+      "authors": [
+        "Arash Darvishi"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publication_date": "2026-12-11",
+      "doi": "10.5281/zenodo.25085483",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7250351051",
+      "abstract": "Cancer comprises biologically diverse diseases, and individuals vary in susceptibility, tumor characteristics, and clinical course. Established explanations include genetic and epigenetic alterations, environmental exposures, immune surveillance, metabolism, and tissue-specific processes. This hypothesis paper proposes a research construct termed the Individualized Adaptive-Response Profile (IARP): a multidimensional description of how an individual initiates, coordinates, sustains, modifies, and terminates physiological responses to internal and external challenges. The proposed dimensions are response magnitude, duration, cross-system coordination, recovery/termination, flexibility, and energetic or physiological cost. The central hypothesis is that reproducible differences in these response characteristics may interact with established cancer risk factors and influence selected systemic or tissue-level conditions relevant to cancer susceptibility or progression. The framework draws on, but is not equivalent to, allostasis and allostatic load, stress physiology, neuroimmune regulation, and cancer neuroscience. It does not claim that the brain intentionally produces cancer, that psychological stress is a sufficient cause of malignancy, or that a universal brain-to-cancer pathway exists. A cognitive-efficiency analogy is discussed only as a source of research questions, not as evidence of a shared mechanism. Operational definitions, falsifiable predictions, a staged research programme, confounders, and limitations are specified. IARP is a proposed construct, not a validated instrument; its novelty and incremental value require systematic comparison with existing models and empirical testing.",
+      "url": "https://doi.org/10.5281/zenodo.25085483",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "cancer neuroscience",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Pain as an Emergent Property of the Bone Metastatic Niche: From Neuro-Immune Crosstalk to Phenotype-Matched Precision Intervention",
+      "authors": [
+        "Wenjun Meng",
+        "Biyun Zhang",
+        "Peiliang Xie",
+        "Qing Li",
+        "Yu Shen"
+      ],
+      "venue": "Cancers",
+      "publication_date": "2026-12-11",
+      "doi": "10.3390/cancers18243974",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7250360667",
+      "abstract": "Pain is the most common and disabling complication of bone metastasis, yet treatment is still chosen from the imaging features of the lesion rather than from the mechanism that maintains the pain. This review argues that pain is an emergent property of the niche, not of the tumor alone. It arises between tumor cells, the osteoclasts they recruit, macrophages and T cells, Schwann cells, and the sensory and sympathetic endings that supply the bone. Three exchanges are examined here: the nerve growth factor that drives sprouting; the acid that sensitizes nociceptors; and the immune and glial signals that carry the activity centrally. Pain phenotype diverges from tumor phenotype because nociceptive and neuropathic inputs coexist, their proportion shifts with stage and treatment, and relief and regression follow different clocks. Each modality is then assessed for what it actually disrupts, including bone-modifying agents, radiotherapy, ablation, cementoplasty, MR-guided focused ultrasound, radioligands and denervation, and for where it fails. A tri-axial framework is proposed that matches intervention to mechanism, mechanics and clinical context, and an early change in pain may signal that the intended target has been engaged. The most urgent unmet need remains quantitative evidence of innervation in human bone metastases.",
+      "url": "https://doi.org/10.3390/cancers18243974",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S2"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "denervation",
+        "metastasis",
+        "nerve",
+        "nerve growth factor",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Is perineural invasion a treatment-relevant neural niche in gastrointestinal cancers? Implications for recurrence, resistance and treatment planning",
+      "authors": [
+        "Özlem Ceren Günizi",
+        "Gülsüm Özlem Elpek"
+      ],
+      "venue": "World Journal of Gastrointestinal Oncology",
+      "publication_date": "2026-12-11",
+      "doi": "10.4251/wjgo.127957",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7250397684",
+      "abstract": "Perineural invasion (PNI) is usually recorded as a binary adverse prognostic feature, although its significance varies by tumor type, assessment method, and treatment context. This narrative review examines whether histopathological PNI features provide information beyond presence or absence for clinical risk characterization and understanding the neural niche. Evidence from carcinomas of the upper and lower gastrointestinal tract and the pancreatobiliary system is considered by site, histology, and treatment setting. PNI features, including pattern, depth, nerve caliber, intraneural involvement, and anatomical extent, have organ-specific relevance, but their assessment remains insufficiently standardized. PNI detected after treatment, for example, may mark aggressive residual disease without demonstrating niche-mediated resistance. Findings from mechanistic and spatial studies have supported reciprocal interactions among tumor cells, nerves, Schwann cells, immune cells, and stromal cells. Evidence is most extensive in pancreatic ductal adenocarcinoma, while that from distal cholangiocarcinoma provides emerging PNI-anchored spatial observations. Evidence for direct links between defined PNI morphologies and reproducible cellular or molecular niche states remains limited, particularly in small exploratory cohorts. Retrospective treatment associations and preclinical intervention studies are not yet sufficient to establish predictive biomarkers or validated therapies. Finally, organ-specific definitions and matched histological and spatial assessments in independent cohorts are needed to determine whether PNI features can inform treatment selection or neural-niche-directed strategies.",
+      "url": "https://doi.org/10.4251/wjgo.127957",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S5"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "nerve",
+        "neural",
+        "perineural invasion",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Do Tumor Connectivity Signatures Capture Distinct Biology in Lower- Grade Glioma?",
+      "authors": [
+        "Arylic Singh",
+        "Katrina Shute",
+        "Muhammed Sulman",
+        "Cameron W. Hawk",
+        "Cristian D. Mendieta",
+        "Aaron O. Panduro"
+      ],
+      "venue": "Research Square",
+      "publication_date": "2026-12-07",
+      "doi": "10.21203/rs.3.rs-11605799/v1",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7247739499",
+      "abstract": "Purpose Tumor microtube networks contribute to glioma invasion and therapeutic resistance. Malignant-cell differentiation may confound connectivity-associated scores. We evaluated a glioblastoma-derived connectivity-associated signature in lower-grade glioma (LGG). Methods We analyzed bulk ribonucleic acid (RNA) sequencing from The Cancer Genome Atlas (TCGA; 507 complete cases) and Chinese Glioma Genome Atlas (CGGA; 227 complete cases), alongside single-cell RNA sequencing from 15 tumors (8,422 eligible malignant cells). Eleven genes overlapping established glial differentiation programs were excluded to generate a refined 60-gene signature. Associations with stromal and immune transcriptional scores were tested using regression adjusted for clinical variables and nonlinear glial programs. Specificity was evaluated against 500 expression-matched random gene signatures per cohort. Results Adjusted stromal associations were reproduced in TCGA (standardized β = 0.515; 95% CI, 0.405–0.624; ΔR² = 0.114) and CGGA (β = 0.532; 95% CI, 0.380–0.684; ΔR² = 0.145), including isocitrate dehydrogenase (IDH)-mutant, 1p/19q-non-codeleted tumors. Immune associations were positive overall but less consistent across CGGA subgroups. Astrocyte-like malignant cells showed higher scores than oligodendrocyte-like cells in all eligible astrocytomas (9/9; p = 0.0039) and oligodendrogliomas (6/6; p = 0.0313). None of eight prespecified specificity comparisons survived false discovery rate (FDR) correction. Two CGGA stromal comparisons reached significance under exploratory FDR correction, without corresponding confirmation in TCGA. Conclusion The refined signature reproducibly associated with stromal programs, but specificity beyond glial differentiation and matched random signatures was not established. Transcriptomic associations alone cannot validate functional tumor connectivity; direct phenotypic testing remains necessary.",
+      "url": "https://doi.org/10.21203/rs.3.rs-11605799/v1",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S2"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Adrenergic signaling orchestrates the recruitment of tumor associated neutrophils to support the progression of clear cell renal cell carcinoma",
+      "authors": [
+        "冯戟",
+        "Lei Wang",
+        "Huaikang Li",
+        "Li Wang",
+        "Jichen Wang",
+        "Bin Zheng",
+        "Qingjiang Xu",
+        "Lu Tang",
+        "Qing Bi",
+        "Zhuoran Li",
+        "Xupeng Zhao",
+        "Tongyu Jia",
+        "Weihao Chen",
+        "Houming Zhao",
+        "Shangwei Li",
+        "Yaohui Wang",
+        "Chuang Wang",
+        "Tianwei Cai",
+        "Yi Feng",
+        "Xu Zhang",
+        "Xiubin Li",
+        "Xin Ma"
+      ],
+      "venue": "Nature Communications",
+      "publication_date": "2026-12-07",
+      "doi": "10.1038/s41467-026-75316-x",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7247759870",
+      "abstract": "The kidney is an organ densely innervated by sympathetic nerves, but the role and mechanism of sympathetic nerves in regulating renal tumors remain unclear. In this study conducted with preclinical models in male Balb/c mice and human clinical samples, we find that sympathetic nerves (tyrosine hydroxylase-positive, TH⁺) promote cancer progression by secreting norepinephrine, which binds to the beta-2 adrenergic receptor on tumor cells. Specifically, we observe increased sympathetic nerve infiltration at the tumor margins of clear cell renal cell carcinoma (ccRCC) in both human specimens and mouse tumor tissues. Enhanced adrenergic signaling in tumor cells promotes the transcriptional upregulation of CXCL2, which in turn recruits tumor-associated neutrophils (TANs) via CXCR2. Mechanistically, adrenergic signaling acts on the beta-2 adrenergic receptor (ADRB2) in tumor cells, promotes the phosphorylation of cAMP response element-binding protein (CREB), and further directly activates the transcription of CXCL2. Surgical denervation of renal perivascular nerves, as well as treatment with the ADRB2 inhibitor (ICI-118551) and CXCR2 inhibitor (SB225002), suppresses adrenergic signaling and inhibits ccRCC progression. This study elucidates the regulatory relationships and molecular mechanisms among sympathetic nerves, renal cancer cells, and TANs, providing insights for the pharmacological and surgical treatment of ccRCC.",
+      "url": "https://doi.org/10.1038/s41467-026-75316-x",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S2"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "adrenergic",
+        "cancer",
+        "carcinoma",
+        "denervation",
+        "nerve",
+        "tumor"
+      ],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "From invisible enemy to visible target",
+      "authors": [
+        "Sophia Stöcklein"
+      ],
+      "venue": "The Project Repository Journal",
+      "publication_date": "2026-12-07",
+      "doi": "10.54050/prj2825009",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7248828402",
+      "abstract": "From invisible enemy to visible target Brain tumours wire themselves into the brain’s networks, yet routine scans cannot see these harmful connections. CONNECT will use AI and normative modelling of around 2000 healthy brains to map and score each patient’s abnormal connectivity on routine MRI. For patients, this could mean earlier detection of tumour progression or brain metastases and new treatment targets.",
+      "url": "https://doi.org/10.54050/prj2825009",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S2"
+      ],
+      "cites_seed": true,
+      "matched_terms": [],
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Mutant isocitrate dehydrogenase function along the disease trajectory of diffuse gliomas",
+      "authors": [
+        "Pim J. French",
+        "Marc Sanson",
+        "Juanita Suzanne Lopez",
+        "Roberta Rudà",
+        "Michael Weller"
+      ],
+      "venue": "Neuro-Oncology",
+      "publication_date": "2026-12-04",
+      "doi": "10.1093/neuonc/noag292",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7242635230",
+      "abstract": "Diffuse gliomas with hotspot mutations in the isocitrate dehydrogenase 1 or 2 (IDH1 or IDH2) genes are primary tumors of the central nervous system in which mutant IDH1/2 (mIDH1/2) enzymes produce the oncometabolite D-2-hydroxyglutarate (D2HG). These tumors are commonly characterized by a slowly progressing disease course that is nevertheless ultimately fatal and significantly reduces life expectancy. Patients are often diagnosed at a relatively young age, frequently following the onset of seizures, which often persist throughout the disease course. Surgery followed by chemoradiotherapy is currently the standard of care for patients with WHO CNS5 grade 2 and grade 3 gliomas, but the timing of all interventions and their sequence remain controversial. The approval of a brain-penetrant inhibitor of mIDH1 and mIDH2 for patients with WHO CNS5 grade 2 astrocytoma or oligodendroglioma following surgery has provided these patients with an additional treatment modality, with several other mIDH1 inhibitors emerging. Here we review the role of mIDH1/2 and D2HG in the tumorigenesis and growth of mIDH1/2 diffuse glioma, the disease burden for patients, as well as the potential for changes in the molecular profile of glioma as the disease progresses.",
+      "url": "https://doi.org/10.1093/neuonc/noag292",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S2"
+      ],
+      "cites_seed": true,
+      "matched_terms": [],
+      "first_seen_week": "2026-W53"
+    }
+  ]
+}
