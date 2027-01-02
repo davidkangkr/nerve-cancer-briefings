@@ -146,48 +146,100 @@ def s2_search(query, start, end, key, stats):
             stats["s2_pages"] = pages
             stats["s2_truncated"] = bool(token)
             break
-    recs = []
-    for x in out:
-        ext = x.get("externalIds") or {}
-        recs.append({
-            "title": x.get("title"),
-            "authors": [a.get("name") for a in (x.get("authors") or []) if a.get("name")],
-            "venue": x.get("venue") or None,
-            "publication_date": x.get("publicationDate") or (str(x["year"]) if x.get("year") else None),
-            "doi": norm_doi(ext.get("DOI")),
-            "s2_paper_id": x.get("paperId"),
-            "openalex_id": None,
-            "abstract": x.get("abstract"),
-            "url": x.get("url"),
-            "sources": ["semanticscholar"],
-        })
+    return [s2_record(x) for x in out]
+
+
+def s2_record(x):
+    ext = x.get("externalIds") or {}
+    return {
+        "title": x.get("title"),
+        "authors": [a.get("name") for a in (x.get("authors") or []) if a.get("name")],
+        "venue": x.get("venue") or None,
+        "publication_date": x.get("publicationDate") or (str(x["year"]) if x.get("year") else None),
+        "doi": norm_doi(ext.get("DOI")),
+        "s2_paper_id": x.get("paperId"),
+        "openalex_id": None,
+        "abstract": x.get("abstract"),
+        "url": x.get("url"),
+        "sources": ["semanticscholar"],
+    }
+
+
+def s2_citations(seed_id, start, end, key, stats):
+    """All papers citing seed_id, kept only if publicationDate is inside the window."""
+    headers = {"x-api-key": key} if key else {}
+    recs, offset, undated = [], 0, 0
+    while True:
+        url = (S2_PAPER + urllib.parse.quote(seed_id) + "/citations?" +
+               urllib.parse.urlencode({"fields": S2_FIELDS, "limit": 1000, "offset": offset}))
+        data = http_get(url, headers)
+        time.sleep(1.1)
+        rows = data.get("data") or []
+        for c in rows:
+            p = c.get("citingPaper") or {}
+            pd = p.get("publicationDate")
+            if not pd:
+                undated += 1
+                continue
+            if start.isoformat() <= pd <= end.isoformat():
+                recs.append(s2_record(p))
+        nxt = data.get("next")
+        if not rows or nxt is None or nxt + 1000 > 10000:
+            break
+        offset = nxt
+    stats["s2_citing_undated_skipped"] = stats.get("s2_citing_undated_skipped", 0) + undated
     return recs
 
 
-def s2_citing_keys(seeds, start, key):
-    """Stub for seed citation tracking: returns DOI/S2 keys of papers citing a seed.
-    Seeds without an s2_paper_id are skipped (all of them for now)."""
-    keys = set()
-    headers = {"x-api-key": key} if key else {}
-    for s in seeds:
-        sid = s.get("s2_paper_id")
-        if not sid:
-            continue
-        url = (S2_PAPER + urllib.parse.quote(sid) + "/citations?" +
-               urllib.parse.urlencode({"fields": "paperId,externalIds,publicationDate", "limit": 1000}))
-        data = http_get(url, headers)
-        time.sleep(1.1)
-        for c in data.get("data") or []:
-            p = c.get("citingPaper") or {}
-            pd = p.get("publicationDate")
-            if pd and pd < start.isoformat():
-                continue
-            doi = norm_doi((p.get("externalIds") or {}).get("DOI"))
-            if doi:
-                keys.add("doi:" + doi)
-            if p.get("paperId"):
-                keys.add("s2:" + p["paperId"])
-    return keys
+def resolve_seeds(cfg, s2_key, oa_key):
+    """Fill s2_paper_id / openalex_id for seeds that have none, once. Returns True if config changed."""
+    changed = False
+    headers = {"x-api-key": s2_key} if s2_key else {}
+    for s in cfg.get("seeds", []):
+        if not s.get("s2_paper_id"):
+            try:
+                url = S2_PAPER + "search/match?" + urllib.parse.urlencode(
+                    {"query": s["title"], "fields": "paperId,title,year,externalIds,citationCount"})
+                m = (http_get(url, headers).get("data") or [None])[0]
+            except RuntimeError as e:
+                m = None
+                s["s2_resolve_error"] = str(e)
+            time.sleep(1.1)
+            if m:
+                s["s2_paper_id"] = m.get("paperId")
+                s["s2_matched_title"] = m.get("title")
+                s["year"] = m.get("year")
+                s["s2_citation_count"] = m.get("citationCount")
+                doi = norm_doi((m.get("externalIds") or {}).get("DOI"))
+                if doi:
+                    s["doi"] = doi
+                s.pop("s2_resolve_error", None)
+                changed = True
+        if not s.get("openalex_id"):
+            w = None
+            try:
+                if s.get("doi"):
+                    p = {"select": "id,display_name,publication_year,cited_by_count"}
+                    if oa_key:
+                        p["api_key"] = oa_key
+                    w = http_get(OA_WORKS + "/doi:" + urllib.parse.quote(s["doi"], safe="/") + "?" + urllib.parse.urlencode(p))
+                else:
+                    p = {"search": s["title"], "per-page": 1, "select": "id,display_name,publication_year,cited_by_count"}
+                    if oa_key:
+                        p["api_key"] = oa_key
+                    w = (http_get(OA_WORKS + "?" + urllib.parse.urlencode(p)).get("results") or [None])[0]
+            except RuntimeError as e:
+                s["openalex_resolve_error"] = str(e)
+            if w:
+                s["openalex_id"] = w.get("id")
+                s["openalex_matched_title"] = w.get("display_name")
+                s["openalex_cited_by_count"] = w.get("cited_by_count")
+                s.pop("openalex_resolve_error", None)
+                changed = True
+        want = norm_title(s["title"])
+        s["title_mismatch"] = any(
+            s.get(f) and norm_title(s[f]) != want for f in ("s2_matched_title", "openalex_matched_title"))
+    return changed
 
 
 # ---------- OpenAlex ----------
@@ -225,24 +277,42 @@ def oa_search(query, start, end, key, stats):
             break
     stats["openalex_pages"] = pages
     stats.setdefault("openalex_truncated", False)
-    recs = []
-    for x in out:
-        loc = x.get("primary_location") or {}
-        src = loc.get("source") or {}
-        recs.append({
-            "title": x.get("display_name"),
-            "authors": [(a.get("author") or {}).get("display_name")
-                        for a in (x.get("authorships") or []) if (a.get("author") or {}).get("display_name")],
-            "venue": src.get("display_name"),
-            "publication_date": x.get("publication_date"),
-            "doi": norm_doi(x.get("doi")),
-            "s2_paper_id": None,
-            "openalex_id": x.get("id"),
-            "abstract": oa_abstract(x.get("abstract_inverted_index")),
-            "url": x.get("doi") or loc.get("landing_page_url") or x.get("id"),
-            "sources": ["openalex"],
-        })
-    return recs
+    return [oa_record(x) for x in out]
+
+
+def oa_record(x):
+    loc = x.get("primary_location") or {}
+    src = loc.get("source") or {}
+    return {
+        "title": x.get("display_name"),
+        "authors": [(a.get("author") or {}).get("display_name")
+                    for a in (x.get("authorships") or []) if (a.get("author") or {}).get("display_name")],
+        "venue": src.get("display_name"),
+        "publication_date": x.get("publication_date"),
+        "doi": norm_doi(x.get("doi")),
+        "s2_paper_id": None,
+        "openalex_id": x.get("id"),
+        "abstract": oa_abstract(x.get("abstract_inverted_index")),
+        "url": x.get("doi") or loc.get("landing_page_url") or x.get("id"),
+        "sources": ["openalex"],
+    }
+
+
+def oa_citations(work_id, start, end, key):
+    wid = work_id.rsplit("/", 1)[-1]
+    filt = f"cites:{wid},from_publication_date:{start.isoformat()},to_publication_date:{end.isoformat()}"
+    out, cursor, pages = [], "*", 0
+    while cursor and pages < OA_MAX_PAGES:
+        p = {"filter": filt, "select": OA_SELECT, "per-page": 200, "cursor": cursor}
+        if key:
+            p["api_key"] = key
+        data = http_get(OA_WORKS + "?" + urllib.parse.urlencode(p))
+        pages += 1
+        res = data.get("results") or []
+        out.extend(res)
+        cursor = (data.get("meta") or {}).get("next_cursor") if res else None
+        time.sleep(0.2)
+    return [oa_record(x) for x in out]
 
 
 # ---------- merge / filter ----------
@@ -275,10 +345,25 @@ def merge_into(a, b):
     if len(b.get("authors") or []) > len(a.get("authors") or []):
         a["authors"] = b["authors"]
     a["sources"] = sorted(set(a.get("sources", [])) | set(b.get("sources", [])))
+    a["cited_seeds"] = sorted(set(a.get("cited_seeds") or []) | set(b.get("cited_seeds") or []))
     return a
 
 
+def dedupe(recs):
+    uniq = {}
+    for r in recs:
+        k = key_of(r)
+        if k in uniq:
+            merge_into(uniq[k], r)
+        else:
+            uniq[k] = r
+    return list(uniq.values())
+
+
 def merge(s2, oa, stats):
+    s2, oa = dedupe(s2), dedupe(oa)
+    stats["s2_unique"] = len(s2)
+    stats["openalex_unique"] = len(oa)
     by_doi, by_title, merged = {}, {}, []
     for r in s2:
         merged.append(r)
@@ -332,15 +417,45 @@ def main():
     week = os.environ.get("WEEK_LABEL") or iso_week_label(today)
     start = today - dt.timedelta(days=int(cfg.get("window_days", 30)))
     stats = {"s2_key_present": bool(s2_key), "openalex_key_present": bool(oa_key)}
+    routes = cfg.get("routes", {})
+    use_cites = routes.get("seed_citations", True)
+    use_keywords = routes.get("keyword_search", False)
+    stats["routes"] = {"seed_citations": use_cites, "keyword_search": use_keywords}
 
     nerve, cancer = cfg["nerve_terms"], cfg["cancer_terms"]
     q_s2, q_oa = s2_query(nerve, cancer), oa_query(nerve, cancer)
+    s2_all, oa_all = [], []
 
-    s2 = s2_search(q_s2, start, today, s2_key, stats)
-    oa = oa_search(q_oa, start, today, oa_key, stats)
-    stats["s2_fetched"] = len(s2)
-    stats["openalex_fetched"] = len(oa)
-    candidates = merge(s2, oa, stats)
+    # --- route 1: new papers citing the seed papers ---
+    per_seed = []
+    if use_cites:
+        if resolve_seeds(cfg, s2_key, oa_key):
+            save_json(CONFIG_PATH, cfg)
+        for i, seed in enumerate(cfg.get("seeds", []), 1):
+            label = f"S{i}"
+            seed["label"] = label
+            s2r = s2_citations(seed["s2_paper_id"], start, today, s2_key, stats) if seed.get("s2_paper_id") else []
+            oar = oa_citations(seed["openalex_id"], start, today, oa_key) if seed.get("openalex_id") else []
+            for r in s2r + oar:
+                r["cited_seeds"] = [label]
+            u = merge([dict(r) for r in s2r], [dict(r) for r in oar], {})
+            per_seed.append({"seed": label, "title": seed["title"], "s2": len(dedupe(list(s2r))),
+                             "openalex": len(dedupe(list(oar))), "unique": len(u)})
+            s2_all += s2r
+            oa_all += oar
+        save_json(CONFIG_PATH, cfg)
+    stats["citations_per_seed"] = per_seed
+
+    # --- route 2: keyword search (off by default, kept for comparison) ---
+    if use_keywords:
+        s2k = s2_search(q_s2, start, today, s2_key, stats)
+        oak = oa_search(q_oa, start, today, oa_key, stats)
+        stats["keyword_s2_fetched"] = len(s2k)
+        stats["keyword_openalex_fetched"] = len(oak)
+        s2_all += s2k
+        oa_all += oak
+
+    candidates = merge(s2_all, oa_all, stats)
     stats["merged_unique"] = len(candidates)
 
     # idempotent re-run of the same week: treat that week's papers as unseen again
@@ -366,29 +481,27 @@ def main():
     cancer_rx = [(t, term_regex(t)) for t in cancer]
     exclude_rx = [(t, term_regex(t)) for t in cfg.get("exclude_terms", [])]
 
-    cite_keys = s2_citing_keys(cfg.get("seeds", []), start, s2_key)
-    stats["seeds_with_s2_id"] = sum(1 for s in cfg.get("seeds", []) if s.get("s2_paper_id"))
-
     fresh, already_seen, excluded = [], 0, 0
+    seen_keys = set(seen)
     for k, r in pool.items():
-        if alt_keys(r) & set(seen):
+        if alt_keys(r) & seen_keys:
             already_seen += 1
             continue
         annotate(r, nerve_rx, cancer_rx, exclude_rx)
         if r["excluded_by"]:
             excluded += 1
             continue
-        r["cites_seed"] = bool(alt_keys(r) & cite_keys)
+        r["cited_seeds"] = sorted(set(r.get("cited_seeds") or []), key=lambda x: int(x[1:]))
+        r["cites_seed"] = bool(r["cited_seeds"])
         r.setdefault("first_seen_week", week)
         fresh.append(r)
     stats["already_seen"] = already_seen
     stats["excluded"] = excluded
     stats["new_candidates"] = len(fresh)
 
-    # priority: cites a seed > found in both sources > more matched terms > newest
+    # priority: more seeds cited > found in both sources > newest
     fresh.sort(key=lambda r: r.get("publication_date") or "", reverse=True)
-    fresh.sort(key=lambda r: (not r["cites_seed"], len(r.get("sources", [])) < 2,
-                              -len(r.get("matched_terms", []))))
+    fresh.sort(key=lambda r: (-len(r["cited_seeds"]), len(r.get("sources", [])) < 2))
 
     cap = int(cfg.get("max_per_week", 50))
     kept, rest = fresh[:cap], fresh[cap:]
@@ -397,6 +510,7 @@ def main():
     max_weeks = int(cfg.get("backlog_max_weeks", 8))
     y, w = map(int, week.split("-W"))
     this_monday = dt.date.fromisocalendar(y, w, 1)
+
     def fresh_enough(r):
         try:
             fy, fw = map(int, r["first_seen_week"].split("-W"))
@@ -404,15 +518,15 @@ def main():
         except Exception:
             return True
     aged = [r for r in rest if fresh_enough(r)]
-    backlog_cap = int(cfg.get("backlog_max_size", 200))
-    new_backlog = aged[:backlog_cap]
+    new_backlog = aged[:int(cfg.get("backlog_max_size", 200))]
     stats["kept"] = len(kept)
     stats["carried_to_backlog"] = len(new_backlog)
     stats["not_carried"] = len(rest) - len(new_backlog)
 
     public_fields = ("title", "authors", "venue", "publication_date", "doi", "s2_paper_id",
-                     "openalex_id", "abstract", "url", "sources", "matched_terms",
-                     "cites_seed", "first_seen_week")
+                     "openalex_id", "abstract", "url", "sources", "cited_seeds", "cites_seed",
+                     "matched_terms", "first_seen_week")
+
     def clean(r):
         return {f: r.get(f) for f in public_fields}
 
@@ -426,7 +540,12 @@ def main():
         "week": week,
         "generated_at": now.isoformat(timespec="seconds"),
         "window": {"from": start.isoformat(), "to": today.isoformat()},
-        "query": {"semanticscholar": q_s2, "openalex": q_oa, "exclude_terms": cfg.get("exclude_terms", [])},
+        "routes": stats["routes"],
+        "seeds": [{"label": s.get("label"), "title": s["title"], "doi": s.get("doi"),
+                   "s2_paper_id": s.get("s2_paper_id"), "openalex_id": s.get("openalex_id")}
+                  for s in cfg.get("seeds", [])],
+        "query": {"semanticscholar": q_s2, "openalex": q_oa, "exclude_terms": cfg.get("exclude_terms", [])}
+                 if use_keywords else None,
         "counts": stats,
         "attribution": "Data from Semantic Scholar (https://www.semanticscholar.org) and OpenAlex (https://openalex.org).",
         "papers": [clean(r) for r in kept],
