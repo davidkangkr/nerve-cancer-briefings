@@ -1,0 +1,35 @@
+name: lens3-compare-all-citations
+
+# 한 번만 쓰는 비교용: 씨앗 논문의 전체 인용(날짜 제한 없음)을 모아 artifact로만 올립니다. 커밋하지 않습니다.
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - "claude/**"
+    paths:
+      - "scripts/compare_all_citations.py"
+      - ".github/workflows/lens3-compare.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch all citations of seeds S5-S9
+        env:
+          S2_API_KEY: ${{ secrets.S2_API_KEY }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          SEED_LABELS: "S1,S2,S3,S4,S5,S6,S7,S8,S9,S10"
+        run: python scripts/compare_all_citations.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lens3-all-citations
+          path: compare_out/all_citations.json
+          retention-days: 7
