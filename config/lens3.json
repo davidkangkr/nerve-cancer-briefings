@@ -1,0 +1,28 @@
+{
+  "lens": "lens3",
+  "name": "암과 신경 (cancer neuroscience)",
+  "window_days": 30,
+  "max_per_week": 50,
+  "backlog_max_weeks": 8,
+  "backlog_max_size": 200,
+  "nerve_terms": [
+    "nerve", "neural", "neuronal", "vagus", "vagal", "vagotomy",
+    "cholinergic", "muscarinic", "adrenergic", "denervation",
+    "perineural invasion", "nerve growth factor", "neurotransmitter",
+    "cancer neuroscience"
+  ],
+  "cancer_terms": ["cancer", "tumor", "neoplasm", "carcinoma", "metastasis"],
+  "exclude_terms": [],
+  "seeds": [
+    {"title": "The neuroscience of cancer", "s2_paper_id": null, "openalex_id": null},
+    {"title": "Cancer neuroscience: State of the field, emerging directions", "s2_paper_id": null, "openalex_id": null},
+    {"title": "Roadmap for the emerging field of cancer neuroscience", "s2_paper_id": null, "openalex_id": null},
+    {"title": "Cancer hallmarks intersect with neuroscience in the tumor microenvironment", "s2_paper_id": null, "openalex_id": null},
+    {"title": "Denervation suppresses gastric tumorigenesis", "s2_paper_id": null, "openalex_id": null},
+    {"title": "Nerve growth factor promotes gastric tumorigenesis through aberrant cholinergic signaling", "s2_paper_id": null, "openalex_id": null},
+    {"title": "Cholinergic signaling via muscarinic receptors directly and indirectly suppresses pancreatic tumorigenesis and cancer stemness", "s2_paper_id": null, "openalex_id": null},
+    {"title": "Subdiaphragmatic vagotomy promotes tumor growth and reduces survival via TNFα in a murine pancreatic cancer model", "s2_paper_id": null, "openalex_id": null},
+    {"title": "Vagus nerve signal has an inhibitory influence on the development of peritoneal metastasis in murine gastric cancer", "s2_paper_id": null, "openalex_id": null},
+    {"title": "Pathological tau propagation from the brain to the colon via the vagal efferent pathway in Alzheimer's disease", "s2_paper_id": null, "openalex_id": null}
+  ]
+}
